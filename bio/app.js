@@ -12,10 +12,10 @@ const plain=h=>h.replace(/<[^>]+>/g,'');
 $('cxs').innerHTML=pairs.map((p,i)=>{const q=NAR[p.quem]||NAR.tailine,wa='https://wa.me/5575998398933?text='+encodeURIComponent(`Oi, ${q.n}! Vi a conexão "${plain(p.rotulo)}" no link da bio e quero a simulação gratuita.`);return `<article class="cx" id="cx${i}">
   <p class="cxh"><span class="m">${String(i+1).padStart(2,'0')}</span><b>${p.rotulo.replace('×','+')}</b><span class="m">${secs(p)} s</span></p>
   <div class="pop">${half(p.a,'a')}
-    <div class="mid"><span class="port t"></span><span class="port b"></span><button class="guide" data-i="${i}" aria-expanded="false" aria-controls="say${i}"><span class="ph"><img src="${q.img}" alt=""><span class="bub" aria-hidden="true"><i></i><i></i><i></i></span></span><b>Toque que eu te explico<small>${q.n} conta como essas duas se conversam</small></b></button></div>
+    <div class="mid"><span class="port t"></span><span class="port b"></span><button class="guide" data-i="${i}" aria-expanded="false" aria-controls="say${i}" aria-label="${q.n} explica como essas duas notícias se conversam"><span class="ph"><img src="${q.img}" alt=""><span class="bub" aria-hidden="true"><i></i><i></i><i></i></span></span></button></div>
     ${half(p.b,'b')}
     <div class="say" id="say${i}" role="dialog" aria-label="${q.n} explica a conexão">
-      <header><img src="${q.img}" alt=""><b>${q.n} explica<small>como essas duas se conversam</small></b><button class="x" data-i="${i}" aria-label="Fechar a explicação"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+      <header><img src="${q.img}" alt=""><b>${q.n} explica<small>como essas duas se conversam</small></b><button class="x" data-i="${i}" aria-label="Fechar a explicação">Fechar<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
       <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="msg m1"><small>O que se cruza</small>${p.cruza}</div>
       <div class="msg m2"><small><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>No seu dia a dia</small>${p.dia}</div>
