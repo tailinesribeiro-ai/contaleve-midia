@@ -9,8 +9,8 @@ const NAR={tailine:{n:'Tailine',img:document.querySelector('img[alt="Tailine"]')
 const secs=p=>Math.max(15,Math.round((p.cruza+' '+p.dia).replace(/<[^>]+>/g,'').split(/\s+/).length/3.4/5)*5);
 const half=(c,k)=>`<div class="half ${k}"><span class="tag m ${k==='b'?'k':''}">${c.tag}</span><div class="num">${c.big}${c.sub?`<small>${c.sub}</small>`:''}</div><h3>${c.h}</h3><p>${c.p}</p>${c.reel?`<a class="reel" href="${c.reel}" target="_blank" rel="noopener">Ver o Reel no Instagram →</a>`:''}${c.fonte?(c.link?`<a class="src" href="${c.link}" target="_blank" rel="noopener">${c.fonte}</a>`:`<span class="src" style="text-decoration:none">${c.fonte}</span>`):''}</div>`;
 const plain=h=>h.replace(/<[^>]+>/g,'');
-$('cxs').innerHTML=pairs.map((p,i)=>{const q=NAR[p.quem]||NAR.tailine,wa='https://wa.me/5575998398933?text='+encodeURIComponent(`Oi, ${q.n}! Vi a conexão "${plain(p.rotulo)}" no link da bio e quero a simulação gratuita.`);return `<article class="cx" id="cx${i}">
-  <p class="cxh"><span class="m">${String(i+1).padStart(2,'0')}</span><b>${p.rotulo.replace('×','+')}</b><span class="m">${secs(p)} s</span></p>
+$('cxs').innerHTML=pairs.map((p,i)=>{const q=NAR[p.quem]||NAR.tailine,wa='https://wa.me/5575998398933?text='+encodeURIComponent(`Oi, ${q.n}! Vi a conexão "${plain(p.rotulo)}" no link da bio e quero a simulação gratuita.`);const slug=p.id||("conexao-"+(i+1)),share="https://wa.me/?text="+encodeURIComponent(`Olha essa explicação da Conta Leve: ${plain(p.rotulo).replace("×","+")} ${location.origin.startsWith("http")&&!location.hostname.endsWith("claude.ai")?location.origin:"https://contalevewt.vercel.app"}/#${slug}`);return `<article class="cx" id="cx${i}" data-slug="${slug}"><span class="anc" id="${slug}"></span>
+  <p class="cxh"><span class="m">${String(i+1).padStart(2,'0')}</span><b>${p.rotulo.replace('×','+')}</b><span class="m">${secs(p)} s</span><a class="shr" href="${share}" target="_blank" rel="noopener" aria-label="Mandar esta conexão para alguém no WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v13M7 8l5-5 5 5"/></svg>Enviar</a></p>
   <div class="pop">${half(p.a,'a')}
     <div class="mid"><span class="port t"></span><span class="port b"></span><button class="guide" data-i="${i}" aria-expanded="false" aria-controls="say${i}" aria-label="${p.pergunta||'Abrir a explicação'} Toque para ${q.n} responder"><span class="ph"><img src="${q.img}" alt=""></span><b class="q">${p.pergunta||(q.n+', como isso entra no meu dia a dia?')}<small>Toque para ${q.n==="Tailine"?"a Tai":"o Wesley"} responder</small></b></button></div>
     ${half(p.b,'b')}
@@ -31,6 +31,8 @@ $('cxs').addEventListener('click',e=>{const x=e.target.closest('.x');if(x){close
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.pop.talk').forEach(p=>closeSay(+p.closest('.cx').id.slice(2)))});
 const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){x.target.classList.add('seen');io.unobserve(x.target)}},{threshold:.6});
 document.querySelectorAll('.cx').forEach(c=>io.observe(c));
+const fromHash=()=>{const h=decodeURIComponent(location.hash.slice(1));if(!h)return;const el=document.querySelector(`.cx[data-slug="${h.replace(/[^a-z0-9-]/gi,'')}"]`);if(el){el.scrollIntoView({block:'start'});openSay(+el.id.slice(2))}};
+addEventListener('hashchange',fromHash);setTimeout(fromHash,300);
 const brl=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
 const r=$('conta'),nI=$('contaN'),PRE=[150,300,500,1000,2000];
 $('pre').innerHTML=PRE.map(v=>`<button type="button" data-v="${v}" aria-pressed="false">${brl(v)}</button>`).join('');

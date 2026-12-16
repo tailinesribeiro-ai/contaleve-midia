@@ -34,7 +34,8 @@
    "cruza": "O salário sobe um pouco, mas o crédito continua caro. Se os <b>R$ 122 a mais</b> virarem uma parcela nova com juros altos, o aumento some rapidinho e o poder de compra continua apertado.",
    "dia": "O segredo é <b>proteger o aumento</b>: fugir de dívida cara e fazer esse valor render dentro de casa. E sem contar com juros baixos tão cedo: o mercado só espera os primeiros cortes ao longo de 2027, aos poucos, com a Selic ainda alta no fim do ano.",
    "quem": "tailine",
-   "pergunta": "Tai, me explica: como isso mexe no meu bolso?"
+   "pergunta": "Tai, me explica: como isso mexe no meu bolso?",
+   "id": "salario-juros"
   },
   {
    "rotulo": "13º × IPVA",
@@ -57,7 +58,8 @@
    "cruza": "Separar agora uma parte do décimo terceiro para pagar o IPVA à vista pode valer bem mais do que parcelar depois, ainda mais com os juros altos da conexão anterior. <b>Quem se planeja, sai na frente.</b>",
    "dia": "Um jeitinho simples: liste as contas de janeiro, separe o valor do IPVA com desconto e só depois decida o restante. Janeiro chega tranquilo, sem susto.",
    "quem": "tailine",
-   "pergunta": "Tai, como eu aplico isso no meu dia a dia?"
+   "pergunta": "Tai, como eu aplico isso no meu dia a dia?",
+   "id": "decimo-ipva"
   },
   {
    "rotulo": "Bandeira × Sua conta",
@@ -81,7 +83,8 @@
    "dia": "A previsão de bandeira verde em boa parte de 2027 é uma boa notícia, mas a economia que fica é a que você controla: entender a sua conta, cuidar do consumo e buscar um <b>desconto que vale todo mês</b>. Assista ao Reel com a sua conta na mão.",
    "quem": "wesley",
    "pergunta": "Wesley, como eu interpreto isso na minha conta de luz?",
-   "cta": true
+   "cta": true,
+   "id": "bandeira-conta"
   },
   {
    "rotulo": "Natal × Semana",
@@ -105,7 +108,8 @@
    "cruza": "Aumento protegido, janeiro planejado e uma conta de luz que você entende: é assim que as notícias da semana convergem, <b>cuidar do que entra e do que sai</b>, com leveza.",
    "dia": "Antes de cada gasto da semana, vale a pergunta: isso protege o meu aumento, me prepara para janeiro ou deixa a conta de luz mais leve?",
    "quem": "tailine",
-   "pergunta": "Tai, e na prática, o que eu faço com tudo isso?"
+   "pergunta": "Tai, e na prática, o que eu faço com tudo isso?",
+   "id": "natal-semana"
   }
  ]
 }
