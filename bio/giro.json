@@ -32,7 +32,8 @@
    },
    "cruza": "O salário sobe um pouco, mas o crédito continua caro. Se os <b>R$ 122 a mais</b> virarem uma parcela nova com juros altos, o aumento some rapidinho e o poder de compra continua apertado.",
    "dia": "O segredo desta semana é <b>proteger o aumento</b>: evitar dívida cara e fazer esse valor render de verdade dentro de casa. Existe expectativa de queda dos juros mais adiante, mas o Banco Central não prometeu data.",
-   "quem": "tailine"
+   "quem": "tailine",
+   "pergunta": "Tai, me explica: como isso mexe no meu bolso?"
   },
   {
    "rotulo": "13º × IPVA",
@@ -54,7 +55,8 @@
    },
    "cruza": "Separar agora uma parte do décimo terceiro para pagar o IPVA à vista pode valer bem mais do que parcelar depois, ainda mais com os juros altos da conexão anterior. <b>Quem se planeja, sai na frente.</b>",
    "dia": "Um jeitinho simples: liste as contas de janeiro, separe o valor do IPVA com desconto e só depois decida o restante. Janeiro chega tranquilo, sem susto.",
-   "quem": "tailine"
+   "quem": "tailine",
+   "pergunta": "Tai, como eu aplico isso no meu dia a dia?"
   },
   {
    "rotulo": "Bandeira × Sua conta",
@@ -76,7 +78,8 @@
    },
    "cruza": "A bandeira verde é um respiro, mas é só deste mês. Esse é o momento de olhar a sua conta com calma, entender onde o dinheiro vai e buscar uma <b>economia que se repete todo mês</b>, não só em dezembro.",
    "dia": "Assista ao Reel com a sua conta na mão. Depois, se fizer sentido, peça a simulação gratuita e a gente conversa com calma.",
-   "quem": "wesley"
+   "quem": "wesley",
+   "pergunta": "Wesley, como eu interpreto isso na minha conta de luz?"
   },
   {
    "rotulo": "Natal × Semana",
@@ -99,7 +102,8 @@
    },
    "cruza": "É assim que as notícias da semana convergem: <b>cuidar do que entra e do que sai</b>, com leveza.",
    "dia": "Antes de cada gasto da semana, vale a pergunta: isso protege o meu aumento, me prepara para janeiro ou deixa a conta de luz mais leve?",
-   "quem": "tailine"
+   "quem": "tailine",
+   "pergunta": "Tai, e na prática, o que eu faço com tudo isso?"
   }
  ]
 }
