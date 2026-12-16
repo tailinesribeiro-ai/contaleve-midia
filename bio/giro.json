@@ -1,0 +1,105 @@
+{
+ "semana": "16 a 22 de dezembro",
+ "economia": 0.3,
+ "fita": [
+  "Salário mínimo de 2027: <b>R$ 1.743</b>, R$ 122 a mais",
+  "Copom mantém a Selic em <b>13,75%</b> ao ano",
+  "IPVA Bahia 2027: <b>15% de desconto</b> à vista de 04/01 a 12/02",
+  "Bandeira <b>verde</b> na conta de luz em dezembro",
+  "Bandeira de janeiro sai em <b>23/12</b>",
+  "Ceia e almoço de Natal: gasto médio de <b>R$ 338</b> (CNDL e SPC Brasil)",
+  "Fio B chega a <b>75%</b> em 2027 para quem tem placas solares"
+ ],
+ "conexoes": [
+  {
+   "rotulo": "Salário × Juros",
+   "a": {
+    "tag": "Salário mínimo",
+    "big": "R$ 1.743",
+    "sub": "em 2027",
+    "h": "Salário mínimo de 2027, com aumento previsto",
+    "p": "Um aumento de <b>R$ 122</b> em relação ao valor atual. Uma ajuda bem-vinda para muita família.",
+    "fonte": "Fonte da notícia: Rádio Timbira do Maranhão"
+   },
+   "b": {
+    "tag": "Juros",
+    "big": "13,75%",
+    "sub": "ao ano",
+    "h": "Copom mantém a Selic, e o crédito segue caro",
+    "p": "A Selic é a taxa básica de juros do país. Alta assim, ela deixa <b>empréstimo e parcelamento mais caros</b>.",
+    "fonte": "Fonte oficial: Banco Central, meta Selic",
+    "link": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+   },
+   "cruza": "O salário sobe um pouco, mas o crédito continua caro. Se os <b>R$ 122 a mais</b> virarem uma parcela nova com juros altos, o aumento some rapidinho e o poder de compra continua apertado.",
+   "dia": "O segredo desta semana é <b>proteger o aumento</b>: evitar dívida cara e fazer esse valor render de verdade dentro de casa. Existe expectativa de queda dos juros mais adiante, mas o Banco Central não prometeu data.",
+   "quem": "tailine"
+  },
+  {
+   "rotulo": "13º × IPVA",
+   "a": {
+    "tag": "Planejamento",
+    "big": "Janeiro",
+    "h": "Décimo terceiro e as contas que chegam juntas",
+    "p": "Janeiro costuma reunir várias contas de uma vez. O <b>décimo terceiro</b> pode ser o aliado para atravessar o mês sem susto.",
+    "fonte": "Conta Leve, por Tailine e Wesley"
+   },
+   "b": {
+    "tag": "IPVA Bahia",
+    "big": "15%",
+    "sub": "de desconto",
+    "h": "IPVA 2027 com desconto para pagamento à vista",
+    "p": "Na Bahia, pagando à vista entre <b>04/01 e 12/02/2027</b>, o desconto é de 15%.",
+    "fonte": "Fonte oficial: Sefaz-BA, Portaria 150/2026",
+    "link": "https://www.sefaz.ba.gov.br"
+   },
+   "cruza": "Separar agora uma parte do décimo terceiro para pagar o IPVA à vista pode valer bem mais do que parcelar depois, ainda mais com os juros altos da conexão anterior. <b>Quem se planeja, sai na frente.</b>",
+   "dia": "Um jeitinho simples: liste as contas de janeiro, separe o valor do IPVA com desconto e só depois decida o restante. Janeiro chega tranquilo, sem susto.",
+   "quem": "tailine"
+  },
+  {
+   "rotulo": "Bandeira × Sua conta",
+   "a": {
+    "tag": "Conta de luz",
+    "big": "Verde",
+    "sub": "em dezembro",
+    "h": "Bandeira tarifária verde em dezembro",
+    "p": "Sem cobrança extra na conta de luz neste mês. O anúncio da bandeira de janeiro sai no dia <b>23/12</b>.",
+    "fonte": "Fonte oficial: ANEEL",
+    "link": "https://www.gov.br/aneel"
+   },
+   "b": {
+    "tag": "Guia rapidinho",
+    "big": "Sua conta",
+    "h": "Como ler a conta de luz, no nosso Reel",
+    "p": "Onde olhar primeiro, o que cada parte quer dizer e como perceber se a sua conta pode ficar mais leve.",
+    "reel": "https://www.instagram.com/contaleve.wt/"
+   },
+   "cruza": "A bandeira verde é um respiro, mas é só deste mês. Esse é o momento de olhar a sua conta com calma, entender onde o dinheiro vai e buscar uma <b>economia que se repete todo mês</b>, não só em dezembro.",
+   "dia": "Assista ao Reel com a sua conta na mão. Depois, se fizer sentido, peça a simulação gratuita e a gente conversa com calma.",
+   "quem": "wesley"
+  },
+  {
+   "rotulo": "Natal × Semana",
+   "a": {
+    "tag": "Natal em casa",
+    "big": "R$ 338",
+    "sub": "gasto médio",
+    "h": "Ceia bonita, bolso leve: trocas inteligentes",
+    "p": "Esse é o gasto médio com a ceia e o almoço de Natal na pesquisa da CNDL com o SPC Brasil. Com trocas simples de ingredientes e um cardápio pensado com carinho, dá para celebrar bem e ainda guardar fôlego para janeiro.",
+    "fonte": "Fonte: CNDL e SPC Brasil",
+    "link": "https://cndl.org.br"
+   },
+   "b": {
+    "tag": "O fio da semana",
+    "big": "Proteger",
+    "h": "Resumindo a conversa",
+    "p": "Aumento protegido, janeiro planejado e economia todo mês na conta de luz.",
+    "fonte": "Acompanhe a gente no Instagram",
+    "link": "https://www.instagram.com/contaleve.wt/"
+   },
+   "cruza": "É assim que as notícias da semana convergem: <b>cuidar do que entra e do que sai</b>, com leveza.",
+   "dia": "Antes de cada gasto da semana, vale a pergunta: isso protege o meu aumento, me prepara para janeiro ou deixa a conta de luz mais leve?",
+   "quem": "tailine"
+  }
+ ]
+}

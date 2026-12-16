@@ -1,0 +1,66 @@
+(async()=>{
+const IG='https://www.instagram.com/contaleve.wt/';
+let G=JSON.parse(document.getElementById('giro').textContent);
+try{const r=await fetch('giro.json',{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&j.conexoes&&j.conexoes.length)G=j}}catch(e){}
+const $=id=>document.getElementById(id);
+const pairs=G.conexoes,N=pairs.length,ECON=G.economia;
+$('wk').textContent=G.edicao||('Newsletter da semana · '+G.semana);
+const NAR={tailine:{n:'Tailine',img:document.querySelector('img[alt="Tailine"]').src},wesley:{n:'Wesley',img:document.querySelector('img[alt="Wesley"]').src}};
+const secs=p=>Math.max(15,Math.round((p.cruza+' '+p.dia).replace(/<[^>]+>/g,'').split(/\s+/).length/3.4/5)*5);
+const half=(c,k)=>`<div class="half ${k}"><span class="tag m ${k==='b'?'k':''}">${c.tag}</span><div class="num">${c.big}${c.sub?`<small>${c.sub}</small>`:''}</div><h3>${c.h}</h3><p>${c.p}</p>${c.reel?`<a class="reel" href="${c.reel}" target="_blank" rel="noopener">Ver o Reel no Instagram →</a>`:''}${c.fonte?(c.link?`<a class="src" href="${c.link}" target="_blank" rel="noopener">${c.fonte}</a>`:`<span class="src" style="text-decoration:none">${c.fonte}</span>`):''}</div>`;
+const plain=h=>h.replace(/<[^>]+>/g,'');
+$('cxs').innerHTML=pairs.map((p,i)=>{const q=NAR[p.quem]||NAR.tailine,wa='https://wa.me/5575998398933?text='+encodeURIComponent(`Oi, ${q.n}! Vi a conexão "${plain(p.rotulo)}" no link da bio e quero a simulação gratuita.`);return `<article class="cx" id="cx${i}">
+  <p class="cxh"><span class="m">${String(i+1).padStart(2,'0')}</span><b>${p.rotulo.replace('×','+')}</b><span class="m">${secs(p)} s</span></p>
+  <div class="pop">${half(p.a,'a')}
+    <div class="mid"><button class="guide" data-i="${i}" aria-expanded="false" aria-controls="say${i}"><img src="${q.img}" alt=""><span class="bub" aria-hidden="true"><i></i><i></i><i></i></span><b>Toque que eu te explico<small>${q.n} conta como as duas se cruzam</small></b></button></div>
+    ${half(p.b,'b')}
+    <div class="say" id="say${i}" role="dialog" aria-label="${q.n} explica a conexão">
+      <header><img src="${q.img}" alt=""><b>${q.n} explica<small>como essas duas se conversam</small></b><button class="x" data-i="${i}" aria-label="Fechar a explicação"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+      <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="msg m1"><small>O que se cruza</small>${p.cruza}</div>
+      <div class="msg m2"><small><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>No seu dia a dia</small>${p.dia}</div>
+      <a class="msg m3" href="${wa}" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.9A11.82 11.82 0 0 0 12.05 0Zm0 21.79a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 5.45 0 9.88 4.43 9.88 9.89 0 5.45-4.44 9.88-9.89 9.88Z"/></svg>Quer que eu simule a sua conta? Me chama aqui</a>
+    </div></div></article>`}).join('');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const tmr={};
+const openSay=i=>{const pop=$('cx'+i).querySelector('.pop');pop.classList.add('talk');pop.classList.remove('ready');$('cx'+i).querySelector('.guide').setAttribute('aria-expanded',true);clearTimeout(tmr[i]);tmr[i]=setTimeout(()=>pop.classList.add('ready'),still?0:900)};
+const closeSay=i=>{const pop=$('cx'+i).querySelector('.pop');pop.classList.remove('talk','ready');clearTimeout(tmr[i]);const g=$('cx'+i).querySelector('.guide');g.setAttribute('aria-expanded',false)};
+$('cxs').addEventListener('click',e=>{const x=e.target.closest('.x');if(x){closeSay(+x.dataset.i);return}const g=e.target.closest('.guide');if(g){openSay(+g.dataset.i);return}
+  const say=e.target.closest('.say');if(say&&!e.target.closest('.msg,header')){closeSay(+say.id.slice(3))}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.pop.talk').forEach(p=>closeSay(+p.closest('.cx').id.slice(2)))});
+const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){x.target.classList.add('seen');io.unobserve(x.target)}},{threshold:.6});
+document.querySelectorAll('.cx').forEach(c=>io.observe(c));
+const brl=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+const r=$('conta'),nI=$('contaN'),PRE=[150,300,500,1000,2000];
+$('pre').innerHTML=PRE.map(v=>`<button type="button" data-v="${v}" aria-pressed="false">${brl(v)}</button>`).join('');
+const showSim=v=>{v=Math.max(0,Math.round(v||0));const m=Math.round(v*ECON);
+  $('hoje').textContent=brl(v);$('dep').textContent=brl(v-m);$('saveL').textContent='−'+brl(m);$('mes').textContent=brl(m)+' por mês';$('ano').textContent=brl(m*12)+' por ano';
+  document.querySelectorAll('#pre button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===v));
+  $('simWa').href='https://wa.me/5575998398933?text='+encodeURIComponent(`Oi, Tailine e Wesley! Vim pelo link da bio. Minha conta de luz vem em torno de ${brl(v)} por mês e quero a simulação gratuita.`)};
+r.addEventListener('input',()=>{nI.value=r.value;showSim(+r.value)});
+nI.addEventListener('input',()=>{r.value=Math.min(3000,Math.max(100,+nI.value||100));showSim(+nI.value)});
+$('pre').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;nI.value=r.value=b.dataset.v;showSim(+b.dataset.v)});
+showSim(+nI.value);
+
+const heads=G.fita;
+const one=heads.map(h=>`<span>${h}</span>`).join('');$('tape').innerHTML=one+one;
+const sb=$('sbar');const onS=()=>{const h=document.documentElement.scrollHeight-innerHeight;sb.style.setProperty('--p',h>0?scrollY/h:0)};addEventListener('scroll',()=>requestAnimationFrame(onS),{passive:true});onS();
+
+const cap=$('cap'),capD=cap.textContent;let lp=null,held=false;
+document.querySelectorAll('.ico').forEach(a=>{
+  const say=()=>{cap.textContent=a.querySelector('.tip').textContent.replace(/^(WhatsApp|Quiz|Simulador|News)/,'$1: ')};
+  a.addEventListener('mouseenter',say);a.addEventListener('focus',say);a.addEventListener('mouseleave',()=>cap.textContent=capD);
+  a.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')return;held=false;lp=setTimeout(()=>{held=true;document.querySelectorAll('.ico.show').forEach(x=>x.classList.remove('show'));a.classList.add('show');say()},380)});
+  ['pointerup','pointercancel','pointerleave'].forEach(t=>a.addEventListener(t,()=>clearTimeout(lp)));
+  a.addEventListener('click',e=>{if(held){e.preventDefault();held=false}});
+  a.addEventListener('contextmenu',e=>e.preventDefault());
+});
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('.ico'))document.querySelectorAll('.ico.show').forEach(x=>x.classList.remove('show'))});
+
+const root=document.documentElement,orig=root.getAttribute('data-theme'),tb=$('thBtn'),tm=$('thMenu');
+const setT=t=>{if(t==='auto'){orig?root.setAttribute('data-theme',orig):root.removeAttribute('data-theme')}else root.setAttribute('data-theme',t);tm.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-checked',b.dataset.t===t));try{localStorage.setItem('cl-tema',t)}catch(e){}};
+let saved='auto';try{saved=localStorage.getItem('cl-tema')||'auto'}catch(e){}setT(saved);
+tb.addEventListener('click',()=>{const o=tm.hidden;tm.hidden=!o;tb.setAttribute('aria-expanded',o)});
+tm.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;setT(b.dataset.t);tm.hidden=true;tb.setAttribute('aria-expanded',false)});
+document.addEventListener('click',e=>{if(!e.target.closest('.th')){tm.hidden=true;tb.setAttribute('aria-expanded',false)}});
+})();
