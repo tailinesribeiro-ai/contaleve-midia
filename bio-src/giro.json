@@ -271,5 +271,17 @@
    "sub": "Comidinhas rápidas, naturais e baratas para as férias.",
    "mensagem": "Oi! Quero o Guia Secreto das comidinhas naturais da Conta Leve."
   }
- }
+ },
+ "posts": [
+  {
+   "data": "2026-12-17",
+   "formato": "Carrossel",
+   "slides": 11,
+   "link": "https://www.instagram.com/p/DhD9ziGjrg3/",
+   "capa": "O que perguntar antes de instalar <mark>placas solares</mark>",
+   "capa_sub": "28 perguntas pra comparar orçamentos.",
+   "titulo": "O que perguntar antes de instalar placas solares",
+   "resumo": "28 perguntas em 8 temas, de preço e garantia a retorno, para comparar orçamentos antes de fechar. O sistema fica no telhado por 25 anos ou mais."
+  }
+ ]
 }

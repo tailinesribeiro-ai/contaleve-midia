@@ -75,3 +75,6 @@ O bloco "O guia secreto das comidinhas naturais" fica entre o News e o "Prazer, 
 - `destaques.noticia` é o `id` da conexão que aparece no card "Mais comentada" no topo. Troque pela que estiver dando mais views ou comentários.
 - `destaques.guia` guarda o título, a frase curta e a mensagem do WhatsApp do guia. Quando o guia ganhar nome, troque aqui: o card do topo e o bloco grande mudam juntos.
 - Os atalhos (WhatsApp, guia, quiz, simulador, News) ficam numa barra vertical fixa do lado esquerdo, sempre visível no computador. No celular ficam embaixo à esquerda (WhatsApp, guia e um "+"), escondidos enquanto os Destaques estão na tela e enquanto a pessoa rola para baixo.
+
+## Do nosso blog (posts do Instagram)
+A seção "Do nosso blog" mostra os posts de explicação da Conta Leve, do mais novo para o mais antigo. Para cada post novo, acrescente em `posts` no giro.json: `data`, `formato` (Carrossel, Reel), `slides`, `link` do post, `capa` (o título da capa, com `<mark>` na parte destacada), `capa_sub`, `titulo` e `resumo` (duas frases). Antes de subir, confira se os números do post batem com as regras de produto deste manual.

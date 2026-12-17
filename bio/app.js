@@ -9,7 +9,11 @@ const NOVA=pairs.reduce((m,c)=>(c.data||'')>m?c.data:m,'');
 if(gu.titulo){$('hlGt').innerHTML=gu.titulo;const t=document.querySelector('#guia h2');if(t)t.innerHTML=gu.titulo}
 if(gu.sub)$('hlGs').textContent=gu.sub;
 if(gu.mensagem){const u='https://wa.me/5575998398933?text='+encodeURIComponent(gu.mensagem);document.querySelectorAll('#guia .get').forEach(e=>e.href=u)}
-$('hlNt').textContent=pc.rotulo;$('hlNs').textContent=pc.pergunta;$('hlN').href='#'+pc.id;}
+$('hlNt').textContent=pc.rotulo;
+const P=(G.posts||[]).slice().sort((x,y)=>(y.data||'').localeCompare(x.data||''));
+const fmt=d=>{const [y,m,dd]=d.split('-');return `${dd}/${m}`};
+if(P.length)$('posts').innerHTML=P.map(q=>`<a class="post gl" href="${q.link}" target="_blank" rel="noopener"><span class="cov" aria-hidden="true"><span class="h"><i></i>@contaleve.wt</span><b>${q.capa}</b>${q.capa_sub?`<small>${q.capa_sub}</small>`:''}<span class="n">${q.slides?'01/'+String(q.slides).padStart(2,'0'):''}</span></span><span><span class="meta">${q.formato||'Post'} · ${fmt(q.data)}</span><h3>${q.titulo}</h3><p>${q.resumo}</p><span class="go">Ver no Instagram →</span></span></a>`).join('');
+else $('blog').hidden=true;$('hlNs').textContent=pc.pergunta;$('hlN').href='#'+pc.id;}
 $('wk').textContent=G.edicao||('Newsletter da semana · '+G.semana);
 const NAR={tailine:{n:'Tailine',img:document.querySelector('img[alt="Tailine"]').src},wesley:{n:'Wesley',img:document.querySelector('img[alt="Wesley"]').src}};
 const secs=p=>Math.max(15,Math.round((p.cruza+' '+p.dia).replace(/<[^>]+>/g,'').split(/\s+/).length/3.4/5)*5);
