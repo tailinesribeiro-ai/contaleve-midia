@@ -69,3 +69,9 @@ A Tai e o Guilt mantêm uma curadoria em https://muse.ai/library/artifacts/dash-
 
 ## Guia secreto (isca de contato)
 O bloco "O guia secreto das comidinhas naturais" fica entre o News e o "Prazer, somos". O botão abre o WhatsApp com "Quero o Guia Secreto". Ao trocar de isca, mude o título, os três itens e a mensagem do botão.
+
+## Ordem e destaques
+- Cada conexão tem o campo `data` (AAAA-MM-DD, o dia em que entrou na página). A página mostra da mais nova para a mais antiga, e as da data mais recente ganham o selo "Nova". Conexão nova entra com a data do dia e aparece no topo; as antigas descem sozinhas.
+- `destaques.noticia` é o `id` da conexão que aparece no card "Mais comentada" no topo. Troque pela que estiver dando mais views ou comentários.
+- `destaques.guia` guarda o título, a frase curta e a mensagem do WhatsApp do guia. Quando o guia ganhar nome, troque aqui: o card do topo e o bloco grande mudam juntos.
+- Os atalhos (WhatsApp, guia, quiz, simulador, News) ficam numa barra vertical fixa na lateral. No celular ela some enquanto a pessoa rola para baixo e volta quando para.

@@ -3,14 +3,20 @@ const IG='https://www.instagram.com/contaleve.wt/';
 let G=JSON.parse(document.getElementById('giro').textContent);
 
 const $=id=>document.getElementById(id);
-const pairs=G.conexoes,N=pairs.length,ECON=G.economia;
+const pairs=G.conexoes.map((c,k)=>[c,k]).sort((x,y)=>(y[0].data||'').localeCompare(x[0].data||'')||x[1]-y[1]).map(x=>x[0]),N=pairs.length,ECON=G.economia;
+const NOVA=pairs.reduce((m,c)=>(c.data||'')>m?c.data:m,'');
+{const d=G.destaques||{},gu=d.guia||{},pc=pairs.find(c=>c.id===d.noticia)||pairs[0];
+if(gu.titulo){$('hlGt').innerHTML=gu.titulo;const t=document.querySelector('#guia h2');if(t)t.innerHTML=gu.titulo}
+if(gu.sub)$('hlGs').textContent=gu.sub;
+if(gu.mensagem){const u='https://wa.me/5575998398933?text='+encodeURIComponent(gu.mensagem);document.querySelectorAll('#guia .get').forEach(e=>e.href=u)}
+$('hlNt').textContent=pc.rotulo;$('hlNs').textContent=pc.pergunta;$('hlN').href='#'+pc.id;}
 $('wk').textContent=G.edicao||('Newsletter da semana · '+G.semana);
 const NAR={tailine:{n:'Tailine',img:document.querySelector('img[alt="Tailine"]').src},wesley:{n:'Wesley',img:document.querySelector('img[alt="Wesley"]').src}};
 const secs=p=>Math.max(15,Math.round((p.cruza+' '+p.dia).replace(/<[^>]+>/g,'').split(/\s+/).length/3.4/5)*5);
 const half=(c,k,id)=>`<div class="half ${k}"><span class="tag m ${k==='b'?'k':''}">${c.tag}</span><button class="like" data-like="${id}-${k}" aria-pressed="false" aria-label="Curtir esta notícia"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.4 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.6 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg><span>Curtir</span></button><div class="num">${c.big}${c.sub?`<small>${c.sub}</small>`:''}</div><h3>${c.h}</h3><p>${c.p}</p>${c.reel?`<a class="reel" href="${c.reel}" target="_blank" rel="noopener">Ver o Reel no Instagram →</a>`:''}${c.fonte?(c.link?`<a class="src" href="${c.link}" target="_blank" rel="noopener">${c.fonte}</a>`:`<span class="src" style="text-decoration:none">${c.fonte}</span>`):''}</div>`;
 const plain=h=>h.replace(/<[^>]+>/g,'');
 $('cxs').innerHTML=pairs.map((p,i)=>{const q=NAR[p.quem]||NAR.tailine,wa='https://wa.me/5575998398933?text='+encodeURIComponent(`Oi, ${q.n}! Vi a conexão "${plain(p.rotulo)}" no link da bio e quero a simulação gratuita.`);const slug=p.id||("conexao-"+(i+1)),share="https://wa.me/?text="+encodeURIComponent(`${p.enviar||("Olha essa explicação da Conta Leve: "+plain(p.rotulo).replace("×","+"))} ${location.origin.startsWith("http")&&!location.hostname.endsWith("claude.ai")?location.origin:"https://contalevewt.vercel.app"}/#${slug}`);return `<article class="cx" id="cx${i}" data-slug="${slug}"><span class="anc" id="${slug}"></span>
-  <p class="cxh"><span class="m">${String(i+1).padStart(2,'0')}</span><b>${p.rotulo.replace('×','+')}</b><span class="m">${secs(p)} s</span><a class="shr" href="${share}" target="_blank" rel="noopener" aria-label="Mandar esta conexão para alguém no WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v13M7 8l5-5 5 5"/></svg>Enviar</a></p>
+  <p class="cxh"><span class="m">${String(i+1).padStart(2,'0')}</span><b>${p.rotulo.replace('×','+')}</b>${p.data&&p.data===NOVA?'<em class="nova">Nova</em>':''}<span class="m">${secs(p)} s</span><a class="shr" href="${share}" target="_blank" rel="noopener" aria-label="Mandar esta conexão para alguém no WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v13M7 8l5-5 5 5"/></svg>Enviar</a></p>
   <div class="pop">${half(p.a,'a',slug)}
     <div class="mid"><span class="port t"></span><span class="port b"></span><button class="guide" data-i="${i}" aria-expanded="false" aria-controls="say${i}" aria-label="${p.pergunta||'Abrir a explicação'} Toque para ${q.n} responder"><span class="ph"><img src="${q.img}" alt=""></span><b class="q">${p.pergunta||(q.n+', como isso entra no meu dia a dia?')}<small>Toque para ${q.n==="Tailine"?"a Tai":"o Wesley"} responder</small></b></button></div>
     ${half(p.b,'b',slug)}
@@ -25,8 +31,8 @@ $('cxs').innerHTML=pairs.map((p,i)=>{const q=NAR[p.quem]||NAR.tailine,wa='https:
     </div></div></article>`}).join('');
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const tmr={};
-const openSay=i=>{const pop=$('cx'+i).querySelector('.pop'),say=pop.querySelector('.say');say.style.justifyContent='flex-start';pop.style.minHeight=(say.scrollHeight+8)+'px';say.style.justifyContent='';pop.classList.add('talk');pop.classList.remove('ready');$('cx'+i).querySelector('.guide').setAttribute('aria-expanded',true);clearTimeout(tmr[i]);tmr[i]=setTimeout(()=>pop.classList.add('ready'),still?0:900)};
-const closeSay=i=>{const pop=$('cx'+i).querySelector('.pop');pop.classList.remove('talk','ready');pop.style.minHeight='';pop.querySelectorAll('.q2').forEach((b,k)=>{b.classList.remove('sent');b.classList.toggle('wait',k>0)});pop.querySelectorAll('.t2,.ans').forEach(e=>e.classList.remove('show'));clearTimeout(tmr[i]);const g=$('cx'+i).querySelector('.guide');g.setAttribute('aria-expanded',false)};
+const openSay=i=>{const pop=$('cx'+i).querySelector('.pop'),say=pop.querySelector('.say');say.style.justifyContent='flex-start';pop.style.minHeight=(say.scrollHeight+8)+'px';say.style.justifyContent='';pop.classList.add('talk');pop.classList.remove('ready');$('cx'+i).querySelector('.guide').setAttribute('aria-expanded',true);clearTimeout(tmr[i]);tmr[i]=setTimeout(()=>pop.classList.add('ready'),still?0:900);document.body.classList.add('reading')};
+const closeSay=i=>{const pop=$('cx'+i).querySelector('.pop');pop.classList.remove('talk','ready');pop.style.minHeight='';pop.querySelectorAll('.q2').forEach((b,k)=>{b.classList.remove('sent');b.classList.toggle('wait',k>0)});pop.querySelectorAll('.t2,.ans').forEach(e=>e.classList.remove('show'));clearTimeout(tmr[i]);const g=$('cx'+i).querySelector('.guide');g.setAttribute('aria-expanded',false);document.body.classList.toggle('reading',!!document.querySelector('.pop.talk'))};
 $('cxs').addEventListener('click',e=>{const lk=e.target.closest('.like');if(lk){const on=lk.getAttribute('aria-pressed')!=='true';lk.setAttribute('aria-pressed',on);lk.querySelector('span').textContent=on?'Curti':'Curtir';try{const L=JSON.parse(localStorage.getItem('cl-likes')||'{}');on?L[lk.dataset.like]=1:delete L[lk.dataset.like];localStorage.setItem('cl-likes',JSON.stringify(L))}catch(_){}e.stopPropagation();return}const q=e.target.closest('.q2');if(q){if(q.classList.contains('sent'))return;const pop=q.closest('.pop'),say=pop.querySelector('.say'),j=q.dataset.x;q.classList.add('sent');const t=say.querySelector(`.t2[data-x="${j}"]`),a=say.querySelector(`.ans[data-x="${j}"]`),fit=()=>{say.style.justifyContent='flex-start';pop.style.minHeight=(say.scrollHeight+8)+'px';say.style.justifyContent=''};t.classList.add('show');fit();setTimeout(()=>{t.classList.remove('show');a.classList.add('show');const nx=say.querySelector(`.q2[data-x="${+j+1}"]`);if(nx)nx.classList.remove('wait');fit()},900);return}const x=e.target.closest('.x');if(x){closeSay(+x.dataset.i);return}const g=e.target.closest('.guide');if(g){openSay(+g.dataset.i);return}
   const say=e.target.closest('.say');if(say&&!e.target.closest('.msg,header')){closeSay(+say.id.slice(3))}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.pop.talk').forEach(p=>closeSay(+p.closest('.cx').id.slice(2)))});
@@ -52,15 +58,18 @@ const heads=G.fita;
 const one=heads.map(h=>`<span>${h}</span>`).join('');$('tape').innerHTML=one+one;
 const sb=$('sbar');const onS=()=>{const h=document.documentElement.scrollHeight-innerHeight;sb.style.setProperty('--p',h>0?scrollY/h:0)};addEventListener('scroll',()=>requestAnimationFrame(onS),{passive:true});onS();
 
-const cap=$('cap'),capD=cap.textContent;let lp=null,held=false;
+let lp=null,held=false;
 document.querySelectorAll('.ico').forEach(a=>{
-  const say=()=>{cap.textContent=a.querySelector('.tip').textContent.replace(/^(WhatsApp|Quiz|Simulador|News)/,'$1: ')};
-  a.addEventListener('mouseenter',say);a.addEventListener('focus',say);a.addEventListener('mouseleave',()=>cap.textContent=capD);
-  a.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')return;held=false;lp=setTimeout(()=>{held=true;document.querySelectorAll('.ico.show').forEach(x=>x.classList.remove('show'));a.classList.add('show');say()},380)});
+  a.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')return;held=false;lp=setTimeout(()=>{held=true;document.querySelectorAll('.ico.show').forEach(x=>x.classList.remove('show'));a.classList.add('show')},380)});
   ['pointerup','pointercancel','pointerleave'].forEach(t=>a.addEventListener(t,()=>clearTimeout(lp)));
   a.addEventListener('click',e=>{if(held){e.preventDefault();held=false}});
   a.addEventListener('contextmenu',e=>e.preventDefault());
 });
+const rail=$('rail');let lastY=scrollY,idle;
+$('railMo').addEventListener('click',()=>{const o=rail.classList.toggle('open');$('railMo').setAttribute('aria-expanded',o)});
+rail.addEventListener('click',e=>{if(e.target.closest('.xtra'))rail.classList.remove('open')});
+{const vis=new Set(),ob=new IntersectionObserver(es=>{for(const x of es)x.isIntersecting?vis.add(x.target):vis.delete(x.target);rail.classList.toggle('top',vis.size>0)});ob.observe(document.querySelector('.hero h1'));ob.observe($('destaques'));}
+addEventListener('scroll',()=>{if(innerWidth>=760){rail.classList.remove('away');return}const y=scrollY,d=y-lastY;lastY=y;if(d>6){rail.classList.add('away');rail.classList.remove('open')}else if(d<-6)rail.classList.remove('away');clearTimeout(idle);idle=setTimeout(()=>rail.classList.remove('away'),900)},{passive:true});
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('.ico'))document.querySelectorAll('.ico.show').forEach(x=>x.classList.remove('show'))});
 
 const root=document.documentElement,orig=root.getAttribute('data-theme'),tb=$('thBtn'),tm=$('thMenu');
