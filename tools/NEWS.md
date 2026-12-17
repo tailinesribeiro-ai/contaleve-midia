@@ -78,3 +78,6 @@ O bloco "O guia secreto das comidinhas naturais" fica entre o News e o "Prazer, 
 
 ## Do nosso blog (posts do Instagram)
 A seção "Do nosso blog" mostra os posts de explicação da Conta Leve, do mais novo para o mais antigo. Para cada post novo, acrescente em `posts` no giro.json: `data`, `formato` (Carrossel, Reel), `slides`, `link` do post, `capa` (o título da capa, com `<mark>` na parte destacada), `capa_sub`, `titulo` e `resumo` (duas frases). Antes de subir, confira se os números do post batem com as regras de produto deste manual.
+
+## Lancheira Leve (guia de férias)
+Página: https://contalevewt.vercel.app/lancheira/ (fonte em bio-src/lancheira/index.html; o build copia para bio/lancheira). Não aparece no Google (noindex). A pessoa pede pelo botão do WhatsApp na página da bio e recebe o link na conversa: é assim que o contato vira lead. As receitas, trocas e atividades ficam em listas no script da página (R, TROCAS, ATS).

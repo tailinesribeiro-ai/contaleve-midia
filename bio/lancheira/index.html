@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lancheira Leve · Conta Leve</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Guia de férias da Conta Leve: lanches rápidos, naturais e que cabem no bolso, com cardápio da semana, lista de compras e atividades com as crianças.">
+<meta property="og:title" content="Lancheira Leve · o guia de férias da Conta Leve">
+<meta property="og:description" content="Lanches rápidos, naturais e que cabem no bolso. Monte o cardápio da semana e a lista de compras sai pronta.">
+<meta property="og:image" content="https://contalevewt.vercel.app/img/og.jpg">
+<meta name="theme-color" content="#fff6e8">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff8ee;--ink:#2a1a0e;--soft:#6b5546;--line:rgba(42,26,14,.12);--card:#fffdf9;--org:#df7b3e;--red:#e9483b;--grn:#2f7d58;--grn2:#4fa77b;--yel:#fbe98a;--blu:#3d5fa8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;background:radial-gradient(60% 30% at 100% 0,#ffe2a8 0,transparent 70%),radial-gradient(50% 30% at 0 12%,#ffd3c4 0,transparent 70%),radial-gradient(60% 40% at 50% 100%,#e2f2df 0,transparent 70%),var(--bg);background-attachment:fixed;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;letter-spacing:-.03em;line-height:1.08;margin:0}
+em.s{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0;color:#c0562a}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px}
+section{padding:40px 0 6px}
+.kick{display:flex;align-items:center;gap:8px;margin:0 0 10px;font:500 12px "JetBrains Mono",monospace;color:var(--soft)}
+.kick::before{content:"";width:22px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--org),var(--grn2))}
+h2{font-size:clamp(28px,7vw,38px)}
+.intro{color:var(--soft);margin:10px 0 0;max-width:52ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:0 20px 40px -32px rgba(120,70,30,.6)}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+
+/* topo */
+.top{display:flex;align-items:center;justify-content:space-between;padding:16px 0 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:14px}
+.brand img{width:36px;height:36px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff}
+.brand small{display:block;font-weight:500;color:var(--soft);font-size:12px}
+.pdf{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:#fff;font-weight:600;font-size:14px}
+.hero{position:relative;padding:30px 0 10px}
+.seal{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:99px;background:var(--ink);color:#ffe9c4;font:600 13px Inter,sans-serif}
+.seal i{width:8px;height:8px;border-radius:50%;background:#8fd3aa}
+.hero h1{margin:16px 0 12px;font-size:clamp(46px,13vw,74px);letter-spacing:-.045em;max-width:9ch}
+.hero h1 em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:#c0562a}
+.hero p{margin:0;max-width:34ch;font-size:18px;color:var(--soft)}
+.hero .art{position:absolute;right:-8px;top:40px;width:min(40%,230px);transform:rotate(7deg);pointer-events:none}
+.by{display:flex;align-items:center;gap:10px;margin-top:20px;font-size:14px;color:var(--soft)}
+.by span{display:flex}.by img{width:34px;height:34px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--bg)}.by img+img{margin-left:-10px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:22px 0 4px;margin:0 -18px;padding-left:18px;padding-right:18px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;padding:9px 14px;border-radius:99px;background:rgba(255,255,255,.8);border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:14px}
+@media (max-width:460px){.hero .art{top:84px;width:34%;right:-22px;opacity:.9}.hero p{max-width:26ch}}
+
+/* regra de ouro */
+.gold{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;padding:18px;margin-top:26px}
+.gold .ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:#fff1c9;font-size:22px}
+.gold b{display:block;font:600 17px/1.3 "Space Grotesk",sans-serif}
+.gold p{margin:6px 0 0;color:var(--soft);font-size:15px}
+.src{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--soft)}
+
+/* cardápio */
+.step{margin-top:20px}
+.step>b{display:block;font:600 15px "Space Grotesk",sans-serif;margin-bottom:8px}
+.tg{display:flex;flex-wrap:wrap;gap:8px}
+.tg button{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 14px;border-radius:99px;border:1.5px solid var(--line);background:#fff;font-weight:600;font-size:14px;transition:.2s}
+.tg button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff6e8}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:99px;border:0;font-weight:700;font-size:15px;text-decoration:none}
+.btn.pri{color:#fff;background:linear-gradient(140deg,#8fd3aa,var(--grn2) 50%,var(--grn));box-shadow:0 14px 26px -14px rgba(47,125,88,.8)}
+.btn.sec{background:#fff;border:1.5px solid var(--line)}
+.days{display:grid;gap:12px;margin-top:18px}
+.day{padding:14px 14px 10px}
+.day h3{font-size:18px;display:flex;align-items:center;justify-content:space-between}
+.day h3 small{font:500 12px "JetBrains Mono",monospace;color:var(--soft)}
+.slot{display:grid;grid-template-columns:118px 1fr;gap:10px;align-items:center;padding:8px 0;border-top:1px dashed var(--line)}
+.slot:first-of-type{border-top:0}
+.slot>span{font-size:13px;font-weight:600;color:var(--soft)}
+.slot select{width:100%;min-height:42px;padding:0 34px 0 12px;border-radius:14px;border:1.5px solid var(--line);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236b5546' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center;appearance:none;-webkit-appearance:none;font:500 15px Inter,sans-serif;color:var(--ink)}
+.slot select:focus{outline:2px solid var(--org);outline-offset:1px}
+.empty{padding:16px;color:var(--soft);text-align:center}
+@media (min-width:640px){.days{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.slot{grid-template-columns:1fr;gap:6px}}
+
+/* lista */
+.list{padding:16px 16px 10px;margin-top:18px}
+.grp{margin-bottom:12px}
+.grp>b{display:block;font:500 12px "JetBrains Mono",monospace;color:var(--soft);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
+.it{display:flex;align-items:center;gap:10px;padding:7px 0;cursor:pointer}
+.it input{appearance:none;-webkit-appearance:none;flex:none;width:24px;height:24px;margin:0;border-radius:8px;border:2px solid #cdbba9;background:#fff;display:grid;place-items:center;cursor:pointer}
+.it input:checked{background:var(--grn2);border-color:var(--grn2)}
+.it input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.it span{flex:1}.it small{color:var(--soft);font-size:13px;white-space:nowrap}
+.it input:checked+span{text-decoration:line-through;color:var(--soft)}
+
+/* receitas */
+.recs{display:grid;gap:12px;margin-top:18px}
+.rec{overflow:hidden}
+.rec summary{list-style:none;display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;padding:14px;cursor:pointer}
+.rec summary::-webkit-details-marker{display:none}
+.rec .em{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:28px;background:#fff1de}
+.rec h3{font-size:18px}
+.rec .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
+.rec .tags span{padding:2px 8px;border-radius:99px;background:#f4ede4;font-size:12px;font-weight:600;color:var(--soft)}
+.rec .pl{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#f4ede4;transition:transform .3s}
+.rec[open] .pl{transform:rotate(45deg)}
+.rec .body{padding:0 16px 16px}
+.rec h4{margin:12px 0 6px;font:600 14px "Space Grotesk",sans-serif}
+.rec ul,.rec ol{margin:0;padding-left:20px}.rec li{margin:3px 0}
+.tip{margin-top:12px;padding:10px 12px;border-radius:14px;font-size:14px}
+.tip.k{background:#eef7e8}.tip.e{background:#fff4d6}
+.tip b{font-weight:700}
+
+/* trocas */
+.trs{display:grid;gap:10px;margin-top:18px}
+.tr{display:grid;grid-template-columns:1fr 28px 1fr;align-items:center;gap:6px;padding:12px}
+.tr .de{padding:10px;border-radius:14px;background:#f4ede4;color:var(--soft);font-size:14px;text-decoration:line-through;text-decoration-color:rgba(233,72,59,.6)}
+.tr .pa{padding:10px;border-radius:14px;background:#eef7e8;font-weight:600;font-size:14px}
+.tr .ar{text-align:center;color:var(--org);font-weight:700}
+.tr p{grid-column:1/-1;margin:2px 4px 0;font-size:13px;color:var(--soft)}
+.note{margin-top:12px;font-size:14px;color:var(--soft)}
+
+/* atividades */
+.ats{display:grid;gap:12px;margin-top:18px}
+@media (min-width:560px){.ats{grid-template-columns:1fr 1fr}}
+.at{padding:16px}
+.at .em{font-size:28px}
+.at h3{font-size:18px;margin:8px 0 6px}
+.at p{margin:0;color:var(--soft);font-size:15px}
+
+/* cuidados */
+.care{padding:16px 18px;margin-top:18px;background:#fff;border-left:5px solid var(--org)}
+.care ul{margin:0;padding-left:18px}.care li{margin:6px 0}
+
+/* fim */
+.end{margin:40px 0 0;padding:26px 20px;border-radius:30px;text-align:center;background:linear-gradient(150deg,#fff4dc,#ffe9df 55%,#e9f6e4)}
+.end h2{font-size:clamp(26px,7vw,34px)}
+.end p{color:var(--soft);margin:10px auto 18px;max-width:40ch}
+.end .acts{justify-content:center}
+footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--soft)}
+footer a{font-weight:600}
+.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,20px);opacity:0;padding:10px 16px;border-radius:99px;background:var(--ink);color:#fff6e8;font-size:14px;font-weight:600;transition:.3s;pointer-events:none;z-index:9}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.print-only,.pv{display:none}
+@media print{
+ body{background:#fff}.top .pdf,.chips,.acts,.end,.hero .art,.toast,.no-print{display:none!important}
+ .print-only{display:block}
+ section{padding-top:18px;break-inside:auto}.card{box-shadow:none}
+ .rec{break-inside:avoid}.rec .body{display:block!important}
+ .day,.tr,.at{break-inside:avoid}
+ .slot select{display:none}.pv{display:block!important;font-weight:600}
+ .days{grid-template-columns:1fr 1fr}.slot{grid-template-columns:1fr;gap:2px}
+ .intro{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="../"><img src="../img/casal.jpg" alt=""><span>Conta Leve<small>Tailine e Wesley</small></span></a>
+    <button class="pdf" id="pdf" type="button"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Salvar em PDF</button>
+  </div>
+
+  <header class="hero">
+    <svg class="art" viewBox="0 0 220 220" aria-hidden="true"><ellipse cx="110" cy="196" rx="86" ry="12" fill="rgba(42,26,14,.1)"/><rect x="26" y="70" width="168" height="118" rx="26" fill="#8fd3aa"/><rect x="26" y="70" width="168" height="40" rx="20" fill="#4fa77b"/><path d="M80 70V54a14 14 0 0 1 14-14h32a14 14 0 0 1 14 14v16" stroke="#2f7d58" stroke-width="9" fill="none" stroke-linecap="round"/><rect x="42" y="122" width="62" height="50" rx="12" fill="#fff"/><circle cx="60" cy="140" r="10" fill="#e9483b"/><circle cx="84" cy="150" r="12" fill="#f3b46c"/><rect x="114" y="122" width="62" height="50" rx="12" fill="#fff"/><path d="M126 160c8-18 30-18 38 0" fill="#ffd98a"/><circle cx="145" cy="138" r="7" fill="#8fd3aa"/><circle cx="182" cy="52" r="20" fill="#e9483b"/><path d="M182 32c2-8 8-12 14-12" stroke="#2f7d58" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+    <span class="seal"><i></i>Guia de férias · grátis</span>
+    <h1>Lancheira <em>Leve</em></h1>
+    <p>Lanches rápidos, naturais e que cabem no bolso, para as férias das crianças em casa.</p>
+    <div class="by"><span><img src="../img/tailine.jpg" alt=""><img src="../img/wesley.jpg" alt=""></span>Feito com carinho pela Tailine e pelo Wesley</div>
+  </header>
+  <nav class="chips" aria-label="Partes do guia">
+    <a href="#cardapio">🗓️ Cardápio da semana</a><a href="#lista">🛒 Lista de compras</a><a href="#receitas">🥣 Receitas</a><a href="#trocas">🔁 Trocas</a><a href="#atividades">🧑‍🍳 Com as crianças</a>
+  </nav>
+
+  <div class="gold card">
+    <span class="ic" aria-hidden="true">✨</span>
+    <div><b>A ideia por trás do guia</b>
+    <p>Comida de verdade, feita em casa, com o que a feira e o mercado oferecem de mais simples. É a regra de ouro do Guia Alimentar do Ministério da Saúde: preferir alimentos in natura ou minimamente processados e preparações caseiras aos ultraprocessados. E de quebra, a lancheira fica mais leve no bolso.</p>
+    <a class="src" href="https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf" target="_blank" rel="noopener">Fonte: Guia Alimentar para a População Brasileira, Ministério da Saúde</a></div>
+  </div>
+
+  <section id="cardapio">
+    <p class="kick">Passo 1</p>
+    <h2>Monte o cardápio <em class="s">da semana</em></h2>
+    <p class="intro">Planeje por refeição, como quem organiza a casa: escolha quais lanches você quer resolver e em quais dias. A gente sugere, você ajusta.</p>
+    <div class="step no-print"><b>Quais refeições você quer planejar?</b><div class="tg" id="tgM"></div></div>
+    <div class="step no-print"><b>Quais dias?</b><div class="tg" id="tgD"></div></div>
+    <div class="acts no-print">
+      <button class="btn pri" id="auto" type="button">✨ Montar sugestão</button>
+      <button class="btn sec" id="clear" type="button">Limpar</button>
+    </div>
+    <div class="days" id="days"></div>
+  </section>
+
+  <section id="lista">
+    <p class="kick">Passo 2</p>
+    <h2>Sua lista de compras <em class="s">sai pronta</em></h2>
+    <p class="intro">Ela muda sozinha conforme o cardápio. O número ao lado mostra em quantos lanches da semana o item aparece, para você calcular a quantidade.</p>
+    <div class="list card" id="list"></div>
+    <div class="acts no-print">
+      <a class="btn pri" id="sendList" href="#" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.9A11.82 11.82 0 0 0 12.05 0Zm0 21.79a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 5.45 0 9.88 4.43 9.88 9.89 0 5.45-4.44 9.88-9.89 9.88Z"/></svg>Mandar a lista no WhatsApp</a>
+    </div>
+  </section>
+
+  <section id="receitas">
+    <p class="kick">As receitas</p>
+    <h2>Rápidas, simples e <em class="s">de verdade</em></h2>
+    <p class="intro">Toque numa receita para abrir. Cada uma tem a parte que a criança pode fazer junto.</p>
+    <div class="recs" id="recs"></div>
+  </section>
+
+  <section id="trocas">
+    <p class="kick">Trocas inteligentes</p>
+    <h2>Troque o pacote <em class="s">pela panela</em></h2>
+    <p class="intro">Não precisa mudar tudo de uma vez. Uma troca por semana já faz diferença na lancheira e no carrinho.</p>
+    <div class="trs" id="trs"></div>
+    <p class="note">Na maioria das vezes, a versão caseira rende mais porções pelo mesmo dinheiro. Mas o preço muda de mercado para mercado: vale fazer o teste no seu e anotar.</p>
+  </section>
+
+  <section id="atividades">
+    <p class="kick">Com as crianças</p>
+    <h2>Férias com a mão <em class="s">na massa</em></h2>
+    <p class="intro">Criança que ajuda a preparar costuma ter mais vontade de provar. E vira programa de férias.</p>
+    <div class="ats" id="ats"></div>
+  </section>
+
+  <section id="cuidados">
+    <p class="kick">Cuidados importantes</p>
+    <h2>Para curtir <em class="s">com segurança</em></h2>
+    <div class="care card">
+      <ul>
+        <li><b>Fogão, forno, faca e liquidificador ficam com um adulto.</b> A criança ajuda nas etapas frias: lavar, amassar, misturar e montar.</li>
+        <li><b>Uva, tomate-cereja e outros alimentos redondinhos:</b> para os pequenos, corte em quatro no sentido do comprimento. Pipoca e castanhas inteiras não são indicadas para crianças pequenas, pelo risco de engasgo.</li>
+        <li><b>Menores de 2 anos:</b> o Guia Alimentar para Crianças Brasileiras Menores de 2 Anos, do Ministério da Saúde, orienta não oferecer açúcar nem alimentos ultraprocessados. Mel não deve ser oferecido antes de 1 ano.</li>
+        <li><b>Alergia ou restrição alimentar:</b> adapte as receitas com a orientação do pediatra ou de um nutricionista.</li>
+      </ul>
+      <p class="note">Este guia traz ideias práticas de lanche para o dia a dia e não substitui a orientação de um profissional de saúde.</p>
+    </div>
+  </section>
+
+  <div class="end">
+    <h2>Gostou da <em class="s">Lancheira Leve?</em></h2>
+    <p>Manda para outra mãe, pai ou avó que vai passar as férias com as crianças em casa.</p>
+    <div class="acts">
+      <a class="btn pri" id="share" href="#" target="_blank" rel="noopener">Compartilhar no WhatsApp</a>
+      <a class="btn sec" href="../">Ver mais da Conta Leve</a>
+    </div>
+  </div>
+  <footer>Conta Leve, por Tailine e Wesley · Feira de Santana · <a href="https://www.instagram.com/contaleve.wt/" target="_blank" rel="noopener">@contaleve.wt</a><br>Economizar pode ser leve e do seu jeito.</footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(()=>{
+const $=i=>document.getElementById(i);
+const MEALS=[['cafe','☀️','Café da manhã'],['lm','🍎','Lanche da manhã'],['lt','🍪','Lanche da tarde'],['ln','🌙','Lanche da noite']];
+const DAYS=['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'];
+const DAYN={Seg:'Segunda',Ter:'Terça',Qua:'Quarta',Qui:'Quinta',Sex:'Sexta','Sáb':'Sábado',Dom:'Domingo'};
+const SEC={h:'Hortifruti',m:'Mercearia',g:'Geladeira',p:'Padaria'};
+// receita: id, nome, emoji, tempo, refeições, ingredientes [texto, item da lista, seção], passos, criança, dica
+const R=[
+ {id:'panqueca',n:'Panqueca de banana',e:'🥞',t:'10 min',r:['cafe','lt'],tags:['Frigideira','Sem açúcar'],i:[['1 banana bem madura','Banana','h'],['1 ovo','Ovos','g'],['2 colheres (sopa) de aveia','Aveia em flocos','m'],['Canela a gosto','Canela em pó','m']],p:['Amasse a banana com um garfo.','Misture o ovo, a aveia e a canela.','Despeje pequenas porções na frigideira antiaderente untada, em fogo baixo, e doure dos dois lados.'],c:'Amassar a banana e misturar a massa.',d:'Banana bem madura, aquela que fica barata no fim da feira, deixa a panqueca docinha sem açúcar.'},
+ {id:'cuscuz',n:'Cuscuz com ovo',e:'🌽',t:'15 min',r:['cafe','ln'],tags:['Cuscuzeira','Bem nordestino'],i:[['1 xícara de flocão de milho','Flocão de milho','m'],['Água e sal','Sal','m'],['1 ovo por pessoa','Ovos','g']],p:['Hidrate o flocão com água e uma pitada de sal por 5 minutos, até ficar úmido e soltinho.','Leve à cuscuzeira por cerca de 10 minutos.','Sirva com ovo mexido ou cozido.'],c:'Misturar o flocão com a água, com as mãos.',d:'Um pacote de flocão rende vários cafés da semana.'},
+ {id:'tapioca',n:'Tapioca com queijo e tomate',e:'🫓',t:'10 min',r:['cafe','lt','ln'],tags:['Frigideira'],i:[['3 colheres (sopa) de goma de tapioca','Goma de tapioca','m'],['Queijo coalho ou muçarela','Queijo','g'],['Tomate picadinho','Tomate','h']],p:['Peneire a goma na frigideira quente, sem óleo, formando um disco.','Quando grudar, vire e recheie com o queijo e o tomate.','Dobre ao meio e sirva.'],c:'Escolher e montar o recheio.',d:'Rende com pouco recheio: um pedaço de queijo vale para várias tapiocas.'},
+ {id:'paoqueijo',n:'Pão de queijo de frigideira',e:'🧀',t:'10 min',r:['cafe','lt'],tags:['Frigideira','3 ingredientes'],i:[['1 ovo','Ovos','g'],['2 colheres (sopa) de goma de tapioca','Goma de tapioca','m'],['2 colheres (sopa) de queijo ralado','Queijo','g']],p:['Bata o ovo com um garfo e misture a goma e o queijo, com uma pitada de sal.','Despeje na frigideira antiaderente untada, tampe e deixe em fogo baixo.','Quando firmar, vire e doure o outro lado.'],c:'Bater tudo com o garfo.',d:'Usa os mesmos ingredientes da tapioca: uma compra, dois lanches.'},
+ {id:'espetinho',n:'Espetinho de frutas',e:'🍓',t:'10 min',r:['lm','lt'],tags:['Sem fogo','A criança faz'],i:[['Frutas da estação: banana, manga, mamão, melancia','Frutas da estação','h'],['Palitos sem ponta ou canudos','Palitos sem ponta','m']],p:['Lave e corte as frutas em cubos.','Monte os espetinhos alternando as cores.'],c:'Montar os espetinhos inteiros, com palito sem ponta.',d:'Fruta da estação é a mais barata e a mais gostosa da feira.'},
+ {id:'picole',n:'Picolé de fruta com iogurte',e:'🍧',t:'10 min + 4 h no congelador',r:['lt'],tags:['Liquidificador','Congelador'],i:[['1 pote de iogurte natural (170 g)','Iogurte natural','g'],['1 xícara de fruta: manga, morango ou banana','Frutas da estação','h']],p:['Bata o iogurte com a fruta.','Coloque em forminhas de picolé, ou na forma de gelo para mini picolés.','Leve ao congelador por pelo menos 4 horas.'],c:'Escolher a fruta e encher as forminhas.',d:'Forminha de gelo vira mini picolé e evita comprar forma nova.'},
+ {id:'potinho',n:'Potinho de iogurte, fruta e aveia',e:'🥣',t:'5 min',r:['cafe','lm'],tags:['Sem fogo','A criança faz'],i:[['Iogurte natural','Iogurte natural','g'],['Fruta picada','Frutas da estação','h'],['Aveia em flocos','Aveia em flocos','m']],p:['Num copo, faça camadas de iogurte, fruta e aveia.','Repita até encher.'],c:'Montar as camadas do jeito que quiser.',d:'Iogurte natural de pote grande costuma render mais que os potinhos individuais.'},
+ {id:'pipoca',n:'Pipoca de panela',e:'🍿',t:'10 min',r:['lt'],tags:['Panela','Para os maiores'],i:[['½ xícara de milho de pipoca','Milho de pipoca','m'],['2 colheres (sopa) de óleo','Óleo','m'],['Sal a gosto','Sal','m']],p:['Aqueça o óleo com 3 grãos de milho na panela tampada.','Quando estourarem, junte o resto do milho e tampe.','Balance a panela de vez em quando e desligue quando os estouros diminuírem.'],c:'Temperar a pipoca já pronta, sacudindo num saquinho.',d:'Costuma sair bem mais em conta que a de micro-ondas, e você escolhe o sal.'},
+ {id:'chips',n:'Chips de batata-doce',e:'🍠',t:'30 min',r:['lt'],tags:['Forno ou air fryer'],i:[['1 batata-doce','Batata-doce','h'],['Fio de azeite','Azeite','m'],['Sal a gosto','Sal','m']],p:['Corte a batata-doce em rodelas bem finas.','Tempere com azeite e sal e espalhe numa assadeira, sem sobrepor.','Asse a 200 °C por cerca de 25 minutos, virando na metade (ou na air fryer, de 15 a 20 minutos).'],c:'Temperar e arrumar as rodelas na assadeira.',d:'Uma batata-doce rende uma tigela cheia.'},
+ {id:'bolo',n:'Bolo de banana de liquidificador',e:'🍌',t:'45 min',r:['cafe','lt'],tags:['Forno','Rende a semana'],i:[['3 bananas maduras','Banana','h'],['3 ovos','Ovos','g'],['½ xícara de óleo','Óleo','m'],['2 xícaras de aveia em flocos','Aveia em flocos','m'],['1 colher (sopa) de fermento em pó','Fermento em pó','m'],['Canela a gosto','Canela em pó','m']],p:['Bata as bananas, os ovos, o óleo e a canela no liquidificador.','Misture a aveia e, por último, o fermento, sem bater.','Asse em forma untada a 180 °C por cerca de 35 minutos.'],c:'Descascar as bananas e colocar os ingredientes no copo do liquidificador.',d:'Um bolo rende o lanche de vários dias: guarde em pote fechado.'},
+ {id:'sanduiche',n:'Sanduíche natural de frango',e:'🥪',t:'15 min',r:['lm','ln'],tags:['Sem fogo','Aproveita sobras'],i:[['Pão de forma ou francês','Pão','p'],['Frango cozido desfiado','Frango','g'],['Cenoura ralada','Cenoura','h'],['Requeijão ou iogurte natural','Requeijão','g']],p:['Misture o frango desfiado com a cenoura e o requeijão.','Recheie o pão.'],c:'Ralar a cenoura, com o adulto por perto, e rechear.',d:'Use o frango que sobrou do almoço: zero desperdício.'},
+ {id:'palitinhos',n:'Palitinhos com pastinha de iogurte',e:'🥕',t:'10 min',r:['lm','lt'],tags:['Sem fogo'],i:[['Cenoura e pepino em palitos','Cenoura','h'],['Pepino','Pepino','h'],['Iogurte natural','Iogurte natural','g'],['Limão, sal e cheiro-verde','Limão','h']],p:['Corte a cenoura e o pepino em palitos.','Misture o iogurte com gotas de limão, sal e cheiro-verde picado.','Sirva os palitos para mergulhar na pastinha.'],c:'Misturar a pastinha e arrumar os palitos no prato.',d:'Legume em palito vira brincadeira e some do prato.'},
+ {id:'agua',n:'Água saborizada',e:'🍋',t:'5 min',r:['lm','lt'],tags:['Sem fogo','A criança faz'],i:[['Água gelada','','m'],['Rodelas de laranja ou limão','Limão','h'],['Folhas de hortelã','Hortelã','h']],p:['Coloque as frutas e a hortelã numa jarra com água.','Deixe na geladeira por 30 minutos.'],c:'Escolher as frutas e montar a jarra.',d:'Troca o suco de caixinha e reaproveita a fruta que está sobrando.'},
+ {id:'mingau',n:'Mingau de aveia com banana',e:'🥛',t:'10 min',r:['cafe','ln'],tags:['Panela'],i:[['1 copo de leite','Leite','g'],['2 colheres (sopa) de aveia','Aveia em flocos','m'],['½ banana amassada','Banana','h'],['Canela a gosto','Canela em pó','m']],p:['Leve o leite e a aveia ao fogo baixo, mexendo, até engrossar.','Desligue e misture a banana amassada e a canela.'],c:'Amassar a banana.',d:'A banana adoça o mingau sem precisar de açúcar.'},
+ {id:'biscoito',n:'Biscoito de banana e aveia',e:'🍪',t:'25 min',r:['lm','lt'],tags:['Forno','2 ingredientes'],i:[['2 bananas maduras','Banana','h'],['1 xícara de aveia em flocos','Aveia em flocos','m']],p:['Amasse as bananas e misture a aveia até dar liga.','Faça bolinhas, achate numa assadeira untada.','Asse a 180 °C por 15 a 20 minutos, até dourar a base.'],c:'Fazer as bolinhas e achatar.',d:'Dois ingredientes, uma assadeira cheia.'}
+];
+const RB=Object.fromEntries(R.map(x=>[x.id,x]));
+const TROCAS=[['Suco de caixinha','Água saborizada ou suco da fruta','Você escolhe a fruta e não precisa de açúcar.'],['Biscoito recheado','Biscoito de banana e aveia','Doce da própria fruta e uma assadeira cheia.'],['Salgadinho de pacote','Pipoca de panela ou chips de batata-doce','Crocante do mesmo jeito, e você controla o sal.'],['Iogurte adoçado de bandeja','Iogurte natural com fruta','O pote grande rende vários lanches.'],['Picolé de mercado','Picolé de fruta com iogurte','Feito em casa, na forminha de gelo.'],['Achocolatado de caixinha','Vitamina de banana com leite','Mais simples e com ingredientes que você conhece.'],['Macarrão instantâneo','Cuscuz com ovo','Pronto quase no mesmo tempo, e sustenta mais.'],['Bolinho embalado','Bolo de banana de liquidificador','Um bolo resolve vários dias da semana.']];
+const ATS=[['👩‍🍳','Chef do dia','Cada dia, uma criança escolhe o lanche do cardápio e ajuda a preparar. Vale avental e chapéu de papel.'],['🌈','Arco-íris na lancheira','Desafio da semana: juntar três cores diferentes no lanche. Quem consegue mais cores?'],['🔎','Detetive de rótulo','Para quem já lê: os ingredientes aparecem do que tem mais para o que tem menos. Procurem juntos onde o açúcar aparece na lista.'],['🧺','Feira com lista','Leve a criança à feira com a lista de compras do guia e deixe ela escolher a fruta da semana.'],['🌱','Horta no copinho','Plantem cheiro-verde num pote reaproveitado ou feijão no algodão. Dá para acompanhar crescer durante as férias.'],['🧃','Lancheira sem lixo','Usem potes e garrafinha reutilizáveis e contem, no fim da semana, quantas embalagens deixaram de ir para o lixo.']];
+
+// estado
+let S={m:['cafe','lt'],d:['Seg','Ter','Qua','Qui','Sex'],plan:{},ok:{}};
+try{const x=JSON.parse(localStorage.getItem('lancheira-leve')||'null');if(x&&x.m&&x.d)S={...S,...x}}catch(e){}
+const save=()=>{try{localStorage.setItem('lancheira-leve',JSON.stringify(S))}catch(e){}};
+const key=(d,m)=>d+'|'+m;
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),1800)};
+
+function tgl(){
+ $('tgM').innerHTML=MEALS.map(([k,e,n])=>`<button type="button" data-m="${k}" aria-pressed="${S.m.includes(k)}">${e} ${n}</button>`).join('');
+ $('tgD').innerHTML=DAYS.map(d=>`<button type="button" data-d="${d}" aria-pressed="${S.d.includes(d)}">${d}</button>`).join('');
+}
+function days(){
+ const ms=MEALS.filter(x=>S.m.includes(x[0])),ds=DAYS.filter(d=>S.d.includes(d));
+ if(!ms.length||!ds.length){$('days').innerHTML='<div class="empty card">Escolha pelo menos uma refeição e um dia.</div>';return}
+ $('days').innerHTML=ds.map(d=>{const n=ms.filter(([k])=>S.plan[key(d,k)]).length;return `<div class="day card"><h3>${DAYN[d]}<small>${n}/${ms.length}</small></h3>${ms.map(([k,e,nm])=>{const v=S.plan[key(d,k)]||'';return `<label class="slot"><span>${e} ${nm}</span><select data-k="${key(d,k)}" aria-label="${DAYN[d]}, ${nm}"><option value="">Escolher…</option>${R.filter(x=>x.r.includes(k)).map(x=>`<option value="${x.id}"${x.id===v?' selected':''}>${x.e} ${x.n}</option>`).join('')}</select><span class="pv">${v?RB[v].e+' '+RB[v].n:'—'}</span></label>`}).join('')}</div>`}).join('');
+}
+function used(){const c={};for(const d of S.d)for(const m of S.m){const id=S.plan[key(d,m)];if(id)c[id]=(c[id]||0)+1}return c}
+function list(){
+ const c=used(),items={};
+ for(const [id,n] of Object.entries(c))for(const [,it,sec] of RB[id].i){if(!it)continue;items[it]=items[it]||{sec,n:0};items[it].n+=n}
+ const keys=Object.keys(items);
+ if(!keys.length){$('list').innerHTML='<p class="empty" style="margin:0">Monte o cardápio ali em cima e a lista aparece aqui.</p>';return []}
+ const out=[];
+ $('list').innerHTML=Object.keys(SEC).filter(s=>keys.some(k=>items[k].sec===s)).map(s=>`<div class="grp"><b>${SEC[s]}</b>${keys.filter(k=>items[k].sec===s).sort((a,b)=>a.localeCompare(b)).map(k=>{out.push([k,items[k].n]);return `<label class="it"><input type="checkbox" data-ok="${k}"${S.ok[k]?' checked':''}><span>${k}</span><small>${items[k].n}×</small></label>`}).join('')}</div>`).join('');
+ return out;
+}
+function sendLink(out){
+ const lines=out.filter(([k])=>!S.ok[k]).map(([k,n])=>`▢ ${k} (${n}×)`);
+ const txt=`🛒 Lista da Lancheira Leve\n\n${lines.join('\n')||'Tudo comprado!'}\n\nMonte a sua: https://contalevewt.vercel.app/lancheira/`;
+ $('sendList').href='https://wa.me/?text='+encodeURIComponent(txt);
+}
+function all(){tgl();days();sendLink(list())}
+
+// sugestão: varia e evita repetir o mesmo lanche em dias seguidos
+function auto(){
+ const ds=DAYS.filter(d=>S.d.includes(d));
+ for(const m of S.m){const op=R.filter(x=>x.r.includes(m)).map(x=>x.id);let prev=null,pool=[];
+  for(const d of ds){if(!pool.length)pool=op.slice().sort(()=>Math.random()-.5);let i=pool.findIndex(x=>x!==prev);if(i<0)i=0;const id=pool.splice(i,1)[0];S.plan[key(d,m)]=id;prev=id}}
+ save();all();toast('Cardápio montado! Troque o que quiser.');
+}
+
+document.addEventListener('click',e=>{
+ const m=e.target.closest('[data-m]'),d=e.target.closest('[data-d]');
+ if(m){const k=m.dataset.m;S.m=S.m.includes(k)?S.m.filter(x=>x!==k):[...S.m,k];save();all()}
+ if(d){const k=d.dataset.d;S.d=S.d.includes(k)?S.d.filter(x=>x!==k):[...S.d,k];save();all()}
+});
+$('days').addEventListener('change',e=>{const s=e.target.closest('select');if(!s)return;s.value?S.plan[s.dataset.k]=s.value:delete S.plan[s.dataset.k];save();days();sendLink(list())});
+$('list').addEventListener('change',e=>{const c=e.target.closest('[data-ok]');if(!c)return;c.checked?S.ok[c.dataset.ok]=1:delete S.ok[c.dataset.ok];save();sendLink(list())});
+$('auto').addEventListener('click',auto);
+$('clear').addEventListener('click',()=>{S.plan={};S.ok={};save();all();toast('Cardápio limpo.')});
+$('pdf').addEventListener('click',()=>{document.querySelectorAll('.rec').forEach(x=>x.open=true);setTimeout(()=>print(),150)});
+
+$('recs').innerHTML=R.map(x=>`<details class="rec card" id="r-${x.id}"><summary><span class="em" aria-hidden="true">${x.e}</span><span><h3>${x.n}</h3><span class="tags"><span>⏱ ${x.t}</span>${x.tags.map(t=>`<span>${t}</span>`).join('')}</span></span><span class="pl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="body"><h4>Ingredientes</h4><ul>${x.i.map(i=>`<li>${i[0]}</li>`).join('')}</ul><h4>Modo de fazer</h4><ol>${x.p.map(p=>`<li>${p}</li>`).join('')}</ol><div class="tip k"><b>A criança ajuda:</b> ${x.c}</div><div class="tip e"><b>Dica que economiza:</b> ${x.d}</div></div></details>`).join('');
+$('trs').innerHTML=TROCAS.map(([a,b,c])=>`<div class="tr card"><span class="de">${a}</span><span class="ar" aria-label="troque por">→</span><span class="pa">${b}</span><p>${c}</p></div>`).join('');
+$('ats').innerHTML=ATS.map(([e,h,p])=>`<div class="at card"><span class="em" aria-hidden="true">${e}</span><h3>${h}</h3><p>${p}</p></div>`).join('');
+$('share').href='https://wa.me/?text='+encodeURIComponent('Achei esse guia de lanches para as férias das crianças, com cardápio da semana e lista de compras pronta. É de graça, da Conta Leve: https://contalevewt.vercel.app/lancheira/');
+all();
+})();
+</script>
+</body>
+</html>

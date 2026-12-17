@@ -11,6 +11,17 @@ g=json.load(open(os.path.join(SRC,'giro.json'),encoding='utf-8'))
 for c in g['conexoes']:
     for k in ('a','b','rotulo','cruza','dia'): assert k in c, f'conexão sem {k}'
 s=s.replace('{{GIRO}}',json.dumps(g,ensure_ascii=False,separators=(',',':')))
+# Lancheira Leve (bio-src/lancheira -> bio/lancheira)
+L=open(os.path.join(SRC,'lancheira','index.html'),encoding='utf-8').read()
+if '--lancheira' in sys.argv:
+    out=sys.argv[sys.argv.index('--lancheira')+1]
+    for k,f in IMGS.items():
+        mime='image/png' if f.endswith('.png') else 'image/jpeg'
+        L=L.replace('{{'+k+'}}',f'data:{mime};base64,'+base64.b64encode(open(os.path.join(SRC,'img',f),'rb').read()).decode())
+    open(out,'w',encoding='utf-8').write(L); print('lancheira ->',out); sys.exit()
+for k,f in IMGS.items(): L=L.replace('{{'+k+'}}','../img/'+f)
+os.makedirs(os.path.join(OUT,'lancheira'),exist_ok=True)
+open(os.path.join(OUT,'lancheira','index.html'),'w',encoding='utf-8').write(L)
 if '--single' in sys.argv:
     out=sys.argv[sys.argv.index('--single')+1]
     for k,f in IMGS.items():
