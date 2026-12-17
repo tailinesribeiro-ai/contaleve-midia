@@ -300,6 +300,34 @@ header.hero{overflow-x:clip;overflow-y:visible}
 
 
 <style>
+.gs{position:relative;overflow:hidden;border-radius:32px;padding:26px 22px 22px;color:#2a1a0e;background:radial-gradient(90% 70% at 100% 0,#ffe2a8 0,transparent 60%),radial-gradient(80% 70% at 0 100%,#ffc9b8 0,transparent 60%),linear-gradient(150deg,#fff4dc,#ffe9df 55%,#e9f6e4);box-shadow:0 30px 60px -34px rgba(189,95,42,.65)}
+.gs::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;background:conic-gradient(from var(--a),#f3b46c,#df7b3e,#e9a0a8,#8fd3aa,#f3b46c);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:rot 5s linear infinite;pointer-events:none}
+.gs .seal{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:#2a1a0e;color:#ffe9c4;font:600 13px Inter,sans-serif}
+.gs .seal i{width:8px;height:8px;border-radius:50%;background:#8fd3aa;animation:ping 2s infinite}
+.gs h2{color:#2a1a0e;font-size:clamp(30px,8vw,44px);margin:14px 0 10px;max-width:13ch}
+.gs h2 em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;color:#c0562a;letter-spacing:0}
+.gs p{margin:0;max-width:40ch;font-size:16px;color:#5b4636}
+.gs .art{position:absolute;right:-14px;top:18px;width:min(42%,190px);transform:rotate(8deg)}
+.gs .pills{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 18px;padding:0;list-style:none}
+.gs .pills li{padding:7px 12px;border-radius:99px;background:rgba(255,255,255,.75);font-size:14px;font-weight:600;color:#2a1a0e}
+.gs .get{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:99px;text-decoration:none;font-weight:700;font-size:17px;color:#fff;background:linear-gradient(140deg,#8fd3aa,#4fa77b 50%,#2f7d58);box-shadow:0 16px 30px -14px rgba(47,125,88,.8);overflow:hidden}
+.gs .get::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-50%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);animation:sweep 3.8s ease-in-out infinite}
+.gs small{display:block;text-align:center;margin-top:10px;font-size:13px;color:#7a6252}
+@media (max-width:420px){.gs .art{width:34%;top:58px;right:-18px;opacity:.95}.gs h2{max-width:11ch}}
+</style>
+<section class="wrap" id="guia">
+  <div class="gs">
+    <svg class="art" viewBox="0 0 200 200" aria-hidden="true"><ellipse cx="100" cy="150" rx="84" ry="16" fill="rgba(42,26,14,.12)"/><path d="M22 92h156l-12 56a14 14 0 0 1-14 11H48a14 14 0 0 1-14-11z" fill="#fff"/><path d="M22 92h156" stroke="#df7b3e" stroke-width="6" stroke-linecap="round"/><circle cx="62" cy="82" r="22" fill="#e9483b"/><path d="M62 60c2-8 8-12 14-12" stroke="#4fa77b" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="104" cy="74" r="24" fill="#f3b46c"/><circle cx="96" cy="68" r="6" fill="#ffd98a"/><ellipse cx="146" cy="80" rx="22" ry="16" fill="#8fd3aa" transform="rotate(-20 146 80)"/><path d="M134 84c8-6 18-8 26-6" stroke="#2f7d58" stroke-width="3" fill="none"/><circle cx="84" cy="118" r="7" fill="#c0562a"/><circle cx="118" cy="122" r="6" fill="#e9483b"/><circle cx="140" cy="116" r="5" fill="#f3b46c"/></svg>
+    <span class="seal"><i></i>Grátis · edição especial de férias</span>
+    <h2>O guia <em>secreto</em> das comidinhas naturais</h2>
+    <p>Lanches e comidinhas rápidas, naturais e baratas para as férias das crianças, com trocas inteligentes que deixam o mercado mais leve.</p>
+    <ul class="pills"><li>Prontas em minutos</li><li>Ingredientes naturais</li><li>Trocas que economizam</li></ul>
+    <a class="get" href="https://wa.me/5575998398933?text=Oi!%20Quero%20o%20Guia%20Secreto%20das%20comidinhas%20naturais%20da%20Conta%20Leve." target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.9A11.82 11.82 0 0 0 12.05 0Zm0 21.79a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 5.45 0 9.88 4.43 9.88 9.89 0 5.45-4.44 9.88-9.89 9.88Z"/></svg>Quero o guia secreto</a>
+    <small>Toque e peça pelo WhatsApp. Quem pedir primeiro recebe primeiro.</small>
+  </div>
+</section>
+
+<style>
 .pp2{display:grid;gap:12px;margin-top:20px}
 .pcard{position:relative;border-radius:26px;overflow:hidden;padding-left:38%;min-height:220px}
 .pcard img{position:absolute;left:0;top:0;width:38%;height:100%;object-fit:cover;object-position:50% 12%;display:block}

@@ -62,4 +62,10 @@ Conteúdo educativo. Não citar bancos ou marcas (Tai trabalha no Nubank e tem C
 - WhatsApp: (75) 99839-8933.
 
 ## Quantidade e ritmo
-Edição da semana de domingo a sábado. Entre 4 e 6 conexões. Ao longo da semana, dá para trocar ou acrescentar 1 ou 2 conexões novas e tirar as vencidas. Sempre atualize a `fita` junto.
+Edição da semana de domingo a sábado. Entre 4 e 7 conexões. Ao longo da semana, dá para trocar ou acrescentar 1 ou 2 conexões novas e tirar as vencidas. Sempre atualize a `fita` junto.
+
+## Curadoria da muse.ai (Guilt)
+A Tai e o Guilt mantêm uma curadoria em https://muse.ai/library/artifacts/dash-tai-e-guilt (aba "Notícias do dia"). Notícias marcadas "Pronta para a página" são candidatas; "Publicada" já estão no ar. Notícias de férias ficam com o Guilt e não entram no News. Antes de subir qualquer item, confira a fonte: quando a curadoria cita um número ou uma lei que não dá para confirmar, escreva só o que dá para provar e avise a Tai.
+
+## Guia secreto (isca de contato)
+O bloco "O guia secreto das comidinhas naturais" fica entre o News e o "Prazer, somos". O botão abre o WhatsApp com "Quero o Guia Secreto". Ao trocar de isca, mude o título, os três itens e a mensagem do botão.

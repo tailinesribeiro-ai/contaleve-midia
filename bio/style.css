@@ -202,6 +202,22 @@ header.hero{overflow-x:clip;overflow-y:visible}
 .weekly{color:var(--soft);font-size:15px;margin:16px 0 0}.weekly a{color:var(--cu);font-weight:700}
 
 
+.gs{position:relative;overflow:hidden;border-radius:32px;padding:26px 22px 22px;color:#2a1a0e;background:radial-gradient(90% 70% at 100% 0,#ffe2a8 0,transparent 60%),radial-gradient(80% 70% at 0 100%,#ffc9b8 0,transparent 60%),linear-gradient(150deg,#fff4dc,#ffe9df 55%,#e9f6e4);box-shadow:0 30px 60px -34px rgba(189,95,42,.65)}
+.gs::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;background:conic-gradient(from var(--a),#f3b46c,#df7b3e,#e9a0a8,#8fd3aa,#f3b46c);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:rot 5s linear infinite;pointer-events:none}
+.gs .seal{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:#2a1a0e;color:#ffe9c4;font:600 13px Inter,sans-serif}
+.gs .seal i{width:8px;height:8px;border-radius:50%;background:#8fd3aa;animation:ping 2s infinite}
+.gs h2{color:#2a1a0e;font-size:clamp(30px,8vw,44px);margin:14px 0 10px;max-width:13ch}
+.gs h2 em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;color:#c0562a;letter-spacing:0}
+.gs p{margin:0;max-width:40ch;font-size:16px;color:#5b4636}
+.gs .art{position:absolute;right:-14px;top:18px;width:min(42%,190px);transform:rotate(8deg)}
+.gs .pills{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 18px;padding:0;list-style:none}
+.gs .pills li{padding:7px 12px;border-radius:99px;background:rgba(255,255,255,.75);font-size:14px;font-weight:600;color:#2a1a0e}
+.gs .get{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:99px;text-decoration:none;font-weight:700;font-size:17px;color:#fff;background:linear-gradient(140deg,#8fd3aa,#4fa77b 50%,#2f7d58);box-shadow:0 16px 30px -14px rgba(47,125,88,.8);overflow:hidden}
+.gs .get::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-50%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);animation:sweep 3.8s ease-in-out infinite}
+.gs small{display:block;text-align:center;margin-top:10px;font-size:13px;color:#7a6252}
+@media (max-width:420px){.gs .art{width:34%;top:58px;right:-18px;opacity:.95}.gs h2{max-width:11ch}}
+
+
 .pp2{display:grid;gap:12px;margin-top:20px}
 .pcard{position:relative;border-radius:26px;overflow:hidden;padding-left:38%;min-height:220px}
 .pcard img{position:absolute;left:0;top:0;width:38%;height:100%;object-fit:cover;object-position:50% 12%;display:block}

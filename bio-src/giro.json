@@ -3,14 +3,15 @@
  "economia": 0.15,
  "fita": [
   "2ª parcela do 13º cai até <b>sexta, 18/12</b>",
+  "Inadimplência bate recorde: <b>5,1%</b> em outubro",
+  "Natal: <b>43%</b> pretendem parcelar os presentes",
   "Inflação de novembro: <b>0,36%</b>, e 4,82% em 12 meses",
-  "Alimentos sobem <b>1,70%</b> em novembro; tomate, 43%",
-  "Pix bate recorde: <b>330,5 milhões</b> de transações em um dia",
   "Copom mantém a Selic em <b>13,75%</b> ao ano",
-  "Mercado espera Selic ainda em <b>12,5%</b> no fim de 2027 (Focus)",
+  "Aneel aprova a Tarifa Hora Certa a partir de <b>2028</b>",
+  "LCI e LCA novas: IR de <b>5%</b> a partir de 2027, aprovado pelo Congresso",
+  "Abono salarial 2027 começa em <b>15 de fevereiro</b>",
   "IPVA Bahia 2027: <b>15% de desconto</b> à vista de 04/01 a 12/02",
-  "Consultoria projeta bandeira verde até <b>outubro de 2027</b>",
-  "Fio B chega a <b>75%</b> em 2027 para quem tem placas solares"
+  "Pix bate recorde: <b>330,5 milhões</b> de transações em um dia"
  ],
  "conexoes": [
   {
@@ -115,6 +116,41 @@
    "enviar": "Você reparou que o tomate subiu 43% em um mês? A ceia tá mais cara este ano. Achei umas dicas boas pra não estourar o orçamento:"
   },
   {
+   "id": "natal-credito",
+   "rotulo": "Natal × Crédito",
+   "quem": "tailine",
+   "pergunta": "Tai, vale a pena parcelar os presentes?",
+   "enviar": "Quase metade das pessoas vai parcelar o Natal, logo agora que o atraso nas dívidas bateu recorde. Lê antes de passar o cartão:",
+   "a": {
+    "tag": "Natal",
+    "big": "43%",
+    "sub": "vão parcelar os presentes",
+    "h": "Natal deve movimentar R$ 82,9 bilhões",
+    "p": "O Pix lidera os pagamentos (51%), mas <b>43% pretendem parcelar</b>, em cerca de quatro vezes. O gasto médio é de R$ 172 por presente.",
+    "fonte": "Fonte: CNDL e SPC Brasil, via Fast Company Brasil",
+    "link": "https://fastcompanybrasil.com/money/natal-76-consumidores-pretendem-comprar-presentes-2026/"
+   },
+   "b": {
+    "tag": "Crédito",
+    "big": "5,1%",
+    "sub": "de inadimplência, recorde",
+    "h": "Atraso nas dívidas bate recorde e o crédito segue caro",
+    "p": "A inadimplência chegou a 5,1% em outubro, maior nível da série do Banco Central, e a <b>6,1% entre as famílias</b>. O juro médio do crédito livre para as famílias foi de 62,6% ao ano.",
+    "fonte": "Fonte: Banco Central, via Economic News Brasil",
+    "link": "https://economicnewsbrasil.com.br/2026/11/27/inadimplencia-em-outubro-2026/"
+   },
+   "cruza": "Quase metade vai dividir o Natal em parcelas justo quando o atraso nas dívidas está no maior nível da história e o crédito está caro. A parcela de dezembro chega junto com IPVA, material escolar e as contas de janeiro.",
+   "dia": "Antes de parcelar, some as parcelas que você já tem e veja quanto sobra em janeiro. Se der, prefira Pix ou à vista e escolha os presentes por faixa de valor. Parcelar sem juros pode ajudar, desde que caiba no mês seguinte.",
+   "extras": [
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: segundo a própria pesquisa da CNDL e do SPC Brasil, <b>16,3 milhões de pessoas</b> podem ficar inadimplentes por causa dos presentes de Natal. O presente de hoje vira a dívida de março.",
+     "nota": "Fonte: CNDL e SPC Brasil, via InvesTalk BB."
+    }
+   ]
+  },
+  {
    "id": "pix-golpes",
    "rotulo": "Pix × Golpes",
    "quem": "tailine",
@@ -150,7 +186,7 @@
    ]
   },
   {
-   "rotulo": "Bandeira × Sua conta",
+   "rotulo": "Bandeira × Hora Certa",
    "a": {
     "tag": "Conta de luz",
     "big": "Verde",
@@ -161,19 +197,64 @@
     "link": "https://www.gov.br/aneel"
    },
    "b": {
-    "tag": "Guia rapidinho",
-    "big": "Sua conta",
-    "h": "Como ler a conta de luz, no nosso Reel",
-    "p": "Onde olhar primeiro, o que cada parte quer dizer e como perceber se a sua conta pode ficar mais leve.",
-    "reel": "https://www.instagram.com/contaleve.wt/"
+    "tag": "Hora Certa",
+    "big": "2028",
+    "sub": "conta de luz por horário",
+    "h": "Aneel aprova a Tarifa Hora Certa",
+    "p": "A partir de abril de 2028, quem consome em média <b>1.800 kWh por mês</b> passa a pagar conforme o horário de uso. A regra chega a 500 kWh em 2031, e baixa renda fica de fora.",
+    "fonte": "Fonte: Aneel, via eixos",
+    "link": "https://eixos.com.br/energia-eletrica/aneel-define-tarifa-hora-certa-e-pacifica-disputa-com-solar-distribuido/"
    },
-   "cruza": "A bandeira verde tira só o <b>adicional</b> da tarifa. Ela não segura o seu consumo: se o ar-condicionado, o chuveiro e a geladeira trabalharem mais no verão, a conta sobe do mesmo jeito.",
-   "dia": "A previsão de bandeira verde em boa parte de 2027 é uma boa notícia, mas a economia que fica é a que você controla: entender a sua conta, cuidar do consumo e buscar um <b>desconto que vale todo mês</b>. Assista ao Reel com a sua conta na mão.",
+   "cruza": "A bandeira verde tira só o adicional da tarifa e não segura o seu consumo. A Hora Certa vai além: para quem gasta muito, o preço da energia passa a depender da hora em que ela é usada.",
+   "dia": "Em casa, a maioria não entra na Hora Certa: o consumo residencial médio no país fica em torno de 160 kWh por mês. Para comércio, bar e mercado, vale começar a olhar a conta agora e entender em que horário se gasta mais. E a economia que vale todo mês continua sendo a que você controla.",
    "quem": "wesley",
-   "pergunta": "Wesley, como eu interpreto isso na minha conta de luz?",
+   "pergunta": "Wesley, essa conta de luz por horário vai chegar na minha casa?",
    "cta": true,
    "id": "bandeira-conta",
-   "enviar": "Sabia que bandeira verde não quer dizer conta de luz mais barata? Me explicaram isso de um jeito bem simples:"
+   "enviar": "Sabia que a conta de luz vai ter preço por horário? Vê se isso chega na sua casa ou no seu comércio:",
+   "extras": [
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: no horário de ponta, a energia fica bem mais cara. Num exemplo da Aneel, o kWh de <b>R$ 0,90</b> na tarifa comum cai para cerca de R$ 0,75 fora da ponta, mas sobe para <b>R$ 1,73</b> na ponta. Quem concentra o uso no fim da tarde pode pagar mais.",
+     "nota": "Fonte: Aneel, via O Hoje."
+    }
+   ]
+  },
+  {
+   "id": "investir-2027",
+   "rotulo": "Abono × LCI e LCA",
+   "quem": "tailine",
+   "pergunta": "Tai, o que muda pra quem quer investir em 2027?",
+   "enviar": "Vai guardar dinheiro em 2027? LCI e LCA vão mudar e tem um detalhe que pouca gente sabe. Lê isso:",
+   "a": {
+    "tag": "Abono salarial",
+    "big": "15/02",
+    "sub": "início dos pagamentos",
+    "h": "Abono salarial de 2027 começa a ser pago em fevereiro",
+    "p": "Os pagamentos vão de 15 de fevereiro a 16 de agosto, conforme o mês de nascimento, para cerca de <b>25,4 milhões de trabalhadores</b>.",
+    "fonte": "Fonte: Ministério do Trabalho, via Agência Brasil",
+    "link": "https://www.cut.org.br/noticias/abono-salarial-2027-comeca-a-ser-pago-dia-15-de-fevereiro-c421/"
+   },
+   "b": {
+    "tag": "Investimentos",
+    "big": "5% de IR",
+    "sub": "em LCI e LCA novas",
+    "h": "LCI e LCA emitidas a partir de 2027 passam a pagar imposto",
+    "p": "O Congresso aprovou em 11 de dezembro um IR de 5% sobre o rendimento de LCI, LCA, CRI, CRA e LIG <b>emitidas a partir de 2027</b>. Hoje esses títulos são isentos para pessoa física.",
+    "fonte": "Fonte: Congresso Nacional, via SpaceMoney",
+    "link": "https://www.spacemoney.com.br/investimentos/renda-fixa/ir-5-por-cento-lci-lca-emissoes-2027/"
+   },
+   "cruza": "Em 2027 chega dinheiro com data marcada, como o abono, e muda a regra de um investimento muito procurado. Quem vai guardar precisa olhar o rendimento depois do imposto, e não só a taxa anunciada.",
+   "dia": "Antes de aplicar, compare o rendimento líquido: LCI e LCA novas com 5% de IR, CDB e Tesouro com a tabela do IR. E a reserva de emergência continua em algo com liquidez diária, para usar quando precisar.",
+   "extras": [
+    {
+     "tipo": "oportunidade",
+     "pergunta": "E tem alguma oportunidade nisso?",
+     "texto": "Pelo texto aprovado, quem aplicar em títulos <b>emitidos e integralizados até 31 de dezembro de 2026</b> mantém a isenção até o vencimento. A regra ainda depende da sanção e da publicação da lei, então vale acompanhar.",
+     "nota": "Conteúdo educativo, não é recomendação de investimento. Fonte: Capital Aberto."
+    }
+   ]
   }
  ]
 }
