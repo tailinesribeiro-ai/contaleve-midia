@@ -66,10 +66,10 @@ document.querySelectorAll('.ico').forEach(a=>{
   a.addEventListener('contextmenu',e=>e.preventDefault());
 });
 const rail=$('rail');let lastY=scrollY,idle;
+new IntersectionObserver(es=>rail.classList.toggle('top',es[0].isIntersecting)).observe($('destaques'));
 $('railMo').addEventListener('click',()=>{const o=rail.classList.toggle('open');$('railMo').setAttribute('aria-expanded',o)});
 rail.addEventListener('click',e=>{if(e.target.closest('.xtra'))rail.classList.remove('open')});
-{const vis=new Set(),ob=new IntersectionObserver(es=>{for(const x of es)x.isIntersecting?vis.add(x.target):vis.delete(x.target);rail.classList.toggle('top',vis.size>0)});ob.observe(document.querySelector('.hero h1'));ob.observe($('destaques'));}
-addEventListener('scroll',()=>{if(innerWidth>=760){rail.classList.remove('away');return}const y=scrollY,d=y-lastY;lastY=y;if(d>6){rail.classList.add('away');rail.classList.remove('open')}else if(d<-6)rail.classList.remove('away');clearTimeout(idle);idle=setTimeout(()=>rail.classList.remove('away'),900)},{passive:true});
+addEventListener('scroll',()=>{if(innerWidth>=600){rail.classList.remove('away');return}const y=scrollY,d=y-lastY;lastY=y;if(d>6){rail.classList.add('away');rail.classList.remove('open')}else if(d<-6)rail.classList.remove('away');clearTimeout(idle);idle=setTimeout(()=>rail.classList.remove('away'),900)},{passive:true});
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('.ico'))document.querySelectorAll('.ico.show').forEach(x=>x.classList.remove('show'))});
 
 const root=document.documentElement,orig=root.getAttribute('data-theme'),tb=$('thBtn'),tm=$('thMenu');

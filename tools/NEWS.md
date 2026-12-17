@@ -74,4 +74,4 @@ O bloco "O guia secreto das comidinhas naturais" fica entre o News e o "Prazer, 
 - Cada conexão tem o campo `data` (AAAA-MM-DD, o dia em que entrou na página). A página mostra da mais nova para a mais antiga, e as da data mais recente ganham o selo "Nova". Conexão nova entra com a data do dia e aparece no topo; as antigas descem sozinhas.
 - `destaques.noticia` é o `id` da conexão que aparece no card "Mais comentada" no topo. Troque pela que estiver dando mais views ou comentários.
 - `destaques.guia` guarda o título, a frase curta e a mensagem do WhatsApp do guia. Quando o guia ganhar nome, troque aqui: o card do topo e o bloco grande mudam juntos.
-- Os atalhos (WhatsApp, guia, quiz, simulador, News) ficam numa barra vertical fixa na lateral. No celular ela some enquanto a pessoa rola para baixo e volta quando para.
+- Os atalhos (WhatsApp, guia, quiz, simulador, News) ficam numa barra vertical fixa do lado esquerdo, sempre visível no computador. No celular ficam embaixo à esquerda (WhatsApp, guia e um "+"), escondidos enquanto os Destaques estão na tela e enquanto a pessoa rola para baixo.
