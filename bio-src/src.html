@@ -251,7 +251,16 @@ header.hero{overflow-x:clip;overflow-y:visible}
 .msg.q{align-self:flex-end;border-radius:20px 20px 6px 20px;background:var(--ink);color:var(--bg);border:0;font-weight:600;transform-origin:100% 100%}
 .talk .msg.q{transform:none;opacity:1}
 .ready .msg{transform:none;opacity:1}.msg.m4 small{color:#2f7d58}.msg.m4 em{display:block;margin-top:8px;font-style:normal;font-size:12px;color:var(--soft)}
-.ready .m2{transition-delay:.55s}.ready .m4{transition-delay:1.1s}.ready .m3{transition-delay:1.1s}
+.msg.q2{align-self:flex-end;border-radius:20px 20px 6px 20px;background:var(--solid);border:1.5px dashed var(--cu);color:var(--ink);font-weight:600;text-align:right;cursor:pointer;transform-origin:100% 100%}
+.msg.q2 small{display:block;justify-content:flex-end;font-weight:500;color:var(--cu);margin:2px 0 0}
+.op .msg.q2{background:var(--ink);color:var(--bg);border:0;cursor:default}.op .msg.q2 small{display:none}
+.typing.t2,.msg.m4{display:none}
+.op .typing.t2{display:flex}.op2 .typing.t2{display:none}
+.op2 .msg.m4{display:block;animation:pop .55s cubic-bezier(.3,1.5,.5,1)}
+@keyframes pop{from{transform:scale(.5) translateY(16px);opacity:0}to{transform:none;opacity:1}}
+.ready .q2{transition-delay:1.1s;animation:nudge2 1.6s ease-in-out 2s 2}
+@keyframes nudge2{50%{transform:translateX(-6px)}}
+.ready .m2{transition-delay:.55s}.ready .m3{transition-delay:1.1s}
 .typing{align-self:flex-start;display:flex;gap:4px;padding:14px 16px;border-radius:20px 20px 20px 6px;background:var(--solid);border:1px solid var(--line)}
 .typing i{width:7px;height:7px;border-radius:50%;background:var(--soft);animation:dot 1.1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
 .ready .typing{display:none}
@@ -363,11 +372,11 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;bac
     <p class="step"><i>2</i>Veja o resultado</p>
     <div class="cmp">
       <div class="row"><span>Sua conta hoje<b id="hoje">R$ 400</b></span><div class="track2"><div class="fill" style="width:100%"></div></div></div>
-      <div class="row"><span>Com a economia de até 30%<b id="dep">R$ 280</b></span><div class="track2"><div class="fill n" style="width:70%"></div><div class="save" id="saveL">−R$ 120</div></div></div>
+      <div class="row"><span>Com a economia de até <i id="pct" style="font-style:normal">15</i>%<b id="dep">R$ 280</b></span><div class="track2"><div class="fill n" id="fillN" style="width:85%"></div><div class="save" id="saveL">−R$ 120</div></div></div>
     </div>
     <p class="says" id="says">Você pode economizar até <b id="mes">R$ 120 por mês</b>, ou <b id="ano">R$ 1.440 por ano</b>.</p>
     <a class="cta" id="simWa" href="https://wa.me/5575998398933" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>Fazer a simulação de verdade no WhatsApp</a>
-    <p class="fine">É uma estimativa usando o teto de 30%. O valor certinho sai da simulação gratuita, com a sua conta em mãos.</p>
+    <p class="fine">É uma estimativa usando o teto de <span id="pct2">15</span>% da Conexão Green. O valor certinho sai da simulação gratuita, com a sua conta em mãos.</p>
   </div>
 </section>
 
@@ -380,6 +389,7 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;bac
 .pth{border-radius:26px;padding:18px;display:flex;flex-direction:column;gap:12px}
 .pth .art{height:120px;border-radius:18px;display:grid;place-items:center;background:var(--g)}
 .pth .art svg{width:96px;height:96px}
+.flag.k2{background:var(--ink)}.flag.k3{background:linear-gradient(140deg,#8ec9ef,#2f8fc6)}
 .pth h3{font-size:21px;letter-spacing:-.025em}
 .pth h3 small{display:block;font:500 14px Inter,sans-serif;letter-spacing:0;color:var(--soft);margin-top:4px}
 .pth ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
@@ -411,9 +421,16 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;bac
     <article class="pth star gl" style="--g:linear-gradient(135deg,rgba(243,180,108,.35),rgba(233,160,168,.25),rgba(142,201,239,.3))">
       <span class="flag">Mais procurado</span>
       <div class="art"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M18 52 50 26l32 26v30H18z" fill="#fffaf0"/><path d="M12 54 50 22l38 32" fill="none" stroke="#bd5f2a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="42" y="62" width="16" height="20" rx="2" fill="#bd5f2a"/><path d="M56 6l-9 15h8l-6 13 14-18h-8l6-10z" fill="#f3b46c"/><circle cx="28" cy="64" r="5" fill="#8ec9ef"/><circle cx="72" cy="64" r="5" fill="#8ec9ef"/></svg></div>
-      <h3>Conexão Livre<small>Energia compartilhada, sem obra</small></h3>
-      <ul><li>Até 30% de economia na conta de luz</li><li>Sem investimento inicial e sem instalar nada</li><li>Você continua recebendo a sua conta normalmente, só que mais leve</li></ul>
-      <a class="go" href="https://wa.me/5575998398933?text=Oi!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20a%20simula%C3%A7%C3%A3o%20gratuita%20da%20Conex%C3%A3o%20Livre." target="_blank" rel="noopener">Quero a simulação gratuita</a>
+      <h3>Conexão Green<small>Energia compartilhada, para casa e empresa</small></h3>
+      <ul><li>Até 15% de economia na conta de luz</li><li>Sem investimento e sem instalar nada</li><li>Você continua recebendo a sua conta normalmente, só que mais leve</li></ul>
+      <a class="go" href="https://wa.me/5575998398933?text=Oi!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20a%20simula%C3%A7%C3%A3o%20gratuita%20da%20Conex%C3%A3o%20Green." target="_blank" rel="noopener">Quero a simulação gratuita</a>
+    </article>
+    <article class="pth gl" style="--g:linear-gradient(135deg,rgba(142,201,239,.35),rgba(243,180,108,.3))">
+      <span class="flag k2">Para empresas</span>
+      <div class="art"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M14 84V44l18-12v12l18-12v12l18-12v52z" fill="#16151c"/><g fill="#8ec9ef"><rect x="22" y="56" width="8" height="8" rx="1.5"/><rect x="38" y="56" width="8" height="8" rx="1.5"/><rect x="54" y="56" width="8" height="8" rx="1.5"/><rect x="22" y="70" width="8" height="8" rx="1.5"/><rect x="38" y="70" width="8" height="8" rx="1.5"/></g><path d="M80 14v26M74 20l6-6 6 6" fill="none" stroke="#df7b3e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M80 52l-7 12h6l-4 11 11-15h-6l4-8z" fill="#f3b46c"/></svg></div>
+      <h3>Conexão Livre<small>Mercado livre de energia, para média e alta tensão</small></h3>
+      <ul><li>Para empresas com conta de luz alta, como indústrias, hospitais e comércios grandes</li><li>A empresa negocia a energia direto no mercado livre</li><li>Estudo da conta e acompanhamento da migração</li></ul>
+      <a class="go" href="https://wa.me/5575998398933?text=Oi!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20saber%20se%20minha%20empresa%20pode%20ir%20para%20o%20mercado%20livre%20(Conex%C3%A3o%20Livre)." target="_blank" rel="noopener">Quero avaliar minha empresa</a>
     </article>
     <article class="pth gl" style="--g:linear-gradient(135deg,rgba(243,180,108,.35),rgba(255,236,200,.4))">
       <div class="art"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="76" cy="22" r="11" fill="#f3b46c"/><g stroke="#f3b46c" stroke-width="3" stroke-linecap="round"><path d="M76 4v5M76 35v5M58 22h5M89 22h5"/></g><path d="M14 74 30 40h50L64 74z" fill="#2f5d8a"/><g stroke="#9fc4e6" stroke-width="2"><path d="M22 57h50M38 40l-8 34M55 40l-8 34"/></g><path d="M34 74v12M60 74v12" stroke="#6b655c" stroke-width="4" stroke-linecap="round"/></svg></div>
@@ -422,9 +439,10 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;bac
       <a class="go" href="https://wa.me/5575998398933?text=Oi!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20conhecer%20as%20placas%20solares." target="_blank" rel="noopener">Quero conhecer</a>
     </article>
     <article class="pth gl" style="--g:linear-gradient(135deg,rgba(142,201,239,.4),rgba(185,178,240,.3))">
+      <span class="flag k3">Investimento</span>
       <div class="art"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="24" y="14" width="34" height="72" rx="8" fill="#16151c"/><rect x="30" y="22" width="22" height="16" rx="3" fill="#8ec9ef"/><path d="M43 44l-7 13h6l-4 11 11-15h-6l4-9z" fill="#f3b46c"/><path d="M58 58c14 0 12 20 22 20" fill="none" stroke="#16151c" stroke-width="5" stroke-linecap="round"/><rect x="74" y="74" width="14" height="10" rx="3" fill="#bd5f2a"/></svg></div>
-      <h3>Eletroposto<small>Recarga para carros elétricos</small></h3>
-      <ul><li>Acolhe clientes que chegam de carro elétrico</li><li>Valoriza o seu espaço</li><li>Posiciona a sua empresa como referência na cidade</li></ul>
+      <h3>Eletroposto<small>Um investimento para o seu negócio</small></h3>
+      <ul><li>Acolhe clientes que chegam de carro elétrico</li><li>Valoriza o seu espaço</li><li>Posiciona a sua empresa como referência na cidade</li><li>A gente estuda a viabilidade antes de você investir</li></ul>
       <a class="go" href="https://wa.me/5575998398933?text=Oi!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20saber%20sobre%20eletroposto%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Quero conhecer</a>
     </article>
   </div>
@@ -476,14 +494,14 @@ $('cxs').innerHTML=pairs.map((p,i)=>{const q=NAR[p.quem]||NAR.tailine,wa='https:
       <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="msg m1"><small>O que se cruza</small>${p.cruza}</div>
       <div class="msg m2"><small><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>No seu dia a dia</small>${p.dia}</div>
-      ${p.oportunidade?`<div class="msg m4"><small><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>A oportunidade</small>${p.oportunidade}<em>Conteúdo educativo, não é recomendação de investimento.</em></div>`:''}
+      ${p.oportunidade?`<button class="msg q2" data-op="${i}">E tem alguma oportunidade nisso?<small>toque para perguntar</small></button><div class="typing t2" aria-hidden="true"><i></i><i></i><i></i></div><div class="msg m4"><small><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>A oportunidade</small>${p.oportunidade}<em>Conteúdo educativo, não é recomendação de investimento.</em></div>`:''}
       ${p.cta?`<a class="msg m3" href="${wa}" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.9A11.82 11.82 0 0 0 12.05 0Zm0 21.79a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 5.45 0 9.88 4.43 9.88 9.89 0 5.45-4.44 9.88-9.89 9.88Z"/></svg>Quer que eu simule a sua conta? Me chama aqui</a>`:''}
     </div></div></article>`}).join('');
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const tmr={};
 const openSay=i=>{const pop=$('cx'+i).querySelector('.pop'),say=pop.querySelector('.say');say.style.justifyContent='flex-start';pop.style.minHeight=(say.scrollHeight+8)+'px';say.style.justifyContent='';pop.classList.add('talk');pop.classList.remove('ready');$('cx'+i).querySelector('.guide').setAttribute('aria-expanded',true);clearTimeout(tmr[i]);tmr[i]=setTimeout(()=>pop.classList.add('ready'),still?0:900)};
-const closeSay=i=>{const pop=$('cx'+i).querySelector('.pop');pop.classList.remove('talk','ready');pop.style.minHeight='';clearTimeout(tmr[i]);const g=$('cx'+i).querySelector('.guide');g.setAttribute('aria-expanded',false)};
-$('cxs').addEventListener('click',e=>{const x=e.target.closest('.x');if(x){closeSay(+x.dataset.i);return}const g=e.target.closest('.guide');if(g){openSay(+g.dataset.i);return}
+const closeSay=i=>{const pop=$('cx'+i).querySelector('.pop');pop.classList.remove('talk','ready','op','op2');pop.style.minHeight='';clearTimeout(tmr[i]);const g=$('cx'+i).querySelector('.guide');g.setAttribute('aria-expanded',false)};
+$('cxs').addEventListener('click',e=>{const q=e.target.closest('.q2');if(q){const pop=q.closest('.pop');if(pop.classList.contains('op'))return;pop.classList.add('op');const say=pop.querySelector('.say');setTimeout(()=>{pop.classList.add('op2');say.style.justifyContent='flex-start';pop.style.minHeight=(say.scrollHeight+8)+'px';say.style.justifyContent=''},900);return}const x=e.target.closest('.x');if(x){closeSay(+x.dataset.i);return}const g=e.target.closest('.guide');if(g){openSay(+g.dataset.i);return}
   const say=e.target.closest('.say');if(say&&!e.target.closest('.msg,header')){closeSay(+say.id.slice(3))}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.pop.talk').forEach(p=>closeSay(+p.closest('.cx').id.slice(2)))});
 const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){x.target.classList.add('seen');io.unobserve(x.target)}},{threshold:.6});
@@ -491,10 +509,11 @@ document.querySelectorAll('.cx').forEach(c=>io.observe(c));
 const fromHash=()=>{const h=decodeURIComponent(location.hash.slice(1));if(!h)return;const el=document.querySelector(`.cx[data-slug="${h.replace(/[^a-z0-9-]/gi,'')}"]`);if(el){el.scrollIntoView({block:'start'});openSay(+el.id.slice(2))}};
 addEventListener('hashchange',fromHash);setTimeout(fromHash,300);
 const brl=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+$('pct').textContent=$('pct2').textContent=Math.round(ECON*100);
 const r=$('conta'),nI=$('contaN'),PRE=[150,300,500,1000,2000];
 $('pre').innerHTML=PRE.map(v=>`<button type="button" data-v="${v}" aria-pressed="false">${brl(v)}</button>`).join('');
 const showSim=v=>{v=Math.max(0,Math.round(v||0));const m=Math.round(v*ECON);
-  $('hoje').textContent=brl(v);$('dep').textContent=brl(v-m);$('saveL').textContent='−'+brl(m);$('mes').textContent=brl(m)+' por mês';$('ano').textContent=brl(m*12)+' por ano';
+  $('hoje').textContent=brl(v);$('fillN').style.width=((1-ECON)*100)+'%';$('dep').textContent=brl(v-m);$('saveL').textContent='−'+brl(m);$('mes').textContent=brl(m)+' por mês';$('ano').textContent=brl(m*12)+' por ano';
   document.querySelectorAll('#pre button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===v));
   $('simWa').href='https://wa.me/5575998398933?text='+encodeURIComponent(`Oi, Tailine e Wesley! Vim pelo link da bio. Minha conta de luz vem em torno de ${brl(v)} por mês e quero a simulação gratuita.`)};
 r.addEventListener('input',()=>{nI.value=r.value;showSim(+r.value)});

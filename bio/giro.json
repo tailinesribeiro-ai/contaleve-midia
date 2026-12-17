@@ -1,14 +1,15 @@
 {
- "semana": "16 a 22 de dezembro",
- "economia": 0.3,
+ "semana": "13 a 19 de dezembro",
+ "economia": 0.15,
  "fita": [
-  "Salário mínimo de 2027: <b>R$ 1.743</b>, R$ 122 a mais",
+  "2ª parcela do 13º cai até <b>sexta, 18/12</b>",
+  "Inflação de novembro: <b>0,36%</b>, e 4,82% em 12 meses",
+  "Alimentos sobem <b>1,70%</b> em novembro; tomate, 43%",
+  "Pix bate recorde: <b>330,5 milhões</b> de transações em um dia",
   "Copom mantém a Selic em <b>13,75%</b> ao ano",
   "Mercado espera Selic ainda em <b>12,5%</b> no fim de 2027 (Focus)",
   "IPVA Bahia 2027: <b>15% de desconto</b> à vista de 04/01 a 12/02",
-  "Bandeira <b>verde</b> na conta de luz em dezembro",
   "Consultoria projeta bandeira verde até <b>outubro de 2027</b>",
-  "Ceia e almoço de Natal: gasto médio de <b>R$ 338</b> (CNDL e SPC Brasil)",
   "Fio B chega a <b>75%</b> em 2027 para quem tem placas solares"
  ],
  "conexoes": [
@@ -41,11 +42,13 @@
   {
    "rotulo": "13º × IPVA",
    "a": {
-    "tag": "Planejamento",
-    "big": "Janeiro",
-    "h": "Décimo terceiro e as contas que chegam juntas",
-    "p": "Janeiro costuma reunir várias contas de uma vez. O <b>décimo terceiro</b> pode ser o aliado para atravessar o mês sem susto.",
-    "fonte": "Conta Leve, por Tailine e Wesley"
+    "tag": "13º salário",
+    "big": "Sexta, 18/12",
+    "sub": "prazo da 2ª parcela",
+    "h": "Segunda parcela do 13º cai até sexta",
+    "p": "Como o dia 20 cai num domingo, as empresas têm até <b>sexta-feira, 18 de dezembro</b>, para pagar a segunda parcela. Ela vem com os descontos de INSS e, quando houver, de Imposto de Renda.",
+    "fonte": "Fonte: InvestNews, Lei 4.749/1965",
+    "link": "https://investnews.com.br/financas/segunda-parcela-do-13o-salario/"
    },
    "b": {
     "tag": "IPVA Bahia",
@@ -56,11 +59,63 @@
     "fonte": "Fonte oficial: Sefaz-BA, Portaria 150/2026",
     "link": "https://www.sefaz.ba.gov.br"
    },
-   "cruza": "Separar agora uma parte do décimo terceiro para pagar o IPVA à vista pode valer bem mais do que parcelar depois, ainda mais com os juros altos da conexão anterior. <b>Quem se planeja, sai na frente.</b>",
-   "dia": "Um jeitinho simples: liste as contas de janeiro, separe o valor do IPVA com desconto e só depois decida o restante. Janeiro chega tranquilo, sem susto.",
+   "cruza": "O 13º cai esta semana e o IPVA com desconto vence logo em janeiro. Separar agora o valor do IPVA à vista pode valer mais do que parcelar depois, ainda mais com juros altos. <b>Quem se planeja, sai na frente.</b>",
+   "dia": "Assim que o 13º cair: liste as contas de janeiro, separe o valor do IPVA com desconto e só depois decida o restante. Janeiro chega tranquilo, sem susto.",
    "quem": "tailine",
-   "pergunta": "Tai, como eu aplico isso no meu dia a dia?",
+   "pergunta": "Tai, o 13º caiu. O que eu faço primeiro?",
    "id": "decimo-ipva"
+  },
+  {
+   "id": "inflacao-ceia",
+   "rotulo": "Inflação × Ceia",
+   "quem": "tailine",
+   "pergunta": "Tai, como fazer a ceia sem estourar o orçamento?",
+   "a": {
+    "tag": "Inflação",
+    "big": "0,36%",
+    "sub": "em novembro",
+    "h": "Comida puxou a inflação de novembro",
+    "p": "A alimentação subiu <b>1,70%</b> no mês, e o tomate disparou 43%. Em 12 meses, a inflação chegou a <b>4,82%</b>, acima do teto da meta.",
+    "fonte": "Fonte: IBGE, via InfoMoney",
+    "link": "https://www.infomoney.com.br/economia/ipca-inflacao-novembro-2026-dados-ibge/"
+   },
+   "b": {
+    "tag": "Natal em casa",
+    "big": "R$ 338",
+    "sub": "gasto médio",
+    "h": "Ceia bonita, bolso leve: trocas inteligentes",
+    "p": "Esse é o gasto médio com a ceia e o almoço de Natal na pesquisa da CNDL com o SPC Brasil.",
+    "fonte": "Fonte: CNDL e SPC Brasil",
+    "link": "https://cndl.org.br"
+   },
+   "cruza": "A comida ficou mais cara justo no mês da ceia. Com os alimentos em alta, a mesma lista de compras pesa mais no bolso do que pesaria um mês atrás.",
+   "dia": "Monte o cardápio antes de ir ao mercado, troque o que disparou de preço por outro ingrediente da estação e divida os pratos com a família. Dá para celebrar bem e ainda guardar fôlego para janeiro."
+  },
+  {
+   "id": "pix-golpes",
+   "rotulo": "Pix × Golpes",
+   "quem": "tailine",
+   "pergunta": "Tai, como eu me protejo neste fim de ano?",
+   "a": {
+    "tag": "Pix",
+    "big": "330,5 mi",
+    "sub": "transações em um dia",
+    "h": "Pix bate recorde no começo de dezembro",
+    "p": "Foram 330,5 milhões de Pix em 4 de dezembro, movimentando <b>R$ 188,2 bilhões</b>, segundo o Banco Central.",
+    "fonte": "Fonte: Banco Central, via IstoÉ",
+    "link": "https://istoe.com.br/pix-recorde-330-milhoes-transacoes-dezembro-2026"
+   },
+   "b": {
+    "tag": "Golpes",
+    "big": "Atenção",
+    "sub": "no fim de ano",
+    "h": "Golpe da falsa central e do Pix errado",
+    "p": "Golpistas ligam fingindo ser o banco, ou depositam um valor e pedem a devolução com urgência. <b>Nenhum banco pede senha ou Pix</b> para resolver problema.",
+    "fonte": "Fonte: Febraban, via Jornal do Brasil",
+    "link": "https://www.jb.com.br/editorias/2026/12/11/golpe-falsa-central-banco-senha-codigo-conta-segura.html"
+   },
+   "cruza": "Quanto mais Pix circula, mais os golpistas aparecem. Dezembro junta 13º na conta, compras e pressa: o cenário perfeito para a falsa central e o Pix errado.",
+   "dia": "Recebeu ligação do “banco”? Desligue e ligue você, de outro telefone, para o número do seu cartão. Caiu um Pix que você não esperava? Devolva só pelo botão “Devolver” do app, nunca para uma chave que a pessoa passar. Se cair num golpe, avise o banco na hora e peça a devolução pelo aplicativo."
   },
   {
    "rotulo": "Bandeira × Sua conta",
@@ -86,31 +141,6 @@
    "pergunta": "Wesley, como eu interpreto isso na minha conta de luz?",
    "cta": true,
    "id": "bandeira-conta"
-  },
-  {
-   "rotulo": "Natal × Semana",
-   "a": {
-    "tag": "Natal em casa",
-    "big": "R$ 338",
-    "sub": "gasto médio",
-    "h": "Ceia bonita, bolso leve: trocas inteligentes",
-    "p": "Esse é o gasto médio com a ceia e o almoço de Natal na pesquisa da CNDL com o SPC Brasil. Com trocas simples de ingredientes e um cardápio pensado com carinho, dá para celebrar bem e ainda guardar fôlego para janeiro.",
-    "fonte": "Fonte: CNDL e SPC Brasil",
-    "link": "https://cndl.org.br"
-   },
-   "b": {
-    "tag": "O fio da semana",
-    "big": "Proteger",
-    "h": "Resumindo a conversa",
-    "p": "Aumento protegido, janeiro planejado e economia todo mês na conta de luz.",
-    "fonte": "Acompanhe a gente no Instagram",
-    "link": "https://www.instagram.com/contaleve.wt/"
-   },
-   "cruza": "Aumento protegido, janeiro planejado e uma conta de luz que você entende: é assim que as notícias da semana convergem, <b>cuidar do que entra e do que sai</b>, com leveza.",
-   "dia": "Antes de cada gasto da semana, vale a pergunta: isso protege o meu aumento, me prepara para janeiro ou deixa a conta de luz mais leve?",
-   "quem": "tailine",
-   "pergunta": "Tai, e na prática, o que eu faço com tudo isso?",
-   "id": "natal-semana"
   }
  ]
 }

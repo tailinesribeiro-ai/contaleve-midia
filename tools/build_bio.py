@@ -20,9 +20,12 @@ if '--single' in sys.argv:
 for k,f in IMGS.items(): s=s.replace('{{'+k+'}}','img/'+f)
 styles=re.findall(r'<style>(.*?)</style>',s,re.S)
 s=re.sub(r'<style>.*?</style>\n?','',s,flags=re.S)
-s=s.replace('</head>','<link rel="stylesheet" href="style.css">\n</head>',1)
+import hashlib
+v=hashlib.sha1(('\n'.join(styles)).encode()+json.dumps(g).encode()).hexdigest()[:8]
+s=s.replace('</head>',f'<link rel="stylesheet" href="style.css?v={v}">\n</head>',1)
 m=re.search(r'<script>\n(\(async\(\)=>\{.*?\}\)\(\);)\n</script>',s,re.S)
-js=m.group(1); s=s[:m.start()]+'<script src="app.js"></script>'+s[m.end():]
+js=m.group(1); v2=hashlib.sha1(js.encode()).hexdigest()[:8]
+s=s[:m.start()]+f'<script src="app.js?v={v2}"></script>'+s[m.end():]
 s=re.sub(r'<script type="module">.*?</script>\n?','',s,flags=re.S)
 s=re.sub(r'\n[ \t]+','\n',s)
 os.makedirs(os.path.join(OUT,'img'),exist_ok=True)

@@ -20,14 +20,14 @@ $('cxs').innerHTML=pairs.map((p,i)=>{const q=NAR[p.quem]||NAR.tailine,wa='https:
       <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="msg m1"><small>O que se cruza</small>${p.cruza}</div>
       <div class="msg m2"><small><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>No seu dia a dia</small>${p.dia}</div>
-      ${p.oportunidade?`<div class="msg m4"><small><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>A oportunidade</small>${p.oportunidade}<em>Conteúdo educativo, não é recomendação de investimento.</em></div>`:''}
+      ${p.oportunidade?`<button class="msg q2" data-op="${i}">E tem alguma oportunidade nisso?<small>toque para perguntar</small></button><div class="typing t2" aria-hidden="true"><i></i><i></i><i></i></div><div class="msg m4"><small><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>A oportunidade</small>${p.oportunidade}<em>Conteúdo educativo, não é recomendação de investimento.</em></div>`:''}
       ${p.cta?`<a class="msg m3" href="${wa}" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.9A11.82 11.82 0 0 0 12.05 0Zm0 21.79a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 5.45 0 9.88 4.43 9.88 9.89 0 5.45-4.44 9.88-9.89 9.88Z"/></svg>Quer que eu simule a sua conta? Me chama aqui</a>`:''}
     </div></div></article>`}).join('');
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const tmr={};
 const openSay=i=>{const pop=$('cx'+i).querySelector('.pop'),say=pop.querySelector('.say');say.style.justifyContent='flex-start';pop.style.minHeight=(say.scrollHeight+8)+'px';say.style.justifyContent='';pop.classList.add('talk');pop.classList.remove('ready');$('cx'+i).querySelector('.guide').setAttribute('aria-expanded',true);clearTimeout(tmr[i]);tmr[i]=setTimeout(()=>pop.classList.add('ready'),still?0:900)};
-const closeSay=i=>{const pop=$('cx'+i).querySelector('.pop');pop.classList.remove('talk','ready');pop.style.minHeight='';clearTimeout(tmr[i]);const g=$('cx'+i).querySelector('.guide');g.setAttribute('aria-expanded',false)};
-$('cxs').addEventListener('click',e=>{const x=e.target.closest('.x');if(x){closeSay(+x.dataset.i);return}const g=e.target.closest('.guide');if(g){openSay(+g.dataset.i);return}
+const closeSay=i=>{const pop=$('cx'+i).querySelector('.pop');pop.classList.remove('talk','ready','op','op2');pop.style.minHeight='';clearTimeout(tmr[i]);const g=$('cx'+i).querySelector('.guide');g.setAttribute('aria-expanded',false)};
+$('cxs').addEventListener('click',e=>{const q=e.target.closest('.q2');if(q){const pop=q.closest('.pop');if(pop.classList.contains('op'))return;pop.classList.add('op');const say=pop.querySelector('.say');setTimeout(()=>{pop.classList.add('op2');say.style.justifyContent='flex-start';pop.style.minHeight=(say.scrollHeight+8)+'px';say.style.justifyContent=''},900);return}const x=e.target.closest('.x');if(x){closeSay(+x.dataset.i);return}const g=e.target.closest('.guide');if(g){openSay(+g.dataset.i);return}
   const say=e.target.closest('.say');if(say&&!e.target.closest('.msg,header')){closeSay(+say.id.slice(3))}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.pop.talk').forEach(p=>closeSay(+p.closest('.cx').id.slice(2)))});
 const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){x.target.classList.add('seen');io.unobserve(x.target)}},{threshold:.6});
@@ -35,10 +35,11 @@ document.querySelectorAll('.cx').forEach(c=>io.observe(c));
 const fromHash=()=>{const h=decodeURIComponent(location.hash.slice(1));if(!h)return;const el=document.querySelector(`.cx[data-slug="${h.replace(/[^a-z0-9-]/gi,'')}"]`);if(el){el.scrollIntoView({block:'start'});openSay(+el.id.slice(2))}};
 addEventListener('hashchange',fromHash);setTimeout(fromHash,300);
 const brl=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+$('pct').textContent=$('pct2').textContent=Math.round(ECON*100);
 const r=$('conta'),nI=$('contaN'),PRE=[150,300,500,1000,2000];
 $('pre').innerHTML=PRE.map(v=>`<button type="button" data-v="${v}" aria-pressed="false">${brl(v)}</button>`).join('');
 const showSim=v=>{v=Math.max(0,Math.round(v||0));const m=Math.round(v*ECON);
-  $('hoje').textContent=brl(v);$('dep').textContent=brl(v-m);$('saveL').textContent='−'+brl(m);$('mes').textContent=brl(m)+' por mês';$('ano').textContent=brl(m*12)+' por ano';
+  $('hoje').textContent=brl(v);$('fillN').style.width=((1-ECON)*100)+'%';$('dep').textContent=brl(v-m);$('saveL').textContent='−'+brl(m);$('mes').textContent=brl(m)+' por mês';$('ano').textContent=brl(m*12)+' por ano';
   document.querySelectorAll('#pre button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===v));
   $('simWa').href='https://wa.me/5575998398933?text='+encodeURIComponent(`Oi, Tailine e Wesley! Vim pelo link da bio. Minha conta de luz vem em torno de ${brl(v)} por mês e quero a simulação gratuita.`)};
 r.addEventListener('input',()=>{nI.value=r.value;showSim(+r.value)});
