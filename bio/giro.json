@@ -37,7 +37,15 @@
    "quem": "tailine",
    "pergunta": "Tai, me explica: como isso mexe no meu bolso?",
    "id": "salario-juros",
-   "oportunidade": "Juro alto tem um lado bom: <b>quem guarda dinheiro ganha mais</b>. É um ótimo momento para montar a reserva de emergência numa aplicação com liquidez diária, como as caixinhas dos bancos digitais, e ver esse dinheiro render. O que passar da reserva pode ir para uma renda fixa que trava a taxa por mais tempo: se os juros caírem lá na frente, a taxa combinada continua valendo até o vencimento."
+   "enviar": "Viu que o salário mínimo vai subir R$ 122? Só que, com os juros do jeito que estão, esse aumento pode sumir rapidinho. Lê isso, é curtinho:",
+   "extras": [
+    {
+     "tipo": "oportunidade",
+     "pergunta": "E tem alguma oportunidade nisso?",
+     "texto": "Juro alto tem um lado bom: <b>quem guarda dinheiro ganha mais</b>. É um ótimo momento para montar a reserva de emergência numa aplicação com liquidez diária, como as caixinhas dos bancos digitais, e ver esse dinheiro render. O que passar da reserva pode ir para uma renda fixa que trava a taxa por mais tempo: se os juros caírem lá na frente, a taxa combinada continua valendo até o vencimento.",
+     "nota": "Conteúdo educativo, não é recomendação de investimento."
+    }
+   ]
   },
   {
    "rotulo": "13º × IPVA",
@@ -63,7 +71,21 @@
    "dia": "Assim que o 13º cair: liste as contas de janeiro, separe o valor do IPVA com desconto e só depois decida o restante. Janeiro chega tranquilo, sem susto.",
    "quem": "tailine",
    "pergunta": "Tai, o 13º caiu. O que eu faço primeiro?",
-   "id": "decimo-ipva"
+   "id": "decimo-ipva",
+   "enviar": "O 13º cai até sexta! Antes de gastar, vê isso: separando agora, dá pra pagar o IPVA com 15% de desconto.",
+   "extras": [
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: a segunda parcela do 13º costuma vir <b>menor que a primeira</b>, porque é nela que entram os descontos de INSS e, quando houver, de Imposto de Renda. Faça as contas com o valor que vai cair de verdade, não com o salário cheio."
+    },
+    {
+     "tipo": "oportunidade",
+     "pergunta": "E tem alguma oportunidade?",
+     "texto": "Tem também: pelas novas regras do Imposto de Renda, o 13º de até <b>R$ 5 mil</b> fica sem imposto, e quem ganha até R$ 7.350 tem desconto parcial. Para muita gente, o 13º deste ano vem mais cheio.",
+     "nota": "Fonte: InvestNews."
+    }
+   ]
   },
   {
    "id": "inflacao-ceia",
@@ -89,7 +111,8 @@
     "link": "https://cndl.org.br"
    },
    "cruza": "A comida ficou mais cara justo no mês da ceia. Com os alimentos em alta, a mesma lista de compras pesa mais no bolso do que pesaria um mês atrás.",
-   "dia": "Monte o cardápio antes de ir ao mercado, troque o que disparou de preço por outro ingrediente da estação e divida os pratos com a família. Dá para celebrar bem e ainda guardar fôlego para janeiro."
+   "dia": "Monte o cardápio antes de ir ao mercado, troque o que disparou de preço por outro ingrediente da estação e divida os pratos com a família. Dá para celebrar bem e ainda guardar fôlego para janeiro.",
+   "enviar": "Você reparou que o tomate subiu 43% em um mês? A ceia tá mais cara este ano. Achei umas dicas boas pra não estourar o orçamento:"
   },
   {
    "id": "pix-golpes",
@@ -115,7 +138,16 @@
     "link": "https://www.jb.com.br/editorias/2026/12/11/golpe-falsa-central-banco-senha-codigo-conta-segura.html"
    },
    "cruza": "Quanto mais Pix circula, mais os golpistas aparecem. Dezembro junta 13º na conta, compras e pressa: o cenário perfeito para a falsa central e o Pix errado.",
-   "dia": "Recebeu ligação do “banco”? Desligue e ligue você, de outro telefone, para o número do seu cartão. Caiu um Pix que você não esperava? Devolva só pelo botão “Devolver” do app, nunca para uma chave que a pessoa passar. Se cair num golpe, avise o banco na hora e peça a devolução pelo aplicativo."
+   "dia": "Recebeu ligação do “banco”? Desligue e ligue você, de outro telefone, para o número do seu cartão. Caiu um Pix que você não esperava? Devolva só pelo botão “Devolver” do app, nunca para uma chave que a pessoa passar. Se cair num golpe, avise o banco na hora e peça a devolução pelo aplicativo.",
+   "enviar": "Cuidado com ligação do “banco” neste fim de ano! Tem golpe de Pix rolando forte. Lê isso rapidinho, vale a pena:",
+   "extras": [
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: no golpe do <b>Pix errado</b>, o golpista usa o próprio pedido de devolução do banco. Se você devolver para outra chave, ele pode pedir a devolução do Pix original também, e você perde duas vezes. Devolva sempre pelo botão “Devolver”, na mesma transação.",
+     "nota": "Fonte: Febraban."
+    }
+   ]
   },
   {
    "rotulo": "Bandeira × Sua conta",
@@ -140,7 +172,8 @@
    "quem": "wesley",
    "pergunta": "Wesley, como eu interpreto isso na minha conta de luz?",
    "cta": true,
-   "id": "bandeira-conta"
+   "id": "bandeira-conta",
+   "enviar": "Sabia que bandeira verde não quer dizer conta de luz mais barata? Me explicaram isso de um jeito bem simples:"
   }
  ]
 }

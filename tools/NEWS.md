@@ -1,0 +1,65 @@
+# News da Conta Leve: manual de edição
+
+Página: https://contalevewt.vercel.app (pasta `bio/`, gerada a partir de `bio-src/`).
+Este manual guarda as regras que Tai e Wesley definiram. Quem atualiza o News, pessoa ou agente, segue este arquivo. Para mudar uma regra, edite aqui.
+
+## Propósito
+O News não é vitrine de venda. É o espaço onde a Tai mostra o que gosta de fazer: explicar finanças, investimentos e economia da casa em linguagem simples, e ganhar autoridade com isso. A venda (simulador e caminhos) fica no fim da página.
+
+## Onde fica cada coisa
+- Conteúdo do News: `bio-src/giro.json` (só este arquivo muda numa atualização comum).
+- Layout: `bio-src/src.html`. Fotos e imagens: `bio-src/img/`.
+- Montar a página: `python3 tools/build_bio.py` (gera `bio/`). Para uma cópia única com fotos embutidas: `python3 tools/build_bio.py --single saida.html`.
+- Publicar: commit e push em `main`, depois um deploy de produção no Vercel, projeto `contaleve`, time `team_lIRhPTrDXigAo3axXfs9zjLJ`, com `gitSource` do repositório `tailinesribeiro-ai/contaleve-midia`, `ref: main` e o `sha` do commit. O domínio `contalevewt.vercel.app` acompanha a produção sozinho.
+- Conferir depois do deploy: a página abre, o número de conexões bate com o JSON e não há erro no console.
+
+## Aprovação (regra que não muda)
+Nada vai ao ar sem o ok da Tai. Fluxo: pesquisar, montar o rascunho do `giro.json`, mandar para a Tai um resumo legível (manchetes, conexões, pergunta do leitor, respostas, fontes) e só depois do "pode publicar" fazer commit, push e deploy. Se ela pedir ajuste, ajustar e mostrar de novo.
+
+## Critério para uma notícia entrar
+Só entra se passar nas três perguntas:
+1. Mexe no bolso de quem mora aqui (casa ou empresa)? Notícia nacional com efeito local conta.
+2. Dá para explicar em linguagem simples em menos de um minuto?
+3. Leva a uma ação clara, com data? (Não precisa ser nesta semana.)
+Se não passar nas três, fica de fora, por mais importante que pareça no jornal.
+
+## Pautas
+Economia da casa e dicas domésticas; conta de luz e energia; juros e crédito; Pix, meios de pagamento e golpes; impostos e datas do bolso (IPVA, IR, 13º, salário mínimo); investimentos básicos (reserva de emergência, renda fixa, poupança, Tesouro, CDB).
+Fontes da pauta: notícias com fonte oficial (Aneel, Banco Central, IBGE, Sefaz-BA, Governo, Receita), o que aparece no Instagram e o que o público pergunta nos comentários e no WhatsApp (conta alta, condomínio, medo de parcelar).
+
+## Fontes e coerência
+- Todo número tem fonte, com link no card. Prefira a fonte oficial; se usar um jornal, escreva "Fonte: órgão, via jornal".
+- Previsão aparece como previsão, com quem prevê. Nunca afirme o que a fonte não diz.
+- Confira a coerência entre as conexões. Exemplos de deslizes já corrigidos: a bandeira verde não é "só deste mês" (há projeção de verde até out/2027) e não garante conta menor, porque só tira o adicional; o mercado não espera juros baixos cedo (cortes só ao longo de 2027, aos poucos).
+- Ao trocar de semana, revise datas ("sexta", "em janeiro") para continuarem verdadeiras.
+
+## Estrutura de uma conexão (`giro.json`)
+Cada item de `conexoes` tem:
+- `id`: link próprio, sem acento (ex.: `pix-golpes`). A página abre a conexão em `/#id`.
+- `rotulo`: "Tema A × Tema B".
+- `quem`: `tailine` (finanças, investimentos, consumo) ou `wesley` (energia, conta de luz, técnica).
+- `pergunta`: pergunta do leitor, em primeira pessoa, curta e falada. Ex.: "Tai, o 13º caiu. O que eu faço primeiro?", "Wesley, como eu interpreto isso na minha conta de luz?".
+- `a` e `b`: as duas notícias: `tag`, `big` (número ou palavra de destaque), `sub`, `h` (título), `p` (2 frases no máximo, com `<b>` no essencial), `fonte`, `link`. Opcional `reel` com link de Reel.
+- `cruza`: "O que se cruza": como as duas notícias se encontram, em 2 ou 3 frases.
+- `dia`: "No seu dia a dia": o que a pessoa faz na prática.
+- `extras` (opcional): perguntas extras que o leitor toca para revelar, em sequência. Cada uma tem `tipo` (`oportunidade` ou `perigo`), `pergunta` ("E tem alguma oportunidade nisso?", "Tem algum perigo escondido aqui?"), `texto` e `nota` (fonte ou aviso). Use só quando houver algo real e com fonte.
+- `enviar`: mensagem do botão "Enviar", como se a pessoa que compartilha tivesse digitado para um amigo: curta, com a informação principal e um gancho de curiosidade. Sem link (a página põe o link). Ex.: "O 13º cai até sexta! Antes de gastar, vê isso: separando agora, dá pra pagar o IPVA com 15% de desconto."
+- `cta: true` (opcional): mostra "Quer que eu simule a sua conta?". Só em conexões sobre conta de luz e energia.
+
+Topo do arquivo: `semana` (domingo a sábado, ex.: "13 a 19 de dezembro"), `economia` (teto do simulador, hoje 0.15) e `fita` (6 a 9 manchetes curtas, com o número em `<b>`).
+
+## Tom
+Simples, acolhedor e direto, sem jargão. Frases curtas. Primeira pessoa do plural ("a gente"). Sem ponto de exclamação em excesso. Nada de promessa de ganho.
+
+## Investimentos
+Conteúdo educativo. Não citar bancos ou marcas (Tai trabalha no Nubank e tem CPA): diga "caixinhas dos bancos digitais", "renda fixa", "Tesouro". Sempre com a nota "Conteúdo educativo, não é recomendação de investimento".
+
+## Produtos (para não errar)
+- Conexão Green: até 15% de economia na conta de luz, sem investimento, sem instalar nada, para casa e empresa (baixa tensão). A pessoa continua recebendo a conta normalmente.
+- Conexão Livre: mercado livre de energia, para empresas de média e alta tensão.
+- Placas solares: estudo do consumo; há opção sem investimento inicial; considerar o Fio B.
+- Eletroposto: é um investimento para o negócio; viabilidade avaliada caso a caso.
+- WhatsApp: (75) 99839-8933.
+
+## Quantidade e ritmo
+Edição da semana de domingo a sábado. Entre 4 e 6 conexões. Ao longo da semana, dá para trocar ou acrescentar 1 ou 2 conexões novas e tirar as vencidas. Sempre atualize a `fita` junto.
