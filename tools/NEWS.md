@@ -84,7 +84,7 @@ Página: https://contalevewt.vercel.app/lancheira/ (fonte em bio-src/lancheira/i
 
 ## Número, ilustração e perguntas do leitor
 - `num`: o número da conexão conta a história do News. A primeira publicada foi a 1; cada nova recebe o maior número + 1 e nunca muda. Na página, a mais nova aparece no topo com o maior número.
-- `ic` em cada lado (a e b): um emoji que ilustra a notícia, mostrado num quadradinho colorido.
+- `foto` na conexão: uma foto real e natural (Unsplash, gratuita, sem marca e sem pessoa famosa), com `src` no formato images.unsplash.com/photo-ID?w=900&h=560&q=70&auto=format&fit=crop e `alt` descrevendo a cena. Aparece no alto do primeiro card. Fotos da Tai e do Wesley no dia a dia de Feira são ainda melhores quando existirem.
 - Toda conexão nova precisa responder o que a pessoa comum perguntaria: vai mudar o preço? o que eu faço? quando começa? e se eu precisar cancelar? Use `extras` com `tipo` "duvida" (Na prática), "perigo" ou "oportunidade", começando pelas dúvidas.
 - Se a curadoria trouxer uma ideia que a fonte não confirma, corrija na página e avise a Tai (ex.: o split payment não começa "pelo Pix" para quem compra; para o consumidor, a regra prevê todos os meios ao mesmo tempo).
 - A cada atualização, troque `destaques.noticia` pela conexão mais quente da semana.
@@ -92,3 +92,6 @@ Página: https://contalevewt.vercel.app/lancheira/ (fonte em bio-src/lancheira/i
 ## O que ainda não está claro
 Quando uma regra ainda não foi definida (prazo, quem recebe, quando começa), não preencha o vazio: diga isso. Use um extra com `tipo` "aberto" ("O que ainda não está claro") explicando o que a lei diz, o que falta regulamentar e qual o risco prático para a pessoa. Exemplos: a volta do imposto do split payment vai para a loja, e só "poderá" ser prevista em regulamento; o MED do Pix é tentativa, não garantia (depende da análise e de saldo na conta do golpista).
 - Toda conversa aberta tem dois jeitos de sair: o "Fechar" em cima e o "Encerrar conversa e continuar lendo" no fim.
+
+## Tom: um amigo que entende do assunto
+Escreva como quem explica no café: frases curtas, palavras do dia a dia, no máximo três frases por bloco. Sempre com data concreta ("a partir de julho de 2027", "até terça, 29/12") e com o que fazer. Em temas de família e festa, use palavras que tocam (estar junto, mesa cheia, a noite especial). Antes de publicar, leia como quem não entende nada do assunto: se precisar ler duas vezes, reescreva.
