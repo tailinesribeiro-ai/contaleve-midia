@@ -88,3 +88,7 @@ Página: https://contalevewt.vercel.app/lancheira/ (fonte em bio-src/lancheira/i
 - Toda conexão nova precisa responder o que a pessoa comum perguntaria: vai mudar o preço? o que eu faço? quando começa? e se eu precisar cancelar? Use `extras` com `tipo` "duvida" (Na prática), "perigo" ou "oportunidade", começando pelas dúvidas.
 - Se a curadoria trouxer uma ideia que a fonte não confirma, corrija na página e avise a Tai (ex.: o split payment não começa "pelo Pix" para quem compra; para o consumidor, a regra prevê todos os meios ao mesmo tempo).
 - A cada atualização, troque `destaques.noticia` pela conexão mais quente da semana.
+
+## O que ainda não está claro
+Quando uma regra ainda não foi definida (prazo, quem recebe, quando começa), não preencha o vazio: diga isso. Use um extra com `tipo` "aberto" ("O que ainda não está claro") explicando o que a lei diz, o que falta regulamentar e qual o risco prático para a pessoa. Exemplos: a volta do imposto do split payment vai para a loja, e só "poderá" ser prevista em regulamento; o MED do Pix é tentativa, não garantia (depende da análise e de saldo na conta do golpista).
+- Toda conversa aberta tem dois jeitos de sair: o "Fechar" em cima e o "Encerrar conversa e continuar lendo" no fim.

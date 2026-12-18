@@ -37,13 +37,13 @@
     "tag": "Pix",
     "ic": "⚡",
     "big": "80 dias",
-    "sub": "para contestar um golpe",
-    "h": "O Pix só tem volta garantida em caso de golpe",
-    "p": "O Mecanismo Especial de Devolução (MED) serve para <b>fraude, golpe ou falha</b>, com até 80 dias para contestar. Arrependimento, produto com defeito ou desacordo com a loja não entram: aí a devolução depende do vendedor.",
+    "sub": "para tentar reaver um golpe",
+    "h": "No Pix, só golpe abre uma tentativa de devolução",
+    "p": "O Mecanismo Especial de Devolução (MED) é uma <b>tentativa, não uma garantia</b>. Ele vale para fraude, golpe ou falha, com até 80 dias para contestar, e o dinheiro só volta se a análise confirmar e ainda houver saldo na conta de quem recebeu. Arrependimento ou desacordo com a loja não entram.",
     "fonte": "Fonte: Banco Central, via Olhar Digital",
     "link": "https://olhardigital.com.br/2026/09/01/pro/pix-estende-prazo-de-contestacao-e-mira-golpe-contra-lojistas/"
    },
-   "cruza": "Muita gente ouviu \"o imposto vai sair na hora do Pix\" e ficou com medo de pagar mais. Para quem compra como pessoa física, nada muda em 2027. O que já vale hoje, e pouca gente sabe, é outra coisa: o Pix não tem botão de desfazer.",
+   "cruza": "Muita gente ouviu \"o imposto vai sair na hora do Pix\" e ficou com medo de pagar mais. Para quem compra como pessoa física, nada muda em 2027. O que já vale hoje, e pouca gente sabe, é outra coisa: o Pix não tem botão de desfazer, e nem o MED garante o dinheiro de volta.",
    "dia": "Escolha a forma de pagamento pela proteção, não só pelo hábito. Loja que você conhece e confia: Pix é rápido e prático. Loja nova, site que apareceu no anúncio ou compra cara: no cartão de crédito você tem mais caminhos se der problema, porque dá para contestar a compra com o banco.",
    "extras": [
     {
@@ -60,14 +60,20 @@
     },
     {
      "tipo": "perigo",
-     "pergunta": "E se eu precisar cancelar a compra?",
-     "texto": "Comprou pela internet? O Código de Defesa do Consumidor dá <b>7 dias para desistir</b>, em qualquer forma de pagamento. A diferença está no caminho: no cartão, o estorno volta como crédito na fatura; no Pix, você depende de a loja fazer a devolução, e o MED não serve para arrependimento. Guarde comprovante, pedido e conversa com a loja.",
+     "pergunta": "E se eu precisar cancelar uma compra hoje?",
+     "texto": "Comprou pela internet? O Código de Defesa do Consumidor dá <b>7 dias para desistir</b>, em qualquer forma de pagamento. A diferença está no caminho do dinheiro: no cartão, o estorno volta como crédito na fatura; no Pix, você depende de a loja devolver. Em golpe, o MED é só uma tentativa: se o golpista já esvaziou a conta, pode não sobrar nada. Guarde comprovante, pedido e conversa com a loja.",
      "nota": "Fontes: Código de Defesa do Consumidor, art. 49; Banco Central."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "E quando o split chegar nas minhas compras, o estorno vai demorar mais?",
+     "texto": "Pode demorar, e essa é a parte que o governo ainda não deixou clara. Quando a loja te devolve o dinheiro, o imposto daquela venda já foi para o governo. A lei diz que o regulamento <b>poderá</b> prever a volta desse imposto para a <b>loja</b>, não para o seu CPF. E a devolução de créditos pelo Fisco pode levar 30, 60 ou até <b>180 dias</b>, conforme o caso. O risco é a loja segurar o seu estorno ou empurrar vale-compra enquanto espera. O seu direito continua: quem te devolve é a loja, no prazo do Código de Defesa do Consumidor, e não o governo.",
+     "nota": "Fontes: LC 214/2025, art. 39 e art. 47, § 13 (incluído pela LC 227/2026); Jornal do Comércio. Para o consumidor, o split ainda não tem data."
     },
     {
      "tipo": "oportunidade",
      "pergunta": "E pra quem tem um negócio, muda alguma coisa?",
-     "texto": "Muda o caixa, não o imposto. Em 2027, quem vende para outras empresas e aderir ao split vai receber o valor já sem o imposto, na hora. Quem vive de giro precisa planejar isso com o contador desde já. Em devolução ou cancelamento, a lei prevê que o imposto recolhido volte para quem vendeu.",
+     "texto": "Muda o caixa, não o imposto. Em 2027, quem vende para outras empresas e aderir ao split vai receber o valor já sem o imposto, na hora. Quem vive de giro precisa planejar isso com o contador desde já. E atenção às devoluções: a lei permite que o regulamento preveja a volta do imposto para quem vendeu, mas como e em quanto tempo ainda não está totalmente definido. Reserve caixa para estornar o cliente sem depender desse retorno.",
      "nota": "Fonte: LC 214/2025 e LC 227/2026."
     }
    ]
