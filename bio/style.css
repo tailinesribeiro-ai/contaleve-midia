@@ -143,6 +143,10 @@ header.hero{overflow-x:clip;overflow-y:visible}
 .half.b::before{background:radial-gradient(120% 90% at 100% 100%,rgba(142,201,239,.24),transparent 60%)}
 .half>*{position:relative}
 .tag{align-self:flex-start;justify-self:start;padding:3px 9px;border-radius:99px;background:rgba(223,123,62,.13);color:var(--cu)}.tag.k{background:rgba(127,202,242,.18);color:var(--sky)}
+.half .hd{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin-bottom:12px;padding-right:96px}
+.half .hd .tag{margin:0}
+.half .ill{flex:none;width:46px;height:46px;border-radius:15px;display:grid;place-items:center;font-size:24px;line-height:1;background:linear-gradient(140deg,#fff1dc,#ffd9c2);box-shadow:inset 0 0 0 1px rgba(223,123,62,.18),0 8px 16px -10px rgba(223,123,62,.6)}
+.half.b .ill{background:linear-gradient(140deg,#e4efff,#d3e9e0);box-shadow:inset 0 0 0 1px rgba(61,95,168,.16),0 8px 16px -10px rgba(61,95,168,.5)}
 .half .tag{grid-column:1/-1;margin-bottom:10px}
 .like{position:absolute;right:12px;top:12px;z-index:2;display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 11px;border-radius:99px;border:1px solid var(--line);background:var(--solid);font-size:13px;font-weight:600;color:var(--soft)}
 .like svg{fill:none;stroke:currentColor;stroke-width:2;transition:transform .35s cubic-bezier(.3,1.8,.5,1)}
@@ -209,7 +213,7 @@ header.hero{overflow-x:clip;overflow-y:visible}
 .typing.t2,.msg.ans,.msg.q2.wait{display:none}
 .typing.t2.show{display:flex}
 .msg.ans.show{display:block;animation:pop .55s cubic-bezier(.3,1.5,.5,1)}
-.msg.ans small{color:#2f7d58}.msg.ans.pe small{color:#c2410c}.msg.ans.pe{border-color:rgba(194,65,12,.35)}
+.msg.ans small{color:#2f7d58}.msg.ans.du small{color:#3d5fa8}.msg.ans.du{border-color:rgba(61,95,168,.3)}.msg.ans.pe small{color:#c2410c}.msg.ans.pe{border-color:rgba(194,65,12,.35)}
 .msg.ans em{display:block;margin-top:8px;font-style:normal;font-size:12px;color:var(--soft)}
 .msg.q2.sent{background:var(--ink);color:var(--bg);border:0;cursor:default}.msg.q2.sent small{display:none}
 @keyframes pop{from{transform:scale(.5) translateY(16px);opacity:0}to{transform:none;opacity:1}}

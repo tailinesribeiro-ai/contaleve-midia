@@ -81,3 +81,10 @@ A seção "Do nosso blog" mostra os posts de explicação da Conta Leve, do mais
 
 ## Lancheira Leve (guia de férias)
 Página: https://contalevewt.vercel.app/lancheira/ (fonte em bio-src/lancheira/index.html; o build copia para bio/lancheira). Não aparece no Google (noindex). A pessoa pede pelo botão do WhatsApp na página da bio e recebe o link na conversa: é assim que o contato vira lead. As receitas (33, incluindo bebidas), trocas e atividades ficam em listas no script da página (R, TROCAS, ATS). Uma receita com "beb" em r aparece no slot "Para beber"; a sugestão automática não coloca bebida nos slots de comida.
+
+## Número, ilustração e perguntas do leitor
+- `num`: o número da conexão conta a história do News. A primeira publicada foi a 1; cada nova recebe o maior número + 1 e nunca muda. Na página, a mais nova aparece no topo com o maior número.
+- `ic` em cada lado (a e b): um emoji que ilustra a notícia, mostrado num quadradinho colorido.
+- Toda conexão nova precisa responder o que a pessoa comum perguntaria: vai mudar o preço? o que eu faço? quando começa? e se eu precisar cancelar? Use `extras` com `tipo` "duvida" (Na prática), "perigo" ou "oportunidade", começando pelas dúvidas.
+- Se a curadoria trouxer uma ideia que a fonte não confirma, corrija na página e avise a Tai (ex.: o split payment não começa "pelo Pix" para quem compra; para o consumidor, a regra prevê todos os meios ao mesmo tempo).
+- A cada atualização, troque `destaques.noticia` pela conexão mais quente da semana.
