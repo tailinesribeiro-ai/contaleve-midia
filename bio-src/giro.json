@@ -2,18 +2,91 @@
  "semana": "13 a 19 de dezembro",
  "economia": 0.15,
  "fita": [
-  "2ª parcela do 13º cai até <b>sexta, 18/12</b>",
+  "Feira: IPTU com <b>20% de desconto</b> até 29/12",
+  "Simples Nacional: prazo para cancelar opções termina <b>domingo, 20/12</b>",
+  "Ceia para 8 pessoas: <b>R$ 591</b> em média",
+  "Aneel recebe contribuições sobre energia compartilhada até <b>31/01</b>",
   "Inadimplência bate recorde: <b>5,1%</b> em outubro",
   "Natal: <b>43%</b> pretendem parcelar os presentes",
   "Inflação de novembro: <b>0,36%</b>, e 4,82% em 12 meses",
-  "Copom mantém a Selic em <b>13,75%</b> ao ano",
   "Aneel aprova a Tarifa Hora Certa a partir de <b>2028</b>",
   "LCI e LCA novas: IR de <b>5%</b> a partir de 2027, aprovado pelo Congresso",
-  "Abono salarial 2027 começa em <b>15 de fevereiro</b>",
-  "IPVA Bahia 2027: <b>15% de desconto</b> à vista de 04/01 a 12/02",
-  "Pix bate recorde: <b>330,5 milhões</b> de transações em um dia"
+  "Abono salarial 2027 começa em <b>15 de fevereiro</b>"
  ],
  "conexoes": [
+  {
+   "id": "dezembro-feira",
+   "rotulo": "Ceia × IPTU",
+   "quem": "tailine",
+   "data": "2026-12-18",
+   "pergunta": "Tai, dá pra fazer a ceia e ainda pagar o IPTU com desconto?",
+   "enviar": "Quem é de Feira: o IPTU com 20% de desconto vai até o dia 29. E a ceia tá mais cara, mas tem troca que salva. Olha isso:",
+   "a": {
+    "tag": "Ceia de Natal",
+    "big": "R$ 591",
+    "sub": "ceia para 8 pessoas",
+    "h": "Ceia de Natal fica 3,3% mais cara em 2026",
+    "p": "Uma ceia para oito pessoas sai em média por R$ 591, segundo a InfoPrice. O bacalhau lidera a alta, com <b>19,4%</b>, e a carne suína está bem mais barata que a bovina.",
+    "fonte": "Fonte: InfoPrice, via Viva",
+    "link": "https://viva.com.br/dinheiro/cesta-de-natal-esta-33-mais-cara-em-2026-bacalhau-lidera-alta.html"
+   },
+   "b": {
+    "tag": "Feira de Santana",
+    "big": "20%",
+    "sub": "de desconto no IPTU",
+    "h": "IPTU de Feira com desconto vai até 29 de dezembro",
+    "p": "A Prefeitura prorrogou o pagamento do IPTU 2026 à vista com <b>20% de desconto</b> e da Taxa de Fiscalização do Funcionamento (TFF) com 10% em cota única até terça, 29/12.",
+    "fonte": "Fonte: Prefeitura de Feira de Santana, via Jornal Grande Bahia",
+    "link": "https://jornalgrandebahia.com.br/?p=1417277"
+   },
+   "cruza": "Dezembro junta a festa e a conta: a ceia pesa mais e, na mesma semana, vence o IPTU com desconto. Logo depois vem janeiro, com o IPVA. Quem organiza agora entra no ano sem susto.",
+   "dia": "Na ceia, a troca é a proteína: pernil ou frango no lugar de bacalhau e carne bovina já muda a conta. E se o 13º deixou uma folga, quitar o IPTU com 20% até o dia 29 é um desconto garantido, que pouca aplicação paga em tão pouco tempo.",
+   "extras": [
+    {
+     "tipo": "oportunidade",
+     "pergunta": "E tem alguma oportunidade nisso?",
+     "texto": "Tem: quem ainda deve o IPTU de 2026, mesmo tendo começado a parcelar, pode quitar o valor integral até 29/12 com os 20% de desconto. As guias têm opção de Pix no site da Secretaria da Fazenda.",
+     "nota": "Fonte: Prefeitura de Feira de Santana, via Jornal Grande Bahia."
+    }
+   ]
+  },
+  {
+   "rotulo": "Hora Certa × Energia compartilhada",
+   "a": {
+    "tag": "Hora Certa",
+    "big": "2028",
+    "sub": "conta de luz por horário",
+    "h": "Aneel aprova a Tarifa Hora Certa",
+    "p": "A partir de abril de 2028, quem consome em média <b>1.800 kWh por mês</b> passa a pagar conforme o horário de uso. A regra chega a 500 kWh em 2031, e baixa renda fica de fora.",
+    "fonte": "Fonte: Aneel, via eixos",
+    "link": "https://eixos.com.br/energia-eletrica/aneel-define-tarifa-hora-certa-e-pacifica-disputa-com-solar-distribuido/"
+   },
+   "b": {
+    "tag": "Aneel",
+    "big": "31/01",
+    "sub": "prazo da consulta pública",
+    "h": "Aneel abre consulta sobre a energia compartilhada",
+    "p": "A Consulta Pública 043/2026 discute novas regras de entrada e permanência, divisão de créditos e transição para quem já participa. A proposta técnica fala em <b>permanência mínima de 12 meses</b>. Nada disso vale ainda.",
+    "fonte": "Fonte: Aneel, via Canal Solar",
+    "link": "https://canalsolar.com.br/aneel-mudancas-regras-geracao-compartilhada/"
+   },
+   "cruza": "A Aneel está mexendo nas duas pontas: no preço por horário para quem gasta muito e nas regras de quem divide energia de uma usina para pagar menos. Tudo ainda em discussão, mas o recado é o mesmo: entender a própria conta virou proteção.",
+   "dia": "Se você tem ou vai contratar desconto por energia compartilhada, não é hora de pânico: a consulta recebe contribuições até 31 de janeiro de 2027 e o texto final pode mudar. É hora de ler o contrato com calma.",
+   "quem": "wesley",
+   "pergunta": "Wesley, a Aneel vai mudar as regras da conta de luz?",
+   "cta": true,
+   "id": "bandeira-conta",
+   "enviar": "A Aneel tá revendo as regras da energia compartilhada e da conta por horário. Antes de assinar qualquer desconto na luz, vale ler isso:",
+   "extras": [
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: desconto bom é desconto com contrato claro. Antes de assinar, pergunte o prazo de permanência, como sair, como os créditos são divididos e o que acontece se a regra mudar. Quem não responde isso com clareza, não merece sua assinatura, nem a nossa.",
+     "nota": "Fonte: Aneel, Consulta Pública 043/2026."
+    }
+   ],
+   "data": "2026-12-18"
+  },
   {
    "id": "investir-2027",
    "rotulo": "Abono × LCI e LCA",
@@ -82,43 +155,6 @@
      "pergunta": "Tem algum perigo escondido aqui?",
      "texto": "Tem: segundo a própria pesquisa da CNDL e do SPC Brasil, <b>16,3 milhões de pessoas</b> podem ficar inadimplentes por causa dos presentes de Natal. O presente de hoje vira a dívida de março.",
      "nota": "Fonte: CNDL e SPC Brasil, via InvesTalk BB."
-    }
-   ],
-   "data": "2026-12-17"
-  },
-  {
-   "rotulo": "Bandeira × Hora Certa",
-   "a": {
-    "tag": "Conta de luz",
-    "big": "Verde",
-    "sub": "e deve seguir em 2027",
-    "h": "Bandeira tarifária verde em dezembro",
-    "p": "Sem cobrança extra na conta neste mês. A bandeira de janeiro sai em <b>23/12</b>, e uma consultoria do setor projeta bandeira verde até <b>outubro de 2027</b>.",
-    "fonte": "Fonte oficial: ANEEL",
-    "link": "https://www.gov.br/aneel"
-   },
-   "b": {
-    "tag": "Hora Certa",
-    "big": "2028",
-    "sub": "conta de luz por horário",
-    "h": "Aneel aprova a Tarifa Hora Certa",
-    "p": "A partir de abril de 2028, quem consome em média <b>1.800 kWh por mês</b> passa a pagar conforme o horário de uso. A regra chega a 500 kWh em 2031, e baixa renda fica de fora.",
-    "fonte": "Fonte: Aneel, via eixos",
-    "link": "https://eixos.com.br/energia-eletrica/aneel-define-tarifa-hora-certa-e-pacifica-disputa-com-solar-distribuido/"
-   },
-   "cruza": "A bandeira verde tira só o adicional da tarifa e não segura o seu consumo. A Hora Certa vai além: para quem gasta muito, o preço da energia passa a depender da hora em que ela é usada.",
-   "dia": "Em casa, a maioria não entra na Hora Certa: o consumo residencial médio no país fica em torno de 160 kWh por mês. Para comércio, bar e mercado, vale começar a olhar a conta agora e entender em que horário se gasta mais. E a economia que vale todo mês continua sendo a que você controla.",
-   "quem": "wesley",
-   "pergunta": "Wesley, essa conta de luz por horário vai chegar na minha casa?",
-   "cta": true,
-   "id": "bandeira-conta",
-   "enviar": "Sabia que a conta de luz vai ter preço por horário? Vê se isso chega na sua casa ou no seu comércio:",
-   "extras": [
-    {
-     "tipo": "perigo",
-     "pergunta": "Tem algum perigo escondido aqui?",
-     "texto": "Tem: no horário de ponta, a energia fica bem mais cara. Num exemplo da Aneel, o kWh de <b>R$ 0,90</b> na tarifa comum cai para cerca de R$ 0,75 fora da ponta, mas sobe para <b>R$ 1,73</b> na ponta. Quem concentra o uso no fim da tarde pode pagar mais.",
-     "nota": "Fonte: Aneel, via O Hoje."
     }
    ],
    "data": "2026-12-17"
