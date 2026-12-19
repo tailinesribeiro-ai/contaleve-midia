@@ -1,0 +1,100 @@
+/* Camada "uau" do link da bio: só vale com html.uau (endereço com ?uau) */
+html.uau{scroll-behavior:smooth}
+.uau #uauBg{position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(60% 50% at 10% 0%,var(--u1,transparent),transparent 70%),
+  radial-gradient(55% 45% at 100% 100%,var(--u2,transparent),transparent 70%);transition:background .9s ease}
+.uau #uauProg{position:fixed;top:0;left:0;height:3px;width:0;z-index:70;background:var(--holo)}
+.uau .hero{position:relative;isolation:isolate}
+.uau .hero::before,.uau .hero::after{content:"";position:absolute;z-index:-1;border-radius:50%;filter:blur(60px);opacity:.5;pointer-events:none;animation:uauDrift 16s ease-in-out infinite alternate}
+.uau .hero::before{width:420px;height:420px;left:-140px;top:-120px;background:var(--c1)}
+.uau .hero::after{width:380px;height:380px;right:-160px;top:180px;background:var(--c4);animation-delay:-8s}
+@keyframes uauDrift{to{transform:translate(60px,40px) scale(1.15)}}
+
+/* Para você */
+.uau-me{margin:22px auto 0;max-width:560px;padding:18px;border-radius:28px;text-align:left}
+.uau-me .k{display:flex;align-items:center;gap:8px;font:600 12px "Space Grotesk",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--cu)}
+.uau-me .k i{width:8px;height:8px;border-radius:50%;background:#e9483b;box-shadow:0 0 0 5px rgba(233,72,59,.18);animation:uauPulse 1.6s infinite}
+@keyframes uauPulse{50%{box-shadow:0 0 0 10px rgba(233,72,59,0)}}
+.uau-me h2{margin:8px 0 4px;font:600 22px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.02em}
+.uau-me p{margin:0 0 12px;color:var(--soft);font-size:14px}
+.uau-chips{display:flex;flex-wrap:wrap;gap:8px}
+.uau-chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--solid);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer;transition:transform .2s,background .25s,color .25s,border-color .25s}
+.uau-chip:active{transform:scale(.95)}
+.uau-chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.uau-res{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}
+.uau-res b{font:600 15px Inter,sans-serif}
+.uau-res b span{font:700 24px "Space Grotesk",sans-serif;color:var(--cu)}
+.uau-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.uau-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border-radius:99px;border:0;font:700 15px Inter,sans-serif;cursor:pointer;text-decoration:none;color:#fff;background:linear-gradient(140deg,var(--btn1),var(--btn2) 55%,var(--btn3));box-shadow:0 12px 24px -14px rgba(156,74,31,.9)}
+.uau-btn.ghost{background:var(--solid);color:var(--ink);border:1.5px solid var(--line);box-shadow:none}
+.uau-btn svg{flex:none}
+.uau .cx.uau-for{position:relative}
+.uau .cx.uau-for .cxh::after{content:"Pra você";margin-left:8px;padding:3px 9px;border-radius:99px;background:var(--ink);color:var(--bg);font:700 11px Inter,sans-serif;letter-spacing:.02em}
+.uau .cx.uau-for .pop{box-shadow:0 0 0 2px var(--cu),0 24px 50px -30px rgba(189,95,42,.8);border-radius:30px}
+.uau .cxs.uau-filter .cx:not(.uau-for){opacity:.55;filter:saturate(.6);transition:opacity .4s,filter .4s}
+.uau .cxs.uau-filter .cx:not(.uau-for):hover{opacity:1;filter:none}
+.uau-newsbar{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px}
+
+/* revelar ao rolar */
+.uau .uau-rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.uau .uau-rv.in{opacity:1;transform:none}
+.uau .half .phf img{will-change:transform}
+
+/* simulador duas vidas */
+.uau-sim .panel{padding:22px}
+.uau-ctl{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:6px 0 18px}
+@media (max-width:560px){.uau-ctl{grid-template-columns:1fr}}
+.uau-ctl label{font-size:14px;color:var(--soft)}
+.uau-ctl output{display:block;font:600 26px "Space Grotesk",sans-serif;margin:2px 0 6px}
+.uau-ctl input{width:100%;accent-color:var(--btn2)}
+.uau-lives{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.uau-life{padding:16px;border-radius:22px;background:var(--solid);border:1px solid var(--line)}
+.uau-life small{font:600 11px "Space Grotesk",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.uau-life b{display:block;margin:6px 0;font:700 clamp(26px,6vw,40px)/1 "Space Grotesk",sans-serif;letter-spacing:-.03em}
+.uau-life.g b{color:#2f7d58}
+.uau-bar{height:9px;border-radius:99px;background:var(--line);overflow:hidden}
+.uau-bar i{display:block;height:100%;width:4%;border-radius:99px;background:var(--holo);transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.uau-life p{margin:8px 0 0;font-size:13px;color:var(--soft);line-height:1.4}
+.uau-note{margin:14px 0 0;font-size:12.5px;color:var(--soft)}
+.uau-open{margin:10px 0 0;padding:12px 14px;border-radius:16px;border:1px dashed var(--line);font-size:13.5px;color:var(--soft)}
+.uau-open b{color:var(--ink)}
+
+/* stories */
+.uau-st{position:fixed;inset:0;z-index:90;background:#000;color:#fff;display:flex;justify-content:center;touch-action:pan-y}
+.uau-st[hidden]{display:none}
+.uau-st .ufr{position:relative;width:min(100%,480px);height:100%;overflow:hidden;background:var(--sbg,#111)}
+.uau-st .ubars{position:absolute;top:max(10px,env(safe-area-inset-top));left:10px;right:10px;z-index:5;display:flex;gap:4px}
+.uau-st .ubars i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.3);overflow:hidden}
+.uau-st .ubars i b{display:block;height:100%;width:0;background:#fff}
+.uau-st .ubars i.done b{width:100%}
+.uau-st .uhd{position:absolute;top:calc(max(10px,env(safe-area-inset-top)) + 12px);left:12px;right:12px;z-index:5;display:flex;align-items:center;gap:10px;font:600 13px Inter,sans-serif}
+.uau-st .uhd img{width:32px;height:32px;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.uau-st .uhd small{display:block;font-weight:500;opacity:.75}
+.uau-st .uhd button{margin-left:auto;width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.35);color:#fff;font-size:22px;cursor:pointer}
+.uau-st .usl{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:90px 24px max(34px,env(safe-area-inset-bottom));opacity:0;transform:scale(1.03);transition:opacity .45s,transform .6s}
+.uau-st .usl.on{opacity:1;transform:none}
+.uau-st .ubg{position:absolute;inset:0;z-index:-1}
+.uau-st .ubg img{width:100%;height:100%;object-fit:cover}
+.uau-st .ubg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.15) 30%,rgba(0,0,0,.85) 75%)}
+.uau-st .utg{align-self:flex-start;padding:5px 11px;border-radius:99px;background:var(--sac,#f4b860);color:#111;font:700 12px Inter,sans-serif;margin-bottom:12px}
+.uau-st .ubn{font:700 clamp(58px,17vw,96px)/.9 "Space Grotesk",sans-serif;letter-spacing:-.05em;color:var(--sac,#f4b860)}
+.uau-st .usb{font-size:15px;opacity:.85;margin-top:4px}
+.uau-st h3{margin:14px 0 8px;font:600 clamp(24px,6.4vw,32px)/1.12 "Space Grotesk",sans-serif;letter-spacing:-.02em}
+.uau-st p{margin:0;font-size:16px;line-height:1.5;opacity:.9}
+.uau-st p b{color:#fff}
+.uau-st .ucover h2{margin:10px 0;font:600 clamp(36px,10vw,54px)/1 "Space Grotesk",sans-serif;letter-spacing:-.04em}
+.uau-st .ucover h2 em{font-family:"Instrument Serif",serif;font-weight:400;color:var(--sac,#f4b860)}
+.uau-st .unum{font:600 13px "JetBrains Mono",monospace;opacity:.8}
+.uau-st .usay{padding:20px;border-radius:24px;background:#fffaf3;color:#1b1410}
+.uau-st .usay small{display:block;font:600 12px "Space Grotesk",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#8a6f5c;margin-bottom:6px}
+.uau-st .usay p{opacity:1;color:#1b1410;font:400 22px/1.32 "Instrument Serif",serif}
+.uau-st .ucta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.uau-st .ucta button,.uau-st .ucta a{min-height:46px;padding:0 18px;border-radius:99px;border:0;font:700 15px Inter,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.uau-st .ucta .p{background:var(--sac,#f4b860);color:#111}
+.uau-st .ucta .s{background:rgba(255,255,255,.16);color:#fff}
+.uau-st .tapL,.uau-st .tapR{position:absolute;top:80px;bottom:120px;z-index:3;width:35%;background:none;border:0;cursor:pointer}
+.uau-st .tapL{left:0}.uau-st .tapR{right:0;width:65%}
+.uau-st .uhint{position:absolute;left:0;right:0;bottom:12px;z-index:4;text-align:center;font-size:12px;opacity:.6}
+
+@media (prefers-reduced-motion:reduce){.uau .hero::before,.uau .hero::after,.uau-me .k i{animation:none}.uau .uau-rv{opacity:1;transform:none;transition:none}.uau-st .usl{transition:none}}
+[data-theme=cb].uau #uauBg{display:none}

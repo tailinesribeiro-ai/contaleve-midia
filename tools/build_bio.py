@@ -10,6 +10,9 @@ s=open(os.path.join(SRC,'src.html'),encoding='utf-8').read()
 g=json.load(open(os.path.join(SRC,'giro.json'),encoding='utf-8'))
 for c in g['conexoes']:
     for k in ('a','b','rotulo','cruza','dia'): assert k in c, f'conexão sem {k}'
+import hashlib as _h
+UV=_h.sha1(open(os.path.join(SRC,'uau','uau.css'),'rb').read()+open(os.path.join(SRC,'uau','uau.js'),'rb').read()).hexdigest()[:8]
+s=s.replace('{{UV}}',UV)
 s=s.replace('{{GIRO}}',json.dumps(g,ensure_ascii=False,separators=(',',':')))
 # Lancheira Leve (bio-src/lancheira -> bio/lancheira)
 L=open(os.path.join(SRC,'lancheira','index.html'),encoding='utf-8').read()

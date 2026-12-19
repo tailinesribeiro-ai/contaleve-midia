@@ -80,6 +80,9 @@
      "pergunta": "Tem algum material para me ajudar?",
      "texto": "Tem: o <b>Guia da Compra Perfeita</b>, com tudo que a gente aprendeu do sonho à chave. Toque em “Quero o guia” logo abaixo da notícia: você deixa seu WhatsApp e e-mail e ele abre na hora."
     }
+   ],
+   "perfis": [
+    "casa"
    ]
   },
   {
@@ -145,6 +148,10 @@
      "texto": "A Gol ainda não divulgou o número de passageiros afetados. Por isso, se você voou ou vai voar com a companhia, trate qualquer cobrança fora do app e do site oficial como golpe.",
      "nota": "Fonte: Gol, via Seu Crédito Digital."
     }
+   ],
+   "perfis": [
+    "pix",
+    "negocio"
    ]
   },
   {
@@ -217,6 +224,10 @@
      "texto": "Dá. Além de cuidar do consumo, existe a energia compartilhada: você recebe créditos de uma usina solar e paga <b>até 15% menos</b>, sem instalar nada e sem investimento. A conta continua chegando normalmente.",
      "nota": "Para casa e empresa em baixa tensão."
     }
+   ],
+   "perfis": [
+    "luz",
+    "dividas"
    ]
   },
   {
@@ -282,6 +293,10 @@
      "texto": "Tem: a guia do MEI também é a sua contribuição pro INSS. Pagando em dia, você conta tempo pra aposentadoria e tem proteção em caso de doença e maternidade, respeitadas as carências.",
      "nota": "Fonte: Portal do Empreendedor (gov.br)."
     }
+   ],
+   "perfis": [
+    "negocio",
+    "salario"
    ]
   },
   {
@@ -353,6 +368,10 @@
      "texto": "Muda o caixa, não o imposto: quem vende pra outras empresas vai receber já sem o imposto. Planeje com o contador e guarde um dinheiro pra estornar cliente sem depender da volta do imposto, que ainda não tem regra fechada.",
      "nota": "Fonte: LC 214/2025 e LC 227/2026."
     }
+   ],
+   "perfis": [
+    "pix",
+    "negocio"
    ]
   },
   {
@@ -406,7 +425,11 @@
      "nota": "Fonte: Prefeitura de Feira de Santana, via Jornal Grande Bahia."
     }
    ],
-   "num": 8
+   "num": 8,
+   "perfis": [
+    "familia",
+    "casa"
+   ]
   },
   {
    "rotulo": "Hora Certa × Energia compartilhada",
@@ -454,7 +477,10 @@
     }
    ],
    "data": "2026-12-18",
-   "num": 7
+   "num": 7,
+   "perfis": [
+    "luz"
+   ]
   },
   {
    "id": "investir-2027",
@@ -505,7 +531,11 @@
     }
    ],
    "data": "2026-12-17",
-   "num": 6
+   "num": 6,
+   "perfis": [
+    "guardar",
+    "salario"
+   ]
   },
   {
    "id": "natal-credito",
@@ -550,7 +580,11 @@
     }
    ],
    "data": "2026-12-17",
-   "num": 5
+   "num": 5,
+   "perfis": [
+    "familia",
+    "dividas"
+   ]
   },
   {
    "rotulo": "13º × IPVA",
@@ -600,7 +634,11 @@
     }
    ],
    "data": "2026-12-16",
-   "num": 4
+   "num": 4,
+   "perfis": [
+    "salario",
+    "carro"
+   ]
   },
   {
    "id": "pix-golpes",
@@ -645,7 +683,10 @@
     }
    ],
    "data": "2026-12-16",
-   "num": 3
+   "num": 3,
+   "perfis": [
+    "pix"
+   ]
   },
   {
    "id": "inflacao-ceia",
@@ -682,7 +723,10 @@
    "dia": "Monte o cardápio antes de ir ao mercado, troque o que disparou de preço por outro ingrediente da estação e divida os pratos com a família. Dá para celebrar bem e ainda guardar fôlego para janeiro.",
    "enviar": "Você reparou que o tomate subiu 43% em um mês? A ceia tá mais cara este ano. Achei umas dicas boas pra não estourar o orçamento:",
    "data": "2026-12-16",
-   "num": 2
+   "num": 2,
+   "perfis": [
+    "familia"
+   ]
   },
   {
    "rotulo": "Salário × Juros",
@@ -726,7 +770,12 @@
     }
    ],
    "data": "2026-12-14",
-   "num": 1
+   "num": 1,
+   "perfis": [
+    "salario",
+    "guardar",
+    "dividas"
+   ]
   }
  ],
  "destaques": {
