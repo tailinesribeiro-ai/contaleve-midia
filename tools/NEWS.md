@@ -137,3 +137,10 @@ Antes de publicar, releia cada conversa da página como quem não sabe nada do a
 6. **Os números são os mesmos em toda a página** e do ano certo (cuidado com pesquisa do ano anterior). Índices diferentes têm nome: IPCA é a inflação oficial; INPC corrige salários.
 7. **O status está atualizado:** proposta, aprovado no Congresso, sancionado, em vigor. Se mudou, atualize card, extras e nota.
 8. **Linguagem de amigo:** frases curtas, uma ideia por frase, sem sigla sem explicação.
+
+## Viralizou lá fora (formato novo, a partir de 19/12/2026)
+Conteúdo que está bombando no nosso nicho em outros países, para a Tai e o Wesley reagirem.
+- Só entra com o link do post original e uma reportagem confiável que confirme a história e a data. "Viral" sem fonte não entra; tradução e números são conferidos (moeda convertida para reais, com a data do câmbio).
+- No card: selo "Viralizou lá fora", país e rede, o que estão discutindo, o que muda para quem está no Brasil e "o que ainda não está claro". Link "Ver o original" com o crédito do criador; usar o embed oficial quando a rede oferecer (YouTube, TikTok, Instagram).
+- Não baixar, recortar nem dublar o vídeo de outra pessoa sem autorização escrita do criador. Para o vídeo de reação: usar os recursos da própria rede (Dueto/Costura no TikTok, Remix no Instagram) quando o original estiver lá, ou gravar contando o caso com a reportagem na tela.
+- Roteiro de reação (30 a 45 s): 0–5 s gancho ("Na China, estão discutindo…"), 5–20 s o que o vídeo original diz, em palavras nossas, 20–35 s como seria aqui (em reais, com a nossa realidade), 35–45 s pergunta para o comentário. Legenda com o crédito do criador original e a fonte da reportagem.
