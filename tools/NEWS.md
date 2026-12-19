@@ -95,3 +95,17 @@ Quando uma regra ainda não foi definida (prazo, quem recebe, quando começa), n
 
 ## Tom: um amigo que entende do assunto
 Escreva como quem explica no café: frases curtas, palavras do dia a dia, no máximo três frases por bloco. Sempre com data concreta ("a partir de julho de 2027", "até terça, 29/12") e com o que fazer. Em temas de família e festa, use palavras que tocam (estar junto, mesa cheia, a noite especial). Antes de publicar, leia como quem não entende nada do assunto: se precisar ler duas vezes, reescreva.
+
+## Rotina diária (tarefa agendada das 9h15, horário da Bahia)
+1. Ler a curadoria da muse.ai (aba "Notícias do dia", itens "Pronta para a página") pelo Claude in Chrome. Se o Chrome não estiver disponível, fazer a curadoria pela busca na web com o critério das 3 perguntas, e avisar a Tai.
+2. Conferir cada número na fonte, montar as conexões novas em giro.json (num, data, foto, extras com dúvidas do leitor, "o que ainda não está claro"), atualizar a faixa e o destaque, e rodar o build.
+3. Subir numa branch `news-AAAA-MM-DD` (nunca direto na main), atualizar a prévia (artefato e54d1f6c-4349-498c-9fe2-e328b8491855) e criar um deploy de prévia na Vercel.
+4. Entregar até 9h30: o que entrou, o que ficou de fora e por quê, o link da prévia, e os roteiros de Reels da Tai e do Wesley (arquivo tools/roteiros/AAAA-MM-DD.md na mesma branch).
+5. Só publicar quando a Tai responder com o ok: juntar a branch na main, deploy de produção, conferir contalevewt.vercel.app e atualizar o artefato "Links Conta Leve" (7a40cae0-5a58-41d8-9604-b6143c5d0eea).
+
+## Roteiro de Reels (30 segundos, gravação da tela do celular com a pessoa no cantinho)
+- Um roteiro para a Tai (notícias dela) e um para o Wesley (as de energia e as que forem dele). Se um deles não tiver notícia nova no dia, ele pode fazer o giro geral.
+- Estrutura: [0–4s] abertura do giro com humor leve; [4–15s] parte 1, com duas notícias, cerca de 5 a 6 segundos de tela parada em cada card; [15–26s] parte 2, com mais duas; [26–30s] chamada para o link da bio. Em torno de 80 palavras faladas.
+- Para cada bloco: o que mostrar na tela (qual card, onde parar a rolagem e por quantos segundos), a fala e o texto curto para pôr na tela.
+- Legenda: gancho com pergunta, um emoji por notícia, chamada para o link da bio, fontes e, quando falar de investimento, "Conteúdo educativo, não é recomendação de investimento." Hashtags com #FeiradeSantana.
+- Humor que não deboche de ninguém e nunca troque precisão por piada.
