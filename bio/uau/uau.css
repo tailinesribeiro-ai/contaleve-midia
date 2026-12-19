@@ -131,3 +131,5 @@ html.uau:not([data-theme=cb]) body{background:transparent!important;transition:b
 /* secções do fim também em tela cheia, com a cor delas */
 .uau #blog,.uau #guia,.uau #compra,.uau #quem,.uau #simule,.uau #servicos,.uau #duasvidas{min-height:90svh;display:flex;flex-direction:column;justify-content:center;padding-top:60px;padding-bottom:60px}
 @media (prefers-reduced-motion:reduce){.uau .cx{transform:none!important;opacity:1!important}.uau .uau-ghost{transform:none!important}}
+
+.uau-btn[hidden],.uau-res[hidden],.uau-chip[hidden]{display:none!important}
