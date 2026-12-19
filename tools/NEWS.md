@@ -118,3 +118,11 @@ Fica num bloco azul logo depois do bloco da Lancheira Leve. O texto e o destino 
 
 ## Compartilhar cada notícia
 Cada card tem o botão "Compartilhar esta notícia". Ele monta uma imagem de story (1080x1920) com a foto, o número, o título e uma pergunta, e abre as opções do celular (story do Instagram, status do WhatsApp, TikTok, YouTube). Também tem WhatsApp, copiar link e baixar imagem. O link é /n/<id>-a/ ou /n/<id>-b/, com o preview daquela notícia sozinha. Campos opcionais em cada lado: `story_q` (a pergunta do story, curta, que puxe resposta ou enquete; padrão "Você já sabia disso?") e `enviar` (o texto que acompanha o link; padrão é o título).
+
+## Guias com cadastro (desde 19/12/2026)
+- Três guias liberados depois do cadastro (nome, WhatsApp, e-mail e aceite): `lancheira` (/lancheira/), `vistoria` (/guias/vistoria-perfeita.pdf) e `compra` (/guias/do-sonho-a-chave.pdf). Configuração em `giro.json > guias` (nome, sub, formato, arquivo, foto).
+- Qualquer botão com `data-guia="<chave>"` abre o formulário. Numa notícia, ponha `"guia": "<chave>"` na metade (a/b) para aparecer o botão azul "Quero o …".
+- PDFs ficam em `bio-src/guias/` e o build copia para `bio/guias/`. Para trocar um PDF, substitua o arquivo com o mesmo nome.
+- Cadastros: função `bio/api/lead.js` grava no Vercel Blob privado `contaleve-leads`. Lista para a Tai: `/api/leads?k=<LEADS_KEY>` (com botão de CSV). A chave está só na variável de ambiente LEADS_KEY do Vercel; nunca escrever no repositório.
+- Quem já se cadastrou neste celular não preenche de novo: o pedido do novo guia é registrado com os dados salvos.
+- No artefato do Claude o cadastro não chega ao servidor (o visualizador bloqueia), mas o guia abre mesmo assim. Os cadastros que contam vêm do link da bio no Vercel.
