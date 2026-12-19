@@ -125,7 +125,7 @@ ready(()=>{
   function open(i=0){ci=i;build(ci);st.hidden=false;R.style.overflow='hidden';show(0);cancelAnimationFrame(raf);raf=requestAnimationFrame(tick);st.querySelector('.uhd button').focus()}
   function close(){st.hidden=true;R.style.overflow='';cancelAnimationFrame(raf)}
   const pause=on=>{if(on&&!paused){elapsed+=performance.now()-t0;paused=true}else if(!on&&paused){paused=false;t0=performance.now()}};
-  st.querySelector('.tapR').addEventListener('click',()=>{if(Date.now()-downAt<350)next()});st.querySelector('.tapL').addEventListener('click',()=>{if(Date.now()-downAt<350)prev()});
+  const tapped=()=>{const h=downAt?Date.now()-downAt:0;downAt=0;return h<350};st.querySelector('.tapR').addEventListener('click',()=>{if(tapped())next()});st.querySelector('.tapL').addEventListener('click',()=>{if(tapped())prev()});
   let downAt=0;st.addEventListener('pointerdown',e=>{if(e.target.closest('.tapL,.tapR')){downAt=Date.now();pause(true)}});
   st.addEventListener('pointerup',()=>pause(false));st.addEventListener('pointercancel',()=>pause(false));
   let sx=0;st.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
