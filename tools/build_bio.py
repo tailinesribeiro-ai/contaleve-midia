@@ -54,10 +54,18 @@ def og_texts(c):
     o=c.get('og') or {}
     return o.get('t',t),(o.get('d',d) or c.get('pergunta','')).rstrip(':').strip()
 shutil.rmtree(os.path.join(OUT,'n'),ignore_errors=True)
+def strip(h): return re.sub(r'<[^>]+>','',h or '')
+pages=[]
 for c in g['conexoes']:
-    t,d=og_texts(c); f=(c.get('foto') or {}).get('src','')
+    t,d=og_texts(c); pages.append((c['id'],t,d,((c['a'].get('foto') or c.get('foto') or {}).get('src',''))))
+    for k in ('a','b'):
+        hh=c[k]; dd=strip(hh.get('p','')); dd=dd if len(dd)<=160 else dd[:157].rsplit(' ',1)[0]+'…'
+        pages.append((c['id']+'-'+k, hh.get('enviar') or strip(hh.get('h','')), dd, (hh.get('foto') or {}).get('src','')))
+for pid,t,d,f in pages:
+    cid=pid.rsplit('-',1)[0] if pid.endswith(('-a','-b')) else pid
+    c={'id':cid}
     img=re.sub(r'\?.*$','',f)+'?w=1200&h=630&q=75&auto=format&fit=crop' if f else 'https://contalevewt.vercel.app/img/og.jpg'
-    url=f"https://contalevewt.vercel.app/n/{c['id']}/"
+    url=f"https://contalevewt.vercel.app/n/{pid}/"
     page=f"""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{H.escape(t)}</title><meta name="description" content="{H.escape(d)}">
 <meta property="og:type" content="article"><meta property="og:site_name" content="Conta Leve · News"><meta property="og:url" content="{url}">
@@ -66,6 +74,6 @@ for c in g['conexoes']:
 <meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/img/favicon.png">
 <meta http-equiv="refresh" content="0;url=/#{c['id']}"><script>location.replace('/#{c['id']}')</script>
 </head><body style="font-family:sans-serif;padding:24px"><a href="/#{c['id']}">{H.escape(t)}</a></body></html>"""
-    os.makedirs(os.path.join(OUT,'n',c['id']),exist_ok=True)
-    open(os.path.join(OUT,'n',c['id'],'index.html'),'w',encoding='utf-8').write(page)
+    os.makedirs(os.path.join(OUT,'n',pid),exist_ok=True)
+    open(os.path.join(OUT,'n',pid,'index.html'),'w',encoding='utf-8').write(page)
 print('bio/ pronta')

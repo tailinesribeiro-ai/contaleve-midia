@@ -84,7 +84,7 @@ Página: https://contalevewt.vercel.app/lancheira/ (fonte em bio-src/lancheira/i
 
 ## Número, ilustração e perguntas do leitor
 - `num`: o número da conexão conta a história do News. A primeira publicada foi a 1; cada nova recebe o maior número + 1 e nunca muda. Na página, a mais nova aparece no topo com o maior número.
-- `foto` na conexão: uma foto real e natural (Unsplash, gratuita, sem marca e sem pessoa famosa), com `src` no formato images.unsplash.com/photo-ID?w=900&h=560&q=70&auto=format&fit=crop e `alt` descrevendo a cena. Aparece no alto do primeiro card. Fotos da Tai e do Wesley no dia a dia de Feira são ainda melhores quando existirem.
+- `foto` em cada lado (a e b), porque cada notícia é compartilhada sozinha: uma foto real e natural (Unsplash, gratuita, sem marca e sem pessoa famosa), com `src` no formato images.unsplash.com/photo-ID?w=900&h=560&q=70&auto=format&fit=crop e `alt` descrevendo a cena. Aparece no alto do primeiro card. Fotos da Tai e do Wesley no dia a dia de Feira são ainda melhores quando existirem.
 - Toda conexão nova precisa responder o que a pessoa comum perguntaria: vai mudar o preço? o que eu faço? quando começa? e se eu precisar cancelar? Use `extras` com `tipo` "duvida" (Na prática), "perigo" ou "oportunidade", começando pelas dúvidas.
 - Se a curadoria trouxer uma ideia que a fonte não confirma, corrija na página e avise a Tai (ex.: o split payment não começa "pelo Pix" para quem compra; para o consumidor, a regra prevê todos os meios ao mesmo tempo).
 - A cada atualização, troque `destaques.noticia` pela conexão mais quente da semana.
@@ -115,3 +115,6 @@ O botão "Enviar" e o "Mandar essa explicação" usam https://contalevewt.vercel
 
 ## Guia da Compra Perfeita
 Fica num bloco azul logo depois do bloco da Lancheira Leve. O texto e o destino do botão estão em `guias.compra`. Hoje o botão abre o WhatsApp com "Quero o Guia da Compra Perfeita". Quando houver uma página própria do guia, coloque o endereço em `guias.compra.link` e o botão passa a abrir essa página.
+
+## Compartilhar cada notícia
+Cada card tem o botão "Compartilhar esta notícia". Ele monta uma imagem de story (1080x1920) com a foto, o número, o título e uma pergunta, e abre as opções do celular (story do Instagram, status do WhatsApp, TikTok, YouTube). Também tem WhatsApp, copiar link e baixar imagem. O link é /n/<id>-a/ ou /n/<id>-b/, com o preview daquela notícia sozinha. Campos opcionais em cada lado: `story_q` (a pergunta do story, curta, que puxe resposta ou enquete; padrão "Você já sabia disso?") e `enviar` (o texto que acompanha o link; padrão é o título).
