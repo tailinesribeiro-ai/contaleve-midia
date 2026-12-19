@@ -22,6 +22,9 @@ if '--lancheira' in sys.argv:
 for k,f in IMGS.items(): L=L.replace('{{'+k+'}}','../img/'+f)
 os.makedirs(os.path.join(OUT,'lancheira'),exist_ok=True)
 open(os.path.join(OUT,'lancheira','index.html'),'w',encoding='utf-8').write(L)
+# versão interativa de teste (bio-src/uau -> bio/uau)
+if not any(a in sys.argv for a in ('--single','--lancheira')):
+    shutil.rmtree(os.path.join(OUT,'uau'),ignore_errors=True); shutil.copytree(os.path.join(SRC,'uau'),os.path.join(OUT,'uau'))
 # guias em PDF (liberados depois do cadastro)
 if not any(a in sys.argv for a in ('--single','--lancheira')):
     shutil.rmtree(os.path.join(OUT,'guias'),ignore_errors=True); shutil.copytree(os.path.join(SRC,'guias'),os.path.join(OUT,'guias'))
@@ -80,3 +83,21 @@ for pid,t,d,f in pages:
     os.makedirs(os.path.join(OUT,'n',pid),exist_ok=True)
     open(os.path.join(OUT,'n',pid,'index.html'),'w',encoding='utf-8').write(page)
 print('bio/ pronta')
+
+# pauta do dia para o Guilt (Muse) agendar: /pauta.json
+def pauta():
+    hoje=max((c.get('data','') for c in g['conexoes']),default='')
+    rot=os.path.join(ROOT,'tools','roteiros',hoje+'.md')
+    itens=[]
+    for c in sorted(g['conexoes'],key=lambda c:-(c.get('num') or 0)):
+        if c.get('data')!=hoje: continue
+        fontes=[strip(c[k].get('fonte','')).replace('Fonte: ','').replace('Fonte oficial: ','') for k in 'ab' if c[k].get('fonte')]
+        foto=(c['a'].get('foto') or {}).get('src','')
+        itens.append({'id':c['id'],'num':c.get('num'),'quem':'Tai' if c.get('quem')!='wesley' else 'Wesley','titulo':strip(c['rotulo']),
+          'gancho':strip(c.get('enviar','')),'link':'https://contalevewt.vercel.app/n/'+c['id']+'/',
+          'imagem':re.sub(r'w=\d+&h=\d+','w=1080&h=1350',foto) if foto else '',
+          'fontes':fontes,'legenda':strip(c.get('enviar',''))+'\n\n'+strip(c.get('dia',''))+'\n\nTudo explicado no link da bio.\n\nFontes: '+'; '.join(fontes)+'\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira'})
+    out={'data':hoje,'para':'Guilt (Muse): posts prontos para agendar','status':'aprovado pela Tai: este arquivo só muda quando a Tai aprova a publicação do site','itens':itens,
+         'roteiros':open(rot,encoding='utf-8').read() if os.path.exists(rot) else ''}
+    open(os.path.join(OUT,'pauta.json'),'w',encoding='utf-8').write(json.dumps(out,ensure_ascii=False,indent=1)+'\n')
+if not any(a in sys.argv for a in ('--single','--lancheira')): pauta()
