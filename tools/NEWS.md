@@ -144,3 +144,9 @@ Conteúdo que está bombando no nosso nicho em outros países, para a Tai e o We
 - No card: selo "Viralizou lá fora", país e rede, o que estão discutindo, o que muda para quem está no Brasil e "o que ainda não está claro". Link "Ver o original" com o crédito do criador; usar o embed oficial quando a rede oferecer (YouTube, TikTok, Instagram).
 - Não baixar, recortar nem dublar o vídeo de outra pessoa sem autorização escrita do criador. Para o vídeo de reação: usar os recursos da própria rede (Dueto/Costura no TikTok, Remix no Instagram) quando o original estiver lá, ou gravar contando o caso com a reportagem na tela.
 - Roteiro de reação (30 a 45 s): 0–5 s gancho ("Na China, estão discutindo…"), 5–20 s o que o vídeo original diz, em palavras nossas, 20–35 s como seria aqui (em reais, com a nossa realidade), 35–45 s pergunta para o comentário. Legenda com o crédito do criador original e a fonte da reportagem.
+
+## Agência Conta Leve (desde 19/12/2026)
+- **Revisão independente antes da prévia:** depois de montar as conexões, rode a skill `revisor-conta-leve` num agente separado (que não escreveu o conteúdo) e corrija tudo o que ele apontar. Na mensagem para a Tai, diga o veredito do revisor.
+- **Roteiros:** siga a skill `roteirista-reels-conta-leve`.
+- **Pauta para o Guilt (Muse):** o build de produção gera `/pauta.json` com os posts das conexões do dia (título, gancho, legenda com fontes, link de compartilhamento e imagem) e o roteiro do dia. Como produção só é publicada depois do ok da Tai, o arquivo no ar é sempre conteúdo aprovado. O Guilt lê `https://contalevewt.vercel.app/pauta.json` e agenda pelo Muse.
+- **Versão interativa de teste:** `/uau/` lê o mesmo `giro.json`; não precisa de manutenção separada.
