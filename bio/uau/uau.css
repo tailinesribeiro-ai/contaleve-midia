@@ -135,3 +135,14 @@ html.uau:not([data-theme=cb]) body{background:transparent!important;transition:b
 @media (prefers-reduced-motion:reduce){.uau .cx{transform:none!important;opacity:1!important}.uau .uau-ghost{transform:none!important}}
 
 .uau-btn[hidden],.uau-res[hidden],.uau-chip[hidden]{display:none!important}
+
+/* entrada toda vez que aparece: sobe, cresce e se endireita */
+@keyframes uauIn{0%{opacity:0;transform:perspective(900px) translateY(70px) rotateX(14deg) scale(.9)}60%{opacity:1}100%{opacity:1;transform:none}}
+.uau .uau-pop{animation:uauIn .95s cubic-bezier(.2,.9,.25,1.12) backwards}
+.uau .half .phf img{height:140%;will-change:transform;transition:none}
+.uau .half .num{display:block;text-shadow:0 0 34px color-mix(in srgb,var(--uAc,#f4b860) 45%,transparent)}
+.uau .half.uau-pop .num{animation:uauNum 1.1s cubic-bezier(.2,1.3,.3,1) backwards;animation-delay:inherit}
+@keyframes uauNum{0%{transform:scale(.6) translateY(20px);opacity:0}100%{transform:none;opacity:1}}
+.uau-or{align-self:center;color:var(--soft);font-size:14px}
+.uau .uau-rv{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.uau .uau-pop,.uau .half.uau-pop .num{animation:none}}

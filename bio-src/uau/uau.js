@@ -22,12 +22,13 @@ addEventListener('scroll',()=>{const h=R.scrollHeight-R.clientHeight;pg.style.wi
 /* números que sobem */
 function countUp(el){
   const tn=[...el.childNodes].find(n=>n.nodeType===3&&/\d/.test(n.textContent));if(!tn||RM)return;
-  const txt=tn.textContent,m=txt.match(/\d[\d.,]*/);if(!m)return;const s=m[0];
+  if(el.dataset.orig===undefined)el.dataset.orig=tn.textContent;
+  const txt=el.dataset.orig,m=txt.match(/\d[\d.,]*/);if(!m)return;const s=m[0];el._run=(el._run||0)+1;const run=el._run;
   if(/\/\d{4}/.test(txt)||(+s>=1900&&+s<=2100))return;
   const dec=s.includes(',')?s.split(',')[1].length:0,val=parseFloat(s.replace(/\./g,'').replace(',','.'));if(!isFinite(val)||val===0)return;
   const pre=txt.slice(0,m.index),pos=txt.slice(m.index+s.length),t0=performance.now(),T=1200;
   const f=v=>v.toLocaleString('pt-BR',{minimumFractionDigits:dec,maximumFractionDigits:dec});
-  (function st(t){const k=Math.min(1,(t-t0)/T),e=1-Math.pow(1-k,3);tn.textContent=pre+f(val*e)+pos;if(k<1)requestAnimationFrame(st)})(t0);
+  (function st(t){if(run!==el._run)return;const k=Math.min(1,(t-t0)/T),e=1-Math.pow(1-k,3);tn.textContent=pre+f(val*e)+pos;if(k<1)requestAnimationFrame(st)})(t0);
 }
 
 /* espera as notícias aparecerem na página */
@@ -52,44 +53,26 @@ ready(()=>{
       const k=Math.max(-1,Math.min(1,((r.top+Math.min(r.height,H)/2)-H/2)/H)),e=Math.max(0,k);
       cx.style.transform=e>0.01?`perspective(1100px) rotateX(${(e*12).toFixed(2)}deg) translateY(${(e*40).toFixed(1)}px) scale(${(1-e*.06).toFixed(3)})`:'none';
       cx.style.opacity=1;
-      const g=cx.querySelector('.uau-ghost');if(g)g.style.transform=`translateY(${(k*120).toFixed(1)}px)`});};
+      const g=cx.querySelector('.uau-ghost');if(g)g.style.transform=`translateY(${(k*200).toFixed(1)}px) scale(${(1+Math.abs(k)*.08).toFixed(3)})`});};
     addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(depth)},{passive:true});addEventListener('resize',depth);requestAnimationFrame(depth)}
 
-  /* revelar + números */
-  const targets=[...cxs,...D.querySelectorAll('#blog .post,#guia>*,#compra>*,#quem>*,#simule>*,#servicos>*,.uau-sim>*')];
-  targets.forEach(t=>t.classList.add('uau-rv'));
-  const rio=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;en.target.classList.add('in');en.target.querySelectorAll('.half .num').forEach(n=>{if(!n.dataset.u){n.dataset.u=1;countUp(n)}});rio.unobserve(en.target)}),{threshold:.12});
-  targets.forEach(t=>rio.observe(t));
+  /* revelar: tudo entra de novo toda vez que aparece na tela */
+  const pops=[];
+  cxs.forEach(cx=>{[['.cxh',0],['.half.a',.08],['.mid',.22],['.half.b',.3]].forEach(([q,d])=>{const e=cx.querySelector(q);if(e){e.style.animationDelay=d+'s';pops.push(e)}})});
+  const others=[...D.querySelectorAll('#blog .post,#guia>*,#compra>*,#quem>*,#simule>*,#servicos>*,#destaques .hlc')];
+  others.forEach((e,i)=>{e.style.animationDelay=((i%3)*.08)+'s';pops.push(e)});
+  const pio=new IntersectionObserver(es=>es.forEach(en=>{const e=en.target;
+    if(en.isIntersecting){if(e.classList.contains('uau-pop'))return;if(e.closest('.pop.talk'))return;e.classList.add('uau-pop');e.querySelectorAll('.num').forEach(countUp);if(e.matches('.num'))countUp(e)}
+    else if(en.boundingClientRect.top>0||en.boundingClientRect.bottom<0){e.classList.remove('uau-pop')}}),{threshold:.12});
+  if(!RM)pops.forEach(e=>pio.observe(e));
+  D.querySelector('#duasvidas')&&0;
 
-  /* fotos com paralaxe leve */
-  if(!RM){let tk=0;const par=()=>{tk=0;const H=innerHeight;D.querySelectorAll('.half .phf img').forEach(im=>{const r=im.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>H)return;const k=Math.max(-1,Math.min(1,((r.top+r.height/2)-H/2)/H));im.style.transform=`translateY(${(k*-14).toFixed(1)}px) scale(1.12)`})};addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(par)},{passive:true});par()}
+  /* fotos que se mexem bastante ao rolar */
+  if(!RM){let tk=0;const par=()=>{tk=0;const H=innerHeight;D.querySelectorAll('.half .phf img').forEach(im=>{const fr=im.parentNode,r=fr.getBoundingClientRect();if(r.bottom<0||r.top>H)return;const room=im.offsetHeight-r.height;const k=Math.max(-1,Math.min(1,((r.top+r.height/2)-H/2)/(H/2)));im.style.transform=`translateY(${(-room/2+k*room/2).toFixed(1)}px)`})};addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(par)},{passive:true});addEventListener('resize',par);par()}
 
-  /* Pra você */
-  const PER=[['negocio','Tenho negócio ou sou MEI'],['casa','Casa nova ou imóvel'],['pix','Vendo ou pago muito no Pix'],['luz','Conta de luz pesando'],['salario','Vivo de salário'],['dividas','Tenho parcelas ou dívidas'],['guardar','Quero guardar dinheiro'],['familia','Família e filhos'],['carro','Tenho carro']];
-  const me=D.createElement('div');me.className='uau-me gl';
-  me.innerHTML=`<span class="k"><i></i>Feito pra você</span><h2>O que tem a ver com o seu bolso?</h2><p>Toque no que combina com a sua vida e a gente mostra as notícias que mexem com você.</p>
-  <div class="uau-chips">${PER.map(([k,t])=>`<button class="uau-chip" type="button" data-p="${k}" aria-pressed="false">${t}</button>`).join('')}</div>
-  <div class="uau-res" id="uauRes" hidden><b id="uauResT"></b><button class="uau-btn" type="button" id="uauGo">Ver as minhas</button></div>
-  <div class="uau-row"><button class="uau-btn ghost" type="button" data-stories><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Ver a semana em stories</button></div>`;
-  const sub=D.querySelector('.hero .sub');(sub||D.querySelector('.hero')).insertAdjacentElement('afterend',me);
-  const bar=D.createElement('div');bar.className='uau-newsbar';bar.innerHTML=`<button class="uau-btn" type="button" data-stories><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Ver em stories</button><button class="uau-btn ghost" type="button" id="uauAll" hidden>Mostrar todas</button>`;
+  /* só o botão de stories, junto das notícias */
+  const bar=D.createElement('div');bar.className='uau-newsbar';bar.innerHTML=`<button class="uau-btn" type="button" data-stories><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Ver em stories</button><span class="uau-or">ou role para ver no feed</span>`;
   $('cxs').insertAdjacentElement('beforebegin',bar);
-  let sel=new Set(store.get('cl-perfis',[]));
-  const apply=(scroll)=>{
-    me.querySelectorAll('.uau-chip').forEach(b=>b.setAttribute('aria-pressed',sel.has(b.dataset.p)));
-    const hits=cxs.filter(cx=>{const c=byId[cx.dataset.slug];return c&&(c.perfis||[]).some(p=>sel.has(p))});
-    cxs.forEach(cx=>cx.classList.toggle('uau-for',hits.includes(cx)));
-    $('cxs').classList.toggle('uau-filter',sel.size>0&&hits.length>0);
-    $('uauRes').hidden=!sel.size;$('uauAll').hidden=!sel.size;
-    $('uauResT').innerHTML=hits.length?`<span>${hits.length}</span> ${hits.length>1?'notícias mexem':'notícia mexe'} com o seu bolso`:'Nenhuma notícia desta semana bate com isso. Veja todas abaixo.';
-    $('uauGo').hidden=!hits.length;
-    store.set('cl-perfis',[...sel]);
-    if(scroll&&hits[0])hits[0].scrollIntoView({behavior:RM?'auto':'smooth',block:'start'});
-  };
-  me.addEventListener('click',e=>{const b=e.target.closest('.uau-chip');if(!b)return;sel.has(b.dataset.p)?sel.delete(b.dataset.p):sel.add(b.dataset.p);apply()});
-  $('uauGo').onclick=()=>apply(true);
-  $('uauAll').onclick=()=>{sel.clear();apply()};
-  apply();
 
   /* simulador duas vidas, antes do blog */
   const sim=D.createElement('section');sim.className='wrap uau-sim';sim.id='duasvidas';
@@ -155,6 +138,6 @@ ready(()=>{
   });
   D.addEventListener('keydown',e=>{if(st.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')next();if(e.key==='ArrowLeft')prev()});
   D.addEventListener('click',e=>{const b=e.target.closest('[data-stories]');if(!b)return;e.preventDefault();
-    const first=sel.size?order.findIndex(c=>(c.perfis||[]).some(p=>sel.has(p))):0;open(Math.max(0,first))});
+    open(0)});
 });
 })();
