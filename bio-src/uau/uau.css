@@ -92,7 +92,7 @@ html.uau{scroll-behavior:smooth}
 .uau-st .ucta button,.uau-st .ucta a{min-height:46px;padding:0 18px;border-radius:99px;border:0;font:700 15px Inter,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
 .uau-st .ucta .p{background:var(--sac,#f4b860);color:#111}
 .uau-st .ucta .s{background:rgba(255,255,255,.16);color:#fff}
-.uau-st .tapL,.uau-st .tapR{position:absolute;top:80px;bottom:120px;z-index:3;width:35%;background:none;border:0;cursor:pointer}
+.uau-st .tapL,.uau-st .tapR{position:absolute;top:80px;bottom:170px;z-index:3;width:35%;background:none;border:0;cursor:pointer}
 .uau-st .tapL{left:0}.uau-st .tapR{right:0;width:65%}
 .uau-st .uhint{position:absolute;left:0;right:0;bottom:12px;z-index:4;text-align:center;font-size:12px;opacity:.6}
 
