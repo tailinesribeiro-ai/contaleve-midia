@@ -7,6 +7,9 @@ let G;try{G=JSON.parse($('giro').textContent)}catch(e){return}
 const strip=h=>(h||'').replace(/<[^>]+>/g,'');
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const PAL=[['#f4b860','#e9a0a8'],['#7cf0c4','#8ec9ef'],['#ffb347','#df7b3e'],['#b6f36b','#8fd3aa'],['#ff8fd0','#b9b2f0'],['#ffcf6e','#e9483b'],['#8fd3ff','#5b7fd0'],['#ffd27a','#c0562a']];
+const BG=['#0f2e2b','#141a33','#3a1608','#102a1a','#24123a','#3b0f14','#0e2233','#2a1d0e'];
+const SEC={top:['#0f1720','#f4b860'],destaques:['#0f1720','#f4b860'],duasvidas:['#151515','#f4b860'],blog:['#1b1530','#c9b6ff'],guia:['#2a1d0e','#ffd27a'],compra:['#0e2233','#8fd3ff'],quem:['#241018','#ff9ab0'],simule:['#0f2a1a','#b6f36b'],servicos:['#1a1a1a','#f4b860']};
+const setScene=(bgc,ac)=>{R.style.setProperty('--uBg',bgc);R.style.setProperty('--uAc',ac);const m=D.querySelector('meta[name=theme-color]');if(m)m.content=bgc};
 const hex=(h,a)=>{const n=parseInt(h.slice(1),16);return `rgba(${n>>16},${n>>8&255},${n&255},${a})`};
 const byId={};G.conexoes.forEach(c=>byId[c.id]=c);
 const NAR={tailine:['Tai','img/tailine-p.jpg'],wesley:['Wesley','img/wesley-p.jpg']};
@@ -33,11 +36,24 @@ ready(()=>{
   const cxs=[...D.querySelectorAll('#cxs .cx')];
   cxs.forEach((cx,i)=>{cx.dataset.pal=i%PAL.length});
 
-  /* cor por notícia */
-  const setTint=p=>{bg.style.setProperty('--u1',hex(p[0],.22));bg.style.setProperty('--u2',hex(p[1],.18))};
-  setTint(['#f3b46c','#8ec9ef']);
-  const tio=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)setTint(PAL[+en.target.dataset.pal])}),{rootMargin:'-45% 0px -45% 0px'});
-  cxs.forEach(c=>tio.observe(c));
+  /* cor da cena: a página inteira muda conforme a pessoa rola */
+  const setTint=p=>{bg.style.setProperty('--u1',hex(p[0],.28));bg.style.setProperty('--u2',hex(p[1],.22))};
+  setScene(...SEC.top);setTint(['#f3b46c','#8ec9ef']);
+  cxs.forEach((cx,i)=>{const g=D.createElement('div');g.className='uau-ghost';g.setAttribute('aria-hidden','true');g.textContent=(cx.querySelector('.cxh .m')||{}).textContent||String(i+1);cx.prepend(g)});
+  const scenes=[...cxs];
+  const tio=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const t=en.target;
+    if(t.classList.contains('cx')){const k=+t.dataset.pal;setScene(BG[k],PAL[k][0]);setTint(PAL[k])}
+    else{const p=SEC[t.id]||SEC.top;setScene(p[0],p[1]);setTint([p[1],p[1]])}}),{rootMargin:'-45% 0px -45% 0px'});
+  const later=()=>{['top','destaques','duasvidas','blog','guia','compra','quem','simule','servicos'].forEach(id=>{const e=$(id);if(e)tio.observe(e)});cxs.forEach(c=>tio.observe(c))};
+  /* profundidade: a notícia vem para a frente quando chega no meio da tela */
+  if(!RM){let tk=0;const depth=()=>{tk=0;const H=innerHeight;
+    cxs.forEach(cx=>{const r=cx.getBoundingClientRect();if(r.bottom<-50||r.top>H+50)return;
+      if(cx.querySelector('.pop.talk')){cx.style.transform='none';cx.style.opacity=1;return}
+      const k=Math.max(-1,Math.min(1,((r.top+Math.min(r.height,H)/2)-H/2)/H)),a=Math.abs(k);
+      cx.style.transform=`perspective(1100px) rotateX(${(k*9).toFixed(2)}deg) translateZ(${(-a*60).toFixed(1)}px) scale(${(1-a*.06).toFixed(3)})`;
+      cx.style.opacity=(1-a*.55).toFixed(3);
+      const g=cx.querySelector('.uau-ghost');if(g)g.style.transform=`translateY(${(k*120).toFixed(1)}px)`});};
+    addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(depth)},{passive:true});addEventListener('resize',depth);requestAnimationFrame(depth)}
 
   /* revelar + números */
   const targets=[...cxs,...D.querySelectorAll('#blog .post,#guia>*,#compra>*,#quem>*,#simule>*,#servicos>*,.uau-sim>*')];
@@ -96,6 +112,7 @@ ready(()=>{
     $('uLb').textContent=brl(l);$('uLbt').textContent=`Guardou ${brl(d)} e os juros somaram ${brl(l-d)}, já sem o imposto.`;
     $('uLbb').style.width=Math.max(6,l/MAX*100)+'%'};
   ['uSv','uSy'].forEach(id=>$(id).addEventListener('input',run));run();
+  later();
 
   /* stories */
   const order=cxs.map(cx=>byId[cx.dataset.slug]).filter(Boolean);
