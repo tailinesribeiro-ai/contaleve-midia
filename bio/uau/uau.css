@@ -100,24 +100,26 @@ html.uau{scroll-behavior:smooth}
 [data-theme=cb].uau #uauBg{display:none}
 
 /* ===== Modo imersivo: a página inteira muda de cor e as notícias vêm para a frente ===== */
-html.uau:not([data-theme=cb]){color-scheme:dark;--bg:var(--uBg,#0f1720);--ink:#fbf6ee;--soft:rgba(251,246,238,.72);--solid:rgba(255,255,255,.07);--glass:rgba(255,255,255,.06);--line:rgba(255,255,255,.14);--dot:rgba(255,255,255,.05);--cu:var(--uAc,#f4b860);background:var(--uBg,#0f1720);transition:background-color .9s ease}
+html.uau:not([data-theme=cb]){color-scheme:dark;--bg:var(--uBg,#0f1720);--ink:#fbf6ee;--soft:rgba(251,246,238,.84);--solid:rgba(12,12,16,.55);--glass:rgba(12,12,16,.42);--line:rgba(255,255,255,.18);--dot:rgba(255,255,255,.05);--cu:var(--uAc,#f4b860);background:var(--uBg,#0f1720);transition:background-color .9s ease}
 html.uau:not([data-theme=cb]) body{background:transparent!important;transition:background-color .9s ease}
 .uau:not([data-theme=cb]) #uauBg{background:
   radial-gradient(55% 45% at 12% 8%,var(--u1,transparent),transparent 70%),
   radial-gradient(50% 40% at 95% 92%,var(--u2,transparent),transparent 70%)}
 /* topo em tela cheia */
 .uau .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center}
-.uau .hero::before{width:70vmax;height:70vmax;left:-30vmax;top:-30vmax;opacity:.55;filter:blur(80px)}
+.uau .hero::before{width:70vmax;height:70vmax;left:-30vmax;top:-30vmax;opacity:.6;filter:blur(70px)}
 .uau .hero::after{width:60vmax;height:60vmax;right:-30vmax;top:30%;opacity:.45;filter:blur(80px)}
 .uau .hero h1{font-size:clamp(38px,9vw,64px);line-height:1;letter-spacing:-.04em;max-width:13ch}
 .uau .hero h1 em.s{color:var(--uAc,#f4b860)}
 /* cada notícia em tela cheia, com número gigante ao fundo */
 .uau .cxs{gap:0}
 .uau .cx{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:70px 0;transform-origin:50% 50%;will-change:transform,opacity}
-.uau .uau-ghost{position:absolute;right:-6vw;top:2vh;z-index:-1;font:700 clamp(180px,48vw,420px)/.8 "Space Grotesk",sans-serif;letter-spacing:-.07em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.16);pointer-events:none;user-select:none;will-change:transform}
+.uau .uau-ghost{position:absolute;right:-6vw;top:2vh;z-index:-1;opacity:1;font:700 clamp(180px,48vw,420px)/.8 "Space Grotesk",sans-serif;letter-spacing:-.07em;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.22);pointer-events:none;user-select:none;will-change:transform}
 .uau .cxh{font-size:15px}
 .uau .cxh b{font:600 clamp(24px,6vw,34px)/1.05 "Space Grotesk",sans-serif;letter-spacing:-.03em}
-.uau .half{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.uau .half{backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 30px 60px -34px rgba(0,0,0,.85)}
+.uau .half p,.uau .half h3{color:var(--ink)}
+.uau .half p{opacity:.9}
 .uau .half .num{font-size:clamp(46px,13vw,76px);color:var(--uAc,#f4b860);transition:color .9s}
 .uau .half .num small{color:var(--soft)}
 .uau .half .tag{background:var(--uAc,#f4b860)!important;color:#111!important;border:0!important}

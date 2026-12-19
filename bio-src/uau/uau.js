@@ -49,9 +49,9 @@ ready(()=>{
   if(!RM){let tk=0;const depth=()=>{tk=0;const H=innerHeight;
     cxs.forEach(cx=>{const r=cx.getBoundingClientRect();if(r.bottom<-50||r.top>H+50)return;
       if(cx.querySelector('.pop.talk')){cx.style.transform='none';cx.style.opacity=1;return}
-      const k=Math.max(-1,Math.min(1,((r.top+Math.min(r.height,H)/2)-H/2)/H)),a=Math.abs(k);
-      cx.style.transform=`perspective(1100px) rotateX(${(k*9).toFixed(2)}deg) translateZ(${(-a*60).toFixed(1)}px) scale(${(1-a*.06).toFixed(3)})`;
-      cx.style.opacity=(1-a*.55).toFixed(3);
+      const k=Math.max(-1,Math.min(1,((r.top+Math.min(r.height,H)/2)-H/2)/H)),e=Math.max(0,k);
+      cx.style.transform=e>0.01?`perspective(1100px) rotateX(${(e*12).toFixed(2)}deg) translateY(${(e*40).toFixed(1)}px) scale(${(1-e*.06).toFixed(3)})`:'none';
+      cx.style.opacity=1;
       const g=cx.querySelector('.uau-ghost');if(g)g.style.transform=`translateY(${(k*120).toFixed(1)}px)`});};
     addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(depth)},{passive:true});addEventListener('resize',depth);requestAnimationFrame(depth)}
 
