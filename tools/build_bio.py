@@ -22,6 +22,9 @@ if '--lancheira' in sys.argv:
 for k,f in IMGS.items(): L=L.replace('{{'+k+'}}','../img/'+f)
 os.makedirs(os.path.join(OUT,'lancheira'),exist_ok=True)
 open(os.path.join(OUT,'lancheira','index.html'),'w',encoding='utf-8').write(L)
+# guias em PDF (liberados depois do cadastro)
+if not any(a in sys.argv for a in ('--single','--lancheira')):
+    shutil.rmtree(os.path.join(OUT,'guias'),ignore_errors=True); shutil.copytree(os.path.join(SRC,'guias'),os.path.join(OUT,'guias'))
 if '--single' in sys.argv:
     out=sys.argv[sys.argv.index('--single')+1]
     for k,f in IMGS.items():

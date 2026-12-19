@@ -43,6 +43,58 @@ section{padding:34px 0}
 </style>
 </head>
 <body>
+<style>
+.ld{position:fixed;inset:0;z-index:80;display:grid;place-items:end center;background:rgba(18,12,6,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.ld[hidden]{display:none}
+.ld .box{position:relative;width:min(100%,460px);max-height:92vh;overflow:auto;margin:0;padding:22px 20px 20px;border-radius:28px 28px 0 0;background:#fffaf3;color:#2a1a0e;box-shadow:0 -20px 60px -20px rgba(0,0,0,.5);animation:ldup .35s cubic-bezier(.2,.9,.3,1)}
+@media (min-width:600px){.ld{place-items:center}.ld .box{border-radius:28px}}
+@keyframes ldup{from{transform:translateY(40px);opacity:0}}
+.ld .x{position:absolute;top:12px;right:12px;width:38px;height:38px;border:0;border-radius:50%;background:#f1e7da;color:#2a1a0e;font-size:22px;line-height:1;cursor:pointer}
+.ld .k{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:99px;background:#2a1a0e;color:#ffe9c4;font:600 12px Inter,sans-serif}
+.ld h3{margin:12px 40px 4px 0;font:600 24px/1.15 "Space Grotesk",sans-serif;letter-spacing:-.02em;color:#2a1a0e}
+.ld .sb{margin:0 0 6px;color:#6b5344;font-size:14.5px}
+.ld .fm{margin:0 0 14px;color:#9a7f6c;font-size:13px;font-weight:600}
+.ld label{display:block;margin:10px 0 0;font-size:13px;font-weight:700;color:#4a3626}
+.ld input[type=text],.ld input[type=tel],.ld input[type=email]{display:block;width:100%;box-sizing:border-box;margin-top:5px;min-height:50px;padding:0 14px;border:1.5px solid #e6d8c8;border-radius:14px;background:#fff;color:#2a1a0e;font:16px Inter,sans-serif}
+.ld input:focus{outline:2px solid #df7b3e;outline-offset:1px;border-color:transparent}
+.ld .ok{display:flex;gap:10px;align-items:flex-start;margin:14px 0 4px;font-size:13px;font-weight:500;color:#5b4636;line-height:1.4}
+.ld .ok input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:#2f7d58}
+.ld .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.ld .er{min-height:18px;margin:8px 0 0;color:#b3261e;font-size:13.5px;font-weight:600}
+.ld .go{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;margin-top:6px;border:0;border-radius:99px;background:linear-gradient(140deg,#8fd3aa,#4fa77b 50%,#2f7d58);color:#fff;font:700 17px Inter,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 16px 30px -14px rgba(47,125,88,.8)}
+.ld .go[disabled]{opacity:.6;cursor:wait}
+.ld .pv{margin:10px 0 0;font-size:12px;color:#9a7f6c;text-align:center}
+.ld .dn{text-align:center;padding:8px 0 2px}
+.ld .dn .ic{display:grid;place-items:center;width:64px;height:64px;margin:4px auto 6px;border-radius:50%;background:#e2f4e8;color:#2f7d58}
+.ld .dn h3{margin:8px 0 6px}
+.ld .alt{display:block;margin-top:12px;color:#6b5344;font-size:14px;font-weight:600}
+</style>
+<div class="ld" id="ld" role="dialog" aria-modal="true" aria-labelledby="ldT" hidden>
+  <div class="box">
+    <button class="x" type="button" id="ldX" aria-label="Fechar">×</button>
+    <form id="ldF" novalidate>
+      <span class="k">Grátis · Conta Leve</span>
+      <h3 id="ldT"></h3>
+      <p class="sb" id="ldS"></p>
+      <p class="fm" id="ldM"></p>
+      <label for="ldN">Seu nome</label><input type="text" id="ldN" name="nome" autocomplete="given-name" required>
+      <label for="ldW">WhatsApp com DDD</label><input type="tel" id="ldW" name="tel" inputmode="tel" autocomplete="tel-national" placeholder="(75) 99999-9999" required>
+      <label for="ldE">E-mail</label><input type="email" id="ldE" name="email" inputmode="email" autocomplete="email" placeholder="voce@email.com" required>
+      <input class="hp" type="text" name="site" id="ldH" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="ok"><input type="checkbox" id="ldA">Aceito receber a Conta Leve no WhatsApp e no e-mail. Dá para pedir para sair quando quiser.</label>
+      <p class="er" id="ldR" role="alert"></p>
+      <button class="go" type="submit" id="ldG">Liberar meu guia</button>
+      <p class="pv">Seus dados ficam só com a Tai e o Wesley. Nada de spam.</p>
+    </form>
+    <div class="dn" id="ldD" hidden>
+      <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
+      <h3 id="ldDT">Pronto! Seu guia está liberado</h3>
+      <p class="sb" id="ldDS">Toque abaixo para abrir. Se quiser ler depois, é só voltar aqui: ele fica liberado neste celular.</p>
+      <a class="go" id="ldO" href="#" target="_blank" rel="noopener">Abrir o guia</a>
+      <a class="alt" id="ldWa" href="#" target="_blank" rel="noopener">Ficou com dúvida? Fala com a gente no WhatsApp</a>
+    </div>
+  </div>
+</div>
 <div class="shs" id="shs" role="dialog" aria-modal="true" aria-label="Compartilhar notícia" hidden>
   <div class="shs-b">
     <button class="shs-x" type="button" data-shx aria-label="Fechar">✕</button>
@@ -193,7 +245,11 @@ header.hero{overflow-x:clip;overflow-y:visible}
 .hlc span.s{position:relative;z-index:1;max-width:78%;font-size:13px;line-height:1.4;color:#6b5344}
 .hlc .go{position:relative;z-index:1;margin-top:auto;font-weight:700;font-size:14px}
 .hlc.g .go{color:#2f7d58}.hlc.n .go{color:#3d5fa8}
-.hlc .art{position:absolute;right:-14px;bottom:-12px;width:74px;height:74px;transform:rotate(-8deg);opacity:.95}
+.hlc .hph{display:block;margin:-15px -15px 2px;height:92px;overflow:hidden;background:#eadfd2}
+.hlc .hph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.hlc:hover .hph img{transform:scale(1.05)}
+.hlc .lb{position:absolute;top:10px;left:10px;z-index:2;box-shadow:0 6px 14px -8px rgba(0,0,0,.6)}
+.hlc strong,.hlc span.s{max-width:none}
 @media (max-width:360px){.hls{grid-template-columns:1fr}.hlc{min-height:0}}
 .more{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:18px;color:var(--soft);text-decoration:none;font-size:13px}
 .more svg{animation:nudge 1.8s ease-in-out infinite}
@@ -202,8 +258,8 @@ header.hero{overflow-x:clip;overflow-y:visible}
 <section class="wrap hl" id="destaques" aria-label="Destaques">
   <p class="kick m">Destaques</p>
   <div class="hls">
-    <a class="hlc g" id="hlG" href="#guia"><svg class="art" viewBox="0 0 200 200" aria-hidden="true"><path d="M22 92h156l-12 56a14 14 0 0 1-14 11H48a14 14 0 0 1-14-11z" fill="#fff"/><path d="M22 92h156" stroke="#df7b3e" stroke-width="7" stroke-linecap="round"/><circle cx="62" cy="80" r="22" fill="#e9483b"/><path d="M62 58c2-8 8-12 14-12" stroke="#4fa77b" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="104" cy="72" r="24" fill="#f3b46c"/><ellipse cx="146" cy="80" rx="22" ry="16" fill="#8fd3aa" transform="rotate(-20 146 80)"/></svg><span class="lb"><i></i>Grátis</span><strong id="hlGt">O guia <em>secreto</em></strong><span class="s" id="hlGs">Comidinhas rápidas, naturais e baratas para as férias.</span><span class="go">Quero o meu →</span></a>
-    <a class="hlc n" id="hlN" href="#noticias"><svg class="art" viewBox="0 0 200 200" aria-hidden="true"><rect x="40" y="30" width="120" height="150" rx="16" fill="#fff"/><rect x="58" y="52" width="84" height="12" rx="6" fill="#2a1a0e"/><rect x="58" y="76" width="70" height="8" rx="4" fill="#c9d6f2"/><rect x="58" y="92" width="78" height="8" rx="4" fill="#c9d6f2"/><path d="M60 156l24-24 18 14 36-38" stroke="#3d5fa8" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="150" cy="44" r="24" fill="#f39a6b"/><text x="150" y="53" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="26" fill="#fff">%</text></svg><span class="lb"><i></i>Mais comentada</span><strong id="hlNt"></strong><span class="s" id="hlNs"></span><span class="go">Entender →</span></a>
+    <a class="hlc g" id="hlG" href="#guia" data-guia="lancheira" data-orig="destaque"><span class="hph"><img id="hlGi" src="https://images.unsplash.com/photo-1656414270935-1dbf52b3bbca?w=400&h=220&q=70&auto=format&fit=crop" alt="Lancheira amarela com tangerina, tomatinhos e frutas" loading="lazy" decoding="async"></span><span class="lb"><i></i>Grátis</span><strong id="hlGt">O guia <em>secreto</em></strong><span class="s" id="hlGs">Comidinhas rápidas, naturais e baratas para as férias.</span><span class="go">Quero o meu →</span></a>
+    <a class="hlc n" id="hlN" href="#noticias"><span class="hph"><img id="hlNi" src="" alt="" loading="lazy" decoding="async"></span><span class="lb"><i></i>Mais comentada</span><strong id="hlNt"></strong><span class="s" id="hlNs"></span><span class="go">Entender →</span></a>
   </div>
   <a class="more" href="#noticias">Role para ver as notícias da semana<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
 </section>
@@ -246,6 +302,9 @@ header.hero{overflow-x:clip;overflow-y:visible}
 .half>*{position:relative}
 .tag{align-self:flex-start;justify-self:start;padding:3px 9px;border-radius:99px;background:rgba(223,123,62,.13);color:var(--cu)}.tag.k{background:rgba(127,202,242,.18);color:var(--sky)}
 .half .hd{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin-bottom:12px;padding-right:96px}
+.half .gq{grid-column:1/-1;justify-self:stretch;display:flex;align-items:center;gap:12px;margin-top:14px;padding:12px 16px;border:0;border-radius:18px;background:linear-gradient(140deg,#5b7fd0,#3d5fa8 55%,#2c467e);color:#fff;text-align:left;font:700 15px/1.25 Inter,sans-serif;cursor:pointer;box-shadow:0 14px 26px -16px rgba(61,95,168,.9)}
+.half .gq svg{flex:none;padding:7px;width:34px;height:34px;border-radius:12px;background:rgba(255,255,255,.18)}
+.half .gq small{display:block;font-weight:500;font-size:12.5px;opacity:.85;margin-top:2px}
 .half .sh1{grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;gap:7px;margin-top:14px;min-height:40px;padding:0 15px;border-radius:99px;border:1.5px solid var(--line);background:var(--solid);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
 .half .sh1:hover{border-color:var(--ink)}
 .half .phf{grid-column:1/-1;position:relative;margin:-18px -18px 16px;aspect-ratio:16/9;max-height:300px;overflow:hidden;background:#efe6da}
@@ -416,22 +475,24 @@ header.hero{overflow-x:clip;overflow-y:visible}
 .gs h2 em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;color:#c0562a;letter-spacing:0}
 .gs p{margin:0;max-width:40ch;font-size:16px;color:#5b4636}
 .gs .art{position:absolute;right:-14px;top:18px;width:min(42%,190px);transform:rotate(8deg)}
+.gs .gph{right:16px;top:20px;width:min(30%,150px);aspect-ratio:1;height:auto;object-fit:cover;border-radius:24px;border:4px solid #fff;box-shadow:0 18px 30px -18px rgba(120,60,20,.7);transform:rotate(5deg)}
+button.get{width:100%;border:0;cursor:pointer;font-family:inherit}
 .gs .pills{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 18px;padding:0;list-style:none}
 .gs .pills li{padding:7px 12px;border-radius:99px;background:rgba(255,255,255,.75);font-size:14px;font-weight:600;color:#2a1a0e}
 .gs .get{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:99px;text-decoration:none;font-weight:700;font-size:17px;color:#fff;background:linear-gradient(140deg,#8fd3aa,#4fa77b 50%,#2f7d58);box-shadow:0 16px 30px -14px rgba(47,125,88,.8);overflow:hidden}
 .gs .get::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-50%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);animation:sweep 3.8s ease-in-out infinite}
 .gs small{display:block;text-align:center;margin-top:10px;font-size:13px;color:#7a6252}
-@media (max-width:420px){.gs .art{width:34%;top:58px;right:-18px;opacity:.95}.gs h2{max-width:11ch}}
+@media (max-width:420px){.gs .art{width:34%;top:58px;right:-18px;opacity:.95}.gs .gph{width:30%;top:62px;right:14px;opacity:1}.gs h2{max-width:11ch}}
 </style>
 <section class="wrap" id="guia">
   <div class="gs">
-    <svg class="art" viewBox="0 0 200 200" aria-hidden="true"><ellipse cx="100" cy="150" rx="84" ry="16" fill="rgba(42,26,14,.12)"/><path d="M22 92h156l-12 56a14 14 0 0 1-14 11H48a14 14 0 0 1-14-11z" fill="#fff"/><path d="M22 92h156" stroke="#df7b3e" stroke-width="6" stroke-linecap="round"/><circle cx="62" cy="82" r="22" fill="#e9483b"/><path d="M62 60c2-8 8-12 14-12" stroke="#4fa77b" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="104" cy="74" r="24" fill="#f3b46c"/><circle cx="96" cy="68" r="6" fill="#ffd98a"/><ellipse cx="146" cy="80" rx="22" ry="16" fill="#8fd3aa" transform="rotate(-20 146 80)"/><path d="M134 84c8-6 18-8 26-6" stroke="#2f7d58" stroke-width="3" fill="none"/><circle cx="84" cy="118" r="7" fill="#c0562a"/><circle cx="118" cy="122" r="6" fill="#e9483b"/><circle cx="140" cy="116" r="5" fill="#f3b46c"/></svg>
+    <img class="art gph" src="https://images.unsplash.com/photo-1656414270935-1dbf52b3bbca?w=420&h=420&q=70&auto=format&fit=crop" alt="Lancheira amarela com tangerina, tomatinhos e frutas" loading="lazy" decoding="async">
     <span class="seal"><i></i>Grátis · guia de férias</span>
     <h2>O guia <em>secreto</em> das comidinhas naturais</h2>
     <p>Lanches rápidos, naturais e que cabem no bolso para as férias das crianças. Você monta o cardápio da semana e a lista de compras sai pronta.</p>
     <ul class="pills"><li>Cardápio da semana</li><li>Lista de compras pronta</li><li>Receitas com as crianças</li></ul>
-    <a class="get" href="https://wa.me/5575998398933?text=Oi!%20Quero%20o%20Guia%20Secreto%20das%20comidinhas%20naturais%20da%20Conta%20Leve." target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.9A11.82 11.82 0 0 0 12.05 0Zm0 21.79a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 5.45 0 9.88 4.43 9.88 9.89 0 5.45-4.44 9.88-9.89 9.88Z"/></svg>Quero a Lancheira Leve</a>
-    <small>Toque e peça pelo WhatsApp: a gente te manda o link.</small>
+    <button class="get" type="button" data-guia="lancheira" data-orig="bloco-lancheira"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>Quero a Lancheira Leve</button>
+    <small>Deixe seu WhatsApp e e-mail e o guia abre na hora. É grátis.</small>
   </div>
 </section>
 
@@ -443,7 +504,10 @@ header.hero{overflow-x:clip;overflow-y:visible}
 .gc p{margin:0 0 14px;color:#4a5570;font-size:15px;max-width:44ch}
 .gc .get{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:99px;text-decoration:none;font-weight:700;color:#fff;background:linear-gradient(140deg,#5b7fd0,#3d5fa8 55%,#2c467e);box-shadow:0 14px 26px -14px rgba(61,95,168,.8)}
 .gc svg.art{width:92px;height:92px}
-@media (max-width:420px){.gc{grid-template-columns:1fr}.gc svg.art{position:absolute;right:-8px;top:14px;width:70px;height:70px;opacity:.9}.gc h2{padding-right:64px}}
+.gc .gcph{width:104px;height:104px;object-fit:cover;border-radius:22px;border:4px solid #fff;box-shadow:0 16px 28px -18px rgba(31,42,68,.7);transform:rotate(4deg)}
+.gc button.get{border:0;cursor:pointer;font-family:inherit;font-size:16px}
+.gc .gcs{display:block;margin-top:8px;font-size:13px;color:#5d6780}
+@media (max-width:420px){.gc{grid-template-columns:1fr}.gc svg.art,.gc .gcph{position:absolute;right:14px;top:16px;width:72px;height:72px;opacity:1}.gc h2{padding-right:78px}}
 </style>
 <section class="wrap" id="compra">
   <div class="gc">
@@ -451,9 +515,9 @@ header.hero{overflow-x:clip;overflow-y:visible}
       <span class="seal">Grátis · pra quem vai comprar imóvel</span>
       <h2 id="gcT">Guia da <em>Compra Perfeita</em></h2>
       <p id="gcS">Checklist gratuito pra quem vai comprar a primeira casa ou um apê na planta: o que perguntar, o que conferir no contrato e o que ninguém te conta antes de assinar.</p>
-      <a class="get" id="gcA" href="https://wa.me/5575998398933?text=Oi!%20Quero%20o%20Guia%20da%20Compra%20Perfeita%20da%20Conta%20Leve." target="_blank" rel="noopener">Quero o guia</a>
+      <button class="get" id="gcA" type="button" data-guia="compra" data-orig="bloco-compra">Quero o guia grátis</button><small class="gcs">PDF para ler no celular. Abre na hora, depois do cadastro.</small>
     </div>
-    <svg class="art" viewBox="0 0 120 120" aria-hidden="true"><path d="M20 58 60 24l40 34v40a6 6 0 0 1-6 6H26a6 6 0 0 1-6-6z" fill="#fff"/><path d="M14 60 60 20l46 40" stroke="#3d5fa8" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="50" y="72" width="20" height="32" rx="3" fill="#f3b46c"/><rect x="30" y="66" width="14" height="14" rx="2" fill="#cfe0ff"/><rect x="76" y="66" width="14" height="14" rx="2" fill="#cfe0ff"/><circle cx="92" cy="30" r="14" fill="#4fa77b"/><path d="M86 30l4 4 8-8" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <img class="art gcph" src="https://images.unsplash.com/photo-1737442886747-9fb768b96ed2?w=300&h=300&q=70&auto=format&fit=crop" alt="Mão segurando a chave na porta da casa nova" loading="lazy" decoding="async">
   </div>
 </section>
 
@@ -647,9 +711,9 @@ const NOVA=pairs.reduce((m,c)=>(c.data||'')>m?c.data:m,'');
 {const d=G.destaques||{},gu=d.guia||{},pc=pairs.find(c=>c.id===d.noticia)||pairs[0];
 if(gu.titulo){$('hlGt').innerHTML=gu.titulo;const t=document.querySelector('#guia h2');if(t)t.innerHTML=gu.titulo}
 if(gu.sub)$('hlGs').textContent=gu.sub;
-if(gu.mensagem){const u='https://wa.me/5575998398933?text='+encodeURIComponent(gu.mensagem);document.querySelectorAll('#guia .get').forEach(e=>e.href=u)}
 $('hlNt').textContent=pc.rotulo;
-{const gc=(G.guias||{}).compra;if(gc){if(gc.titulo)$('gcT').innerHTML=gc.titulo;if(gc.sub)$('gcS').textContent=gc.sub;$('gcA').href=gc.link||('https://wa.me/5575998398933?text='+encodeURIComponent(gc.mensagem||''))}}
+{const f=(pc.a&&pc.a.foto)||pc.foto;if(f){const i=$('hlNi');i.src=f.src.replace(/w=\d+&h=\d+/,'w=400&h=220');i.alt=f.alt||''}else $('hlNi').parentNode.remove()}
+{const gc=(G.guias||{}).compra;if(gc){if(gc.titulo)$('gcT').innerHTML=gc.titulo;if(gc.sub)$('gcS').textContent=gc.sub;}}
 const P=(G.posts||[]).slice().sort((x,y)=>(y.data||'').localeCompare(x.data||''));
 const fmt=d=>{const [y,m,dd]=d.split('-');return `${dd}/${m}`};
 if(P.length)$('posts').innerHTML=P.map((q,n)=>`<a class="post gl${n>2?' more-p':''}" href="${q.link}" target="_blank" rel="noopener"><span class="cov" aria-hidden="true"><span class="h"><i></i>@contaleve.wt</span><b>${q.capa}</b>${q.capa_sub?`<small>${q.capa_sub}</small>`:''}<span class="n">${q.slides?'01/'+String(q.slides).padStart(2,'0'):''}</span>${q.formato==='Reel'?'<span class="play" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>':''}</span><span><span class="meta">${q.formato||'Post'} · ${fmt(q.data)}</span><h3>${q.titulo}</h3><p>${q.resumo}</p><span class="go">Ver no Instagram →</span></span></a>`).join('');
@@ -658,7 +722,7 @@ if(P.length>3){const b=document.createElement('button');b.className='morebtn';b.
 $('wk').textContent=G.edicao||('Newsletter da semana · '+G.semana);
 const NAR={tailine:{n:'Tailine',img:document.querySelector('img[alt="Tailine"]').src},wesley:{n:'Wesley',img:document.querySelector('img[alt="Wesley"]').src}};
 const secs=p=>Math.max(15,Math.round((p.cruza+' '+p.dia).replace(/<[^>]+>/g,'').split(/\s+/).length/3.4/5)*5);
-const half=(c,k,id,f)=>{f=c.foto||f;return `<div class="half ${k}${f?' hasph':''}">${f?`<figure class="phf"><img src="${f.src}" alt="${f.alt||''}" loading="lazy" decoding="async"><figcaption>Foto: Unsplash</figcaption></figure>`:''}<span class="hd"><span class="tag m ${k==='b'?'k':''}">${c.tag}</span></span><button class="like" data-like="${id}-${k}" aria-pressed="false" aria-label="Curtir esta notícia"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.4 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.6 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg><span>Curtir</span></button><div class="num">${c.big}${c.sub?`<small>${c.sub}</small>`:''}</div><h3>${c.h}</h3><p>${c.p}</p>${c.reel?`<a class="reel" href="${c.reel}" target="_blank" rel="noopener">Ver o Reel no Instagram →</a>`:''}${c.fonte?(c.link?`<a class="src" href="${c.link}" target="_blank" rel="noopener">${c.fonte}</a>`:`<span class="src" style="text-decoration:none">${c.fonte}</span>`):''}<button class="sh1" type="button" data-sh="${id}|${k}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v13M7 8l5-5 5 5"/></svg>Compartilhar esta notícia</button></div>`};
+const half=(c,k,id,f)=>{f=c.foto||f;return `<div class="half ${k}${f?' hasph':''}">${f?`<figure class="phf"><img src="${f.src}" alt="${f.alt||''}" loading="lazy" decoding="async"><figcaption>Foto: Unsplash</figcaption></figure>`:''}<span class="hd"><span class="tag m ${k==='b'?'k':''}">${c.tag}</span></span><button class="like" data-like="${id}-${k}" aria-pressed="false" aria-label="Curtir esta notícia"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.4 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.6 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg><span>Curtir</span></button><div class="num">${c.big}${c.sub?`<small>${c.sub}</small>`:''}</div><h3>${c.h}</h3><p>${c.p}</p>${c.guia&&(G.guias||{})[c.guia]?`<button class="gq" type="button" data-guia="${c.guia}" data-orig="${id}-${k}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg><span>Quero o ${G.guias[c.guia].nome}<small>grátis · abre na hora</small></span></button>`:''}${c.reel?`<a class="reel" href="${c.reel}" target="_blank" rel="noopener">Ver o Reel no Instagram →</a>`:''}${c.fonte?(c.link?`<a class="src" href="${c.link}" target="_blank" rel="noopener">${c.fonte}</a>`:`<span class="src" style="text-decoration:none">${c.fonte}</span>`):''}<button class="sh1" type="button" data-sh="${id}|${k}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v13M7 8l5-5 5 5"/></svg>Compartilhar esta notícia</button></div>`};
 const plain=h=>h.replace(/<[^>]+>/g,'');
 $('cxs').innerHTML=pairs.map((p,i)=>{const q=NAR[p.quem]||NAR.tailine,wa='https://wa.me/5575998398933?text='+encodeURIComponent(`Oi, ${q.n}! Vi a conexão "${plain(p.rotulo)}" no link da bio e quero a simulação gratuita.`);const slug=p.id||("conexao-"+(i+1)),share="https://wa.me/?text="+encodeURIComponent(`${p.enviar||("Olha essa explicação da Conta Leve: "+plain(p.rotulo).replace("×","+"))} https://contalevewt.vercel.app/n/${slug}/`);return `<article class="cx" id="cx${i}" data-slug="${slug}"><span class="anc" id="${slug}"></span>
   <p class="cxh"><span class="m">${String(p.num||N-i).padStart(2,'0')}</span><b>${p.rotulo.replace('×','+')}</b>${p.data&&p.data===NOVA?'<em class="nova">Nova</em>':''}<span class="m">${secs(p)} s</span></p>
@@ -721,6 +785,34 @@ go.addEventListener('click',async()=>{if(!cur||!blob)return;const f=new File([bl
 $('shsCopy').addEventListener('click',async e=>{if(!cur)return;const u=BASE+'/n/'+cur.c.id+'-'+cur.k+'/';try{await navigator.clipboard.writeText(u);e.target.textContent='Copiado ✓'}catch(_){prompt('Copie o link:',u)}setTimeout(()=>e.target.textContent='Copiar link',2000)});
 $('shsDl').addEventListener('click',()=>{if(!blob||!cur)return;const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='conta-leve-'+cur.c.id+'-'+cur.k+'.png';a.click()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!shs.hidden)close()});}
+{const ld=$('ld'),F=$('ldF'),GU=G.guias||{},LK='cl-lead',BASE='https://contalevewt.vercel.app';
+const ORIG=/(^|\.)contalevewt\.vercel\.app$|^localhost$|^127\./.test(location.hostname)?'':BASE;
+const mem={get(){try{return JSON.parse(localStorage.getItem(LK)||'null')}catch(e){return null}},set(v){try{localStorage.setItem(LK,JSON.stringify(v))}catch(e){}}};
+let cur=null,last=null;
+const url=g=>(ORIG||'')+g.arquivo;
+const send=(d,key,orig)=>fetch(ORIG+'/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},keepalive:true,body:JSON.stringify(Object.assign({},d,{guia:key,origem:orig,aceite:true}))}).then(r=>r.json().catch(()=>({ok:r.ok}))).catch(()=>({ok:false,rede:true}));
+function done(key,nome){const g=GU[key];F.hidden=true;$('ldD').hidden=false;$('ldDT').textContent=(nome?'Pronto, '+nome.split(' ')[0]+'! ':'Pronto! ')+'Seu guia está liberado';$('ldO').href=url(g);$('ldO').textContent=/\.pdf$/.test(g.arquivo)?'Abrir o guia (PDF)':'Abrir o guia';$('ldWa').href='https://wa.me/5575998398933?text='+encodeURIComponent('Oi! Baixei o '+g.nome+' e fiquei com uma dúvida.');setTimeout(()=>$('ldO').focus(),60)}
+function open(key,orig){const g=GU[key];if(!g||!g.arquivo)return;cur=key;last=document.activeElement;
+$('ldT').textContent=g.nome;$('ldS').textContent=g.sub||'';$('ldM').textContent=g.formato||'';$('ldR').textContent='';
+ld.hidden=false;document.documentElement.style.overflow='hidden';
+const m=mem.get();if(m&&m.nome&&m.tel&&m.email){send(m,key,orig);done(key,m.nome);return}
+F.hidden=false;$('ldD').hidden=true;F.dataset.orig=orig||'';setTimeout(()=>$('ldN').focus(),60)}
+function close(){ld.hidden=true;document.documentElement.style.overflow='';if(last&&last.focus)last.focus()}
+$('ldX').onclick=close;ld.addEventListener('click',e=>{if(e.target===ld)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ld.hidden)close()});
+$('ldW').addEventListener('input',e=>{let d=e.target.value.replace(/\D/g,'').slice(0,11);e.target.value=d.length>6?`(${d.slice(0,2)}) ${d.slice(2,d.length-4)}-${d.slice(-4)}`:d.length>2?`(${d.slice(0,2)}) ${d.slice(2)}`:d});
+F.addEventListener('submit',async e=>{e.preventDefault();const R=$('ldR');
+const d={nome:$('ldN').value.trim(),tel:$('ldW').value.replace(/\D/g,''),email:$('ldE').value.trim(),site:$('ldH').value};
+if(d.nome.length<2)return R.textContent='Conta pra gente o seu nome.',$('ldN').focus();
+if(d.tel.length<10)return R.textContent='Coloque o WhatsApp com DDD, tipo (75) 99999-9999.',$('ldW').focus();
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email))return R.textContent='Confere o e-mail? Parece que falta alguma coisa.',$('ldE').focus();
+if(!$('ldA').checked)return R.textContent='Marque a caixinha para a gente poder te mandar o guia.';
+R.textContent='';const b=$('ldG');b.disabled=true;b.textContent='Liberando...';
+const r=await send(d,cur,F.dataset.orig);b.disabled=false;b.textContent='Liberar meu guia';
+if(r&&r.ok===false&&['nome','tel','email','aceite'].includes(r.erro)){R.textContent=r.erro==='email'?'Confere o e-mail?':r.erro==='tel'?'Confere o WhatsApp com DDD?':'Confere os dados e tenta de novo?';return}
+mem.set({nome:d.nome,tel:d.tel,email:d.email});done(cur,d.nome)});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-guia]');if(!t)return;e.preventDefault();e.stopPropagation();open(t.dataset.guia,t.dataset.orig||'')},true);}
+
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.pop.talk').forEach(p=>closeSay(+p.closest('.cx').id.slice(2)))});
 const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){x.target.classList.add('seen');io.unobserve(x.target)}},{threshold:.6});
 document.querySelectorAll('.cx').forEach(c=>io.observe(c));

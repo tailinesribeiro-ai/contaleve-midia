@@ -1,0 +1,7 @@
+{
+  "name": "contaleve-bio",
+  "private": true,
+  "dependencies": {
+    "@vercel/blob": "^3.0.0"
+  }
+}

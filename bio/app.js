@@ -8,9 +8,9 @@ const NOVA=pairs.reduce((m,c)=>(c.data||'')>m?c.data:m,'');
 {const d=G.destaques||{},gu=d.guia||{},pc=pairs.find(c=>c.id===d.noticia)||pairs[0];
 if(gu.titulo){$('hlGt').innerHTML=gu.titulo;const t=document.querySelector('#guia h2');if(t)t.innerHTML=gu.titulo}
 if(gu.sub)$('hlGs').textContent=gu.sub;
-if(gu.mensagem){const u='https://wa.me/5575998398933?text='+encodeURIComponent(gu.mensagem);document.querySelectorAll('#guia .get').forEach(e=>e.href=u)}
 $('hlNt').textContent=pc.rotulo;
-{const gc=(G.guias||{}).compra;if(gc){if(gc.titulo)$('gcT').innerHTML=gc.titulo;if(gc.sub)$('gcS').textContent=gc.sub;$('gcA').href=gc.link||('https://wa.me/5575998398933?text='+encodeURIComponent(gc.mensagem||''))}}
+{const f=(pc.a&&pc.a.foto)||pc.foto;if(f){const i=$('hlNi');i.src=f.src.replace(/w=\d+&h=\d+/,'w=400&h=220');i.alt=f.alt||''}else $('hlNi').parentNode.remove()}
+{const gc=(G.guias||{}).compra;if(gc){if(gc.titulo)$('gcT').innerHTML=gc.titulo;if(gc.sub)$('gcS').textContent=gc.sub;}}
 const P=(G.posts||[]).slice().sort((x,y)=>(y.data||'').localeCompare(x.data||''));
 const fmt=d=>{const [y,m,dd]=d.split('-');return `${dd}/${m}`};
 if(P.length)$('posts').innerHTML=P.map((q,n)=>`<a class="post gl${n>2?' more-p':''}" href="${q.link}" target="_blank" rel="noopener"><span class="cov" aria-hidden="true"><span class="h"><i></i>@contaleve.wt</span><b>${q.capa}</b>${q.capa_sub?`<small>${q.capa_sub}</small>`:''}<span class="n">${q.slides?'01/'+String(q.slides).padStart(2,'0'):''}</span>${q.formato==='Reel'?'<span class="play" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>':''}</span><span><span class="meta">${q.formato||'Post'} · ${fmt(q.data)}</span><h3>${q.titulo}</h3><p>${q.resumo}</p><span class="go">Ver no Instagram →</span></span></a>`).join('');
@@ -19,7 +19,7 @@ if(P.length>3){const b=document.createElement('button');b.className='morebtn';b.
 $('wk').textContent=G.edicao||('Newsletter da semana · '+G.semana);
 const NAR={tailine:{n:'Tailine',img:document.querySelector('img[alt="Tailine"]').src},wesley:{n:'Wesley',img:document.querySelector('img[alt="Wesley"]').src}};
 const secs=p=>Math.max(15,Math.round((p.cruza+' '+p.dia).replace(/<[^>]+>/g,'').split(/\s+/).length/3.4/5)*5);
-const half=(c,k,id,f)=>{f=c.foto||f;return `<div class="half ${k}${f?' hasph':''}">${f?`<figure class="phf"><img src="${f.src}" alt="${f.alt||''}" loading="lazy" decoding="async"><figcaption>Foto: Unsplash</figcaption></figure>`:''}<span class="hd"><span class="tag m ${k==='b'?'k':''}">${c.tag}</span></span><button class="like" data-like="${id}-${k}" aria-pressed="false" aria-label="Curtir esta notícia"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.4 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.6 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg><span>Curtir</span></button><div class="num">${c.big}${c.sub?`<small>${c.sub}</small>`:''}</div><h3>${c.h}</h3><p>${c.p}</p>${c.reel?`<a class="reel" href="${c.reel}" target="_blank" rel="noopener">Ver o Reel no Instagram →</a>`:''}${c.fonte?(c.link?`<a class="src" href="${c.link}" target="_blank" rel="noopener">${c.fonte}</a>`:`<span class="src" style="text-decoration:none">${c.fonte}</span>`):''}<button class="sh1" type="button" data-sh="${id}|${k}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v13M7 8l5-5 5 5"/></svg>Compartilhar esta notícia</button></div>`};
+const half=(c,k,id,f)=>{f=c.foto||f;return `<div class="half ${k}${f?' hasph':''}">${f?`<figure class="phf"><img src="${f.src}" alt="${f.alt||''}" loading="lazy" decoding="async"><figcaption>Foto: Unsplash</figcaption></figure>`:''}<span class="hd"><span class="tag m ${k==='b'?'k':''}">${c.tag}</span></span><button class="like" data-like="${id}-${k}" aria-pressed="false" aria-label="Curtir esta notícia"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.4 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.6 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg><span>Curtir</span></button><div class="num">${c.big}${c.sub?`<small>${c.sub}</small>`:''}</div><h3>${c.h}</h3><p>${c.p}</p>${c.guia&&(G.guias||{})[c.guia]?`<button class="gq" type="button" data-guia="${c.guia}" data-orig="${id}-${k}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg><span>Quero o ${G.guias[c.guia].nome}<small>grátis · abre na hora</small></span></button>`:''}${c.reel?`<a class="reel" href="${c.reel}" target="_blank" rel="noopener">Ver o Reel no Instagram →</a>`:''}${c.fonte?(c.link?`<a class="src" href="${c.link}" target="_blank" rel="noopener">${c.fonte}</a>`:`<span class="src" style="text-decoration:none">${c.fonte}</span>`):''}<button class="sh1" type="button" data-sh="${id}|${k}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v13M7 8l5-5 5 5"/></svg>Compartilhar esta notícia</button></div>`};
 const plain=h=>h.replace(/<[^>]+>/g,'');
 $('cxs').innerHTML=pairs.map((p,i)=>{const q=NAR[p.quem]||NAR.tailine,wa='https://wa.me/5575998398933?text='+encodeURIComponent(`Oi, ${q.n}! Vi a conexão "${plain(p.rotulo)}" no link da bio e quero a simulação gratuita.`);const slug=p.id||("conexao-"+(i+1)),share="https://wa.me/?text="+encodeURIComponent(`${p.enviar||("Olha essa explicação da Conta Leve: "+plain(p.rotulo).replace("×","+"))} https://contalevewt.vercel.app/n/${slug}/`);return `<article class="cx" id="cx${i}" data-slug="${slug}"><span class="anc" id="${slug}"></span>
   <p class="cxh"><span class="m">${String(p.num||N-i).padStart(2,'0')}</span><b>${p.rotulo.replace('×','+')}</b>${p.data&&p.data===NOVA?'<em class="nova">Nova</em>':''}<span class="m">${secs(p)} s</span></p>
@@ -82,6 +82,34 @@ go.addEventListener('click',async()=>{if(!cur||!blob)return;const f=new File([bl
 $('shsCopy').addEventListener('click',async e=>{if(!cur)return;const u=BASE+'/n/'+cur.c.id+'-'+cur.k+'/';try{await navigator.clipboard.writeText(u);e.target.textContent='Copiado ✓'}catch(_){prompt('Copie o link:',u)}setTimeout(()=>e.target.textContent='Copiar link',2000)});
 $('shsDl').addEventListener('click',()=>{if(!blob||!cur)return;const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='conta-leve-'+cur.c.id+'-'+cur.k+'.png';a.click()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!shs.hidden)close()});}
+{const ld=$('ld'),F=$('ldF'),GU=G.guias||{},LK='cl-lead',BASE='https://contalevewt.vercel.app';
+const ORIG=/(^|\.)contalevewt\.vercel\.app$|^localhost$|^127\./.test(location.hostname)?'':BASE;
+const mem={get(){try{return JSON.parse(localStorage.getItem(LK)||'null')}catch(e){return null}},set(v){try{localStorage.setItem(LK,JSON.stringify(v))}catch(e){}}};
+let cur=null,last=null;
+const url=g=>(ORIG||'')+g.arquivo;
+const send=(d,key,orig)=>fetch(ORIG+'/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},keepalive:true,body:JSON.stringify(Object.assign({},d,{guia:key,origem:orig,aceite:true}))}).then(r=>r.json().catch(()=>({ok:r.ok}))).catch(()=>({ok:false,rede:true}));
+function done(key,nome){const g=GU[key];F.hidden=true;$('ldD').hidden=false;$('ldDT').textContent=(nome?'Pronto, '+nome.split(' ')[0]+'! ':'Pronto! ')+'Seu guia está liberado';$('ldO').href=url(g);$('ldO').textContent=/\.pdf$/.test(g.arquivo)?'Abrir o guia (PDF)':'Abrir o guia';$('ldWa').href='https://wa.me/5575998398933?text='+encodeURIComponent('Oi! Baixei o '+g.nome+' e fiquei com uma dúvida.');setTimeout(()=>$('ldO').focus(),60)}
+function open(key,orig){const g=GU[key];if(!g||!g.arquivo)return;cur=key;last=document.activeElement;
+$('ldT').textContent=g.nome;$('ldS').textContent=g.sub||'';$('ldM').textContent=g.formato||'';$('ldR').textContent='';
+ld.hidden=false;document.documentElement.style.overflow='hidden';
+const m=mem.get();if(m&&m.nome&&m.tel&&m.email){send(m,key,orig);done(key,m.nome);return}
+F.hidden=false;$('ldD').hidden=true;F.dataset.orig=orig||'';setTimeout(()=>$('ldN').focus(),60)}
+function close(){ld.hidden=true;document.documentElement.style.overflow='';if(last&&last.focus)last.focus()}
+$('ldX').onclick=close;ld.addEventListener('click',e=>{if(e.target===ld)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ld.hidden)close()});
+$('ldW').addEventListener('input',e=>{let d=e.target.value.replace(/\D/g,'').slice(0,11);e.target.value=d.length>6?`(${d.slice(0,2)}) ${d.slice(2,d.length-4)}-${d.slice(-4)}`:d.length>2?`(${d.slice(0,2)}) ${d.slice(2)}`:d});
+F.addEventListener('submit',async e=>{e.preventDefault();const R=$('ldR');
+const d={nome:$('ldN').value.trim(),tel:$('ldW').value.replace(/\D/g,''),email:$('ldE').value.trim(),site:$('ldH').value};
+if(d.nome.length<2)return R.textContent='Conta pra gente o seu nome.',$('ldN').focus();
+if(d.tel.length<10)return R.textContent='Coloque o WhatsApp com DDD, tipo (75) 99999-9999.',$('ldW').focus();
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email))return R.textContent='Confere o e-mail? Parece que falta alguma coisa.',$('ldE').focus();
+if(!$('ldA').checked)return R.textContent='Marque a caixinha para a gente poder te mandar o guia.';
+R.textContent='';const b=$('ldG');b.disabled=true;b.textContent='Liberando...';
+const r=await send(d,cur,F.dataset.orig);b.disabled=false;b.textContent='Liberar meu guia';
+if(r&&r.ok===false&&['nome','tel','email','aceite'].includes(r.erro)){R.textContent=r.erro==='email'?'Confere o e-mail?':r.erro==='tel'?'Confere o WhatsApp com DDD?':'Confere os dados e tenta de novo?';return}
+mem.set({nome:d.nome,tel:d.tel,email:d.email});done(cur,d.nome)});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-guia]');if(!t)return;e.preventDefault();e.stopPropagation();open(t.dataset.guia,t.dataset.orig||'')},true);}
+
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.pop.talk').forEach(p=>closeSay(+p.closest('.cx').id.slice(2)))});
 const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){x.target.classList.add('seen');io.unobserve(x.target)}},{threshold:.6});
 document.querySelectorAll('.cx').forEach(c=>io.observe(c));
