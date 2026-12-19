@@ -126,3 +126,14 @@ Cada card tem o botão "Compartilhar esta notícia". Ele monta uma imagem de sto
 - Cadastros: função `bio/api/lead.js` grava no Vercel Blob privado `contaleve-leads`. Lista para a Tai: `/api/leads?k=<LEADS_KEY>` (com botão de CSV). A chave está só na variável de ambiente LEADS_KEY do Vercel; nunca escrever no repositório.
 - Quem já se cadastrou neste celular não preenche de novo: o pedido do novo guia é registrado com os dados salvos.
 - No artefato do Claude o cadastro não chega ao servidor (o visualizador bloqueia), mas o guia abre mesmo assim. Os cadastros que contam vêm do link da bio no Vercel.
+
+## Checklist de coerência (vale para toda atualização, inclusive as notícias antigas)
+Antes de publicar, releia cada conversa da página como quem não sabe nada do assunto:
+1. **A pergunta é respondida.** Os dois cards e o "dia a dia" respondem de verdade o que a pessoa perguntou.
+2. **Cada card diz:** o que aconteceu, quem é afetado, quando começa a valer e se a pessoa precisa se preocupar (ou se nada muda por enquanto).
+3. **O cruzamento faz sentido.** As duas notícias se ligam por um motivo real, explicado numa frase simples.
+4. **O dia a dia é uma ação concreta**, com data quando houver.
+5. **O tempo verbal bate com a data de hoje.** Prazo que já passou vira passado ("tinha que cair até sexta"), e o envio e a pergunta acompanham.
+6. **Os números são os mesmos em toda a página** e do ano certo (cuidado com pesquisa do ano anterior). Índices diferentes têm nome: IPCA é a inflação oficial; INPC corrige salários.
+7. **O status está atualizado:** proposta, aprovado no Congresso, sancionado, em vigor. Se mudou, atualize card, extras e nota.
+8. **Linguagem de amigo:** frases curtas, uma ideia por frase, sem sigla sem explicação.

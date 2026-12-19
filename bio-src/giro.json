@@ -479,10 +479,10 @@
     "tag": "Investimentos",
     "big": "5% de IR",
     "sub": "em LCI e LCA novas",
-    "h": "LCI e LCA emitidas a partir de 2027 passam a pagar imposto",
-    "p": "O Congresso aprovou em 11 de dezembro um IR de 5% sobre o rendimento de LCI, LCA, CRI, CRA e LIG <b>emitidas a partir de 2027</b>. Hoje esses títulos são isentos para pessoa física.",
-    "fonte": "Fonte: Congresso Nacional, via SpaceMoney",
-    "link": "https://www.spacemoney.com.br/investimentos/renda-fixa/ir-5-por-cento-lci-lca-emissoes-2027/",
+    "h": "LCI e LCA novas pagam imposto a partir de janeiro",
+    "p": "A lei foi sancionada em 15 de dezembro: LCI, LCA, CRI, CRA e LIG emitidas a partir de 1º de janeiro de 2027 pagam 5% de IR sobre o rendimento. O que foi emitido e aplicado até 31 de dezembro de 2026 continua isento até o vencimento.",
+    "fonte": "Fonte: Lei 15.588/2026, via Seu Dinheiro",
+    "link": "https://seudinheiro.com/2026/renda-fixa/ir-em-lci-e-lca-vira-lei-e-quem-tem-renovacao-automatica-no-banco-pode-cair-na-regra-sem-perceber-rmjk",
     "foto": {
      "src": "https://images.unsplash.com/photo-1633158829875-e5316a358c6f?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Pote de vidro com moedas e uma plantinha"
@@ -492,10 +492,16 @@
    "dia": "Antes de aplicar, compare o rendimento líquido: LCI e LCA novas com 5% de IR, CDB e Tesouro com a tabela do IR. E a reserva de emergência continua em algo com liquidez diária, para usar quando precisar.",
    "extras": [
     {
-     "tipo": "oportunidade",
-     "pergunta": "E tem alguma oportunidade nisso?",
-     "texto": "Pelo texto aprovado, quem aplicar em títulos <b>emitidos e integralizados até 31 de dezembro de 2026</b> mantém a isenção até o vencimento. A regra ainda depende da sanção e da publicação da lei, então vale acompanhar.",
-     "nota": "Conteúdo educativo, não é recomendação de investimento. Fonte: Capital Aberto."
+     "tipo": "duvida",
+     "pergunta": "E a LCI que eu já tenho?",
+     "texto": "Continua isenta até vencer. A regra nova só vale para títulos emitidos a partir de 1º de janeiro de 2027. Quem quiser garantir a isenção precisa aplicar em título emitido e pago até 31 de dezembro.",
+     "nota": "Conteúdo educativo, não é recomendação de investimento. Fonte: Lei 15.588/2026."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "E se a minha LCI renova sozinha?",
+     "texto": "A lei não responde isso. A renovação automática pode virar um título novo, emitido em 2027, e aí entraria o imposto. Antes do vencimento, pergunte ao seu banco como fica no seu caso.",
+     "nota": "Fonte: Seu Dinheiro, 16/12/2026."
     }
    ],
    "data": "2026-12-17",
@@ -550,10 +556,10 @@
    "rotulo": "13º × IPVA",
    "a": {
     "tag": "13º salário",
-    "big": "Sexta, 18/12",
-    "sub": "prazo da 2ª parcela",
-    "h": "Segunda parcela do 13º cai até sexta",
-    "p": "Como o dia 20 cai num domingo, as empresas têm até <b>sexta-feira, 18 de dezembro</b>, para pagar a segunda parcela. Ela vem com os descontos de INSS e, quando houver, de Imposto de Renda.",
+    "big": "18/12",
+    "sub": "era o prazo da 2ª parcela",
+    "h": "A segunda parcela do 13º tinha que cair até sexta",
+    "p": "Como o dia 20 caiu num domingo, as empresas tinham até sexta-feira, 18 de dezembro, para pagar. Ela vem com os descontos de INSS e, quando houver, de Imposto de Renda. Ainda não caiu? Fale com o RH da sua empresa.",
     "fonte": "Fonte: InvestNews, Lei 4.749/1965",
     "link": "https://investnews.com.br/financas/segunda-parcela-do-13o-salario/",
     "foto": {
@@ -574,12 +580,12 @@
      "alt": "Mão segurando a chave do carro"
     }
    },
-   "cruza": "O 13º cai esta semana e o IPVA com desconto vence logo em janeiro. Separar agora o valor do IPVA à vista pode valer mais do que parcelar depois, ainda mais com juros altos. <b>Quem se planeja, sai na frente.</b>",
+   "cruza": "O 13º caiu esta semana e o IPVA com desconto começa a ser pago logo em 4 de janeiro. Separar agora o valor do IPVA à vista pode valer mais do que parcelar depois, ainda mais com juros altos.",
    "dia": "Assim que o 13º cair: liste as contas de janeiro, separe o valor do IPVA com desconto e só depois decida o restante. Janeiro chega tranquilo, sem susto.",
    "quem": "tailine",
    "pergunta": "Tai, o 13º caiu. O que eu faço primeiro?",
    "id": "decimo-ipva",
-   "enviar": "O 13º cai até sexta! Antes de gastar, vê isso: separando agora, dá pra pagar o IPVA com 15% de desconto.",
+   "enviar": "O 13º já caiu? Antes de gastar, vê isso: separando agora, dá pra pagar o IPVA com 15% de desconto.",
    "extras": [
     {
      "tipo": "perigo",
@@ -651,7 +657,7 @@
     "big": "0,36%",
     "sub": "em novembro",
     "h": "Comida puxou a inflação de novembro",
-    "p": "A alimentação subiu <b>1,70%</b> no mês, e o tomate disparou 43%. Em 12 meses, a inflação chegou a <b>4,82%</b>, acima do teto da meta.",
+    "p": "A inflação oficial (IPCA) foi de 0,36% em novembro, puxada pela comida: a alimentação subiu 1,70% no mês e o tomate, 43%. Em 12 meses, a inflação chegou a 4,82%, acima do teto da meta, que é 4,5%.",
     "fonte": "Fonte: IBGE, via InfoMoney",
     "link": "https://www.infomoney.com.br/economia/ipca-inflacao-novembro-2026-dados-ibge/",
     "foto": {
@@ -661,12 +667,12 @@
    },
    "b": {
     "tag": "Natal em casa",
-    "big": "R$ 338",
-    "sub": "gasto médio",
+    "big": "R$ 351",
+    "sub": "por pessoa, em média",
     "h": "Ceia bonita, bolso leve: trocas inteligentes",
-    "p": "Esse é o gasto médio com a ceia e o almoço de Natal na pesquisa da CNDL com o SPC Brasil.",
-    "fonte": "Fonte: CNDL e SPC Brasil",
-    "link": "https://cndl.org.br",
+    "p": "É quanto cada brasileiro pretende gastar, em média, com a ceia ou o almoço de Natal em 2026. No ano passado eram R$ 338.",
+    "fonte": "Fonte: CNDL e SPC Brasil, via Diário do Pará",
+    "link": "https://diariodopara.com.br/seu-bolso/ceia-de-natal-deve-custar-r-351-em-media-para-os-brasileiros-em-2026-aponta-pesquisa/",
     "foto": {
      "src": "https://images.unsplash.com/photo-1531856396526-a0c8d7bd628b?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Mesa simples com assado e pratos"
@@ -684,9 +690,9 @@
     "tag": "Salário mínimo",
     "big": "R$ 1.743",
     "sub": "em 2027",
-    "h": "Salário mínimo de 2027, com aumento previsto",
-    "p": "Um aumento de <b>R$ 122</b> em relação ao valor atual. Uma ajuda bem-vinda para muita família.",
-    "fonte": "Fonte da notícia: Rádio Timbira do Maranhão",
+    "h": "Salário mínimo deve ir a R$ 1.743 em janeiro",
+    "p": "São R$ 122 a mais que os R$ 1.621 de hoje. A conta já fechou com a inflação de novembro, mas o valor só vira oficial com o decreto do presidente, que costuma sair no fim de dezembro.",
+    "fonte": "Fonte: IBGE e Ministério do Planejamento, via meutudo",
     "foto": {
      "src": "https://images.unsplash.com/photo-1776161560681-5f87875e04dd?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Pote de vidro com dinheiro e moedas"
@@ -697,7 +703,7 @@
     "big": "13,75%",
     "sub": "ao ano",
     "h": "Copom mantém a Selic, e o crédito segue caro",
-    "p": "A Selic é a taxa básica de juros do país. Alta assim, ela deixa <b>empréstimo e parcelamento mais caros</b>.",
+    "p": "A Selic é a taxa básica de juros do país. O Banco Central a manteve em 13,75% ao ano no dia 9 de dezembro, e com ela alta assim, empréstimo, cartão e parcelamento continuam caros.",
     "fonte": "Fonte oficial: Banco Central, meta Selic",
     "link": "https://www.bcb.gov.br/controleinflacao/taxaselic",
     "foto": {
@@ -708,7 +714,7 @@
    "cruza": "O salário sobe um pouco, mas o crédito continua caro. Se os <b>R$ 122 a mais</b> virarem uma parcela nova com juros altos, o aumento some rapidinho e o poder de compra continua apertado.",
    "dia": "O segredo é <b>proteger o aumento</b>: fugir de dívida cara e fazer esse valor render dentro de casa. E sem contar com juros baixos tão cedo: o mercado só espera os primeiros cortes ao longo de 2027, aos poucos, com a Selic ainda alta no fim do ano.",
    "quem": "tailine",
-   "pergunta": "Tai, me explica: como isso mexe no meu bolso?",
+   "pergunta": "Tai, o mínimo vai subir, mas os juros continuam altos. E aí, como fica o meu bolso?",
    "id": "salario-juros",
    "enviar": "Viu que o salário mínimo vai subir R$ 122? Só que, com os juros do jeito que estão, esse aumento pode sumir rapidinho. Lê isso, é curtinho:",
    "extras": [
