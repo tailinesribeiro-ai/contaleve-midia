@@ -2,19 +2,154 @@
  "semana": "13 a 19 de dezembro",
  "economia": 0.15,
  "fita": [
+  "Verão começa segunda, 21/12: Coelba prevê <b>35% mais consumo</b>",
+  "Conta de luz atrasada há mais de 1 ano: até <b>100% de desconto</b> nos encargos",
+  "Mínimo de 2027: INPC fecha em 4,89% e a conta dá <b>R$ 1.743</b>",
+  "MEI: INSS da guia deve ir a <b>R$ 87,15</b> a partir de fevereiro",
   "Feira: IPTU com <b>20% de desconto</b> até 29/12",
   "Simples Nacional: prazo para cancelar opções termina <b>domingo, 20/12</b>",
   "Split payment: em 2027, <b>só entre empresas</b>; compra de pessoa física fica de fora",
   "Ceia para 8 pessoas: <b>R$ 591</b> em média",
-  "Aneel recebe contribuições sobre energia compartilhada até <b>31/01</b>",
-  "Inadimplência bate recorde: <b>5,1%</b> em outubro",
-  "Natal: <b>43%</b> pretendem parcelar os presentes",
-  "Inflação de novembro: <b>0,36%</b>, e 4,82% em 12 meses",
-  "Aneel aprova a Tarifa Hora Certa a partir de <b>2028</b>",
-  "LCI e LCA novas: IR de <b>5%</b> a partir de 2027, aprovado pelo Congresso",
-  "Abono salarial 2027 começa em <b>15 de fevereiro</b>"
+  "Aneel recebe contribuições sobre energia compartilhada até <b>31/01</b>"
  ],
  "conexoes": [
+  {
+   "id": "verao-conta",
+   "rotulo": "Verão × Conta atrasada",
+   "quem": "wesley",
+   "data": "2026-12-19",
+   "num": 11,
+   "cta": true,
+   "pergunta": "Wesley, o calor chegou e tenho conta de luz atrasada. Por onde eu começo?",
+   "enviar": "Verão começa segunda e a Coelba espera 35% mais consumo na Bahia. Tem conta de luz atrasada há mais de um ano? Dá pra tirar até 100% dos encargos:",
+   "a": {
+    "tag": "Verão na Bahia",
+    "big": "+35%",
+    "sub": "de consumo previsto",
+    "h": "O verão começa segunda, e a conta de luz sente",
+    "p": "O verão começa na <b>segunda, 21/12, às 17h50</b>. A Coelba estima <b>35% a mais de consumo</b> na Bahia até o Carnaval, com pico entre 18h e 20h.",
+    "fonte": "Fonte: Neoenergia Coelba, Plano Verão 2026/27, via Correio",
+    "link": "https://www.correio24horas.com.br/minha-bahia/consumo-de-energia-pode-subir-35-por-causa-do-calor-intenso-do-el-nino-1226",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1778080129715-45a449f18645?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Medidores de energia na parede de casa"
+    },
+    "story_q": "Sua conta de luz sobe no verão?"
+   },
+   "b": {
+    "tag": "Conta atrasada",
+    "big": "100%",
+    "sub": "de desconto nos encargos",
+    "h": "Conta de luz atrasada há mais de um ano? Dá pra negociar",
+    "p": "A Coelba oferece até <b>100% de desconto nos encargos</b> de contas vencidas há mais de um ano, em até 24 vezes. A negociação é só pela internet.",
+    "fonte": "Fonte: Neoenergia Coelba, via Correio",
+    "link": "https://www.correio24horas.com.br/economia/distribuidoras-de-energia-oferecem-ate-100-de-desconto-para-quitar-contas-atrasadas-neste-fim-de-ano-1126",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Contas, papéis e calculadora na mesa"
+    },
+    "story_q": "Você sabia que dá pra negociar?"
+   },
+   "cruza": "No verão, a casa inteira pede ventilador, ar e banho, e a conta cresce. Quem já carrega uma conta antiga entra na estação pagando duas: a de agora e a velha. Resolver a velha antes deixa o mês respirar.",
+   "dia": "Hoje: entre no site neocoelba.negocieonline.com.br e veja se tem fatura antiga com desconto. Em casa: chuveiro no morno, porta da geladeira fechada e ventilador onde der no lugar do ar.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "A conta vai ficar mais cara no verão?",
+     "texto": "O preço do kWh não muda por ser verão. O que muda é o quanto a gente usa. Por isso a conta de janeiro costuma vir mais alta, mesmo sem reajuste. A bandeira de janeiro a Aneel ainda vai anunciar.",
+     "nota": "Os 35% são estimativa da Coelba para o consumo na Bahia, não aumento de tarifa."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Quem pode negociar e como?",
+     "texto": "Quem tem conta vencida há mais de um ano. É só pela internet, em neocoelba.negocieonline.com.br. Lá aparecem as faturas que entram e o desconto do seu caso.",
+     "nota": "Fonte: Neoenergia Coelba, via Correio e Bnews."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: golpe da falsa negociação. Desconfie de link que chega por WhatsApp ou SMS oferecendo desconto. Digite você mesmo o endereço do site e confira se o boleto sai em nome da distribuidora.",
+     "nota": "O canal informado pela Coelba é o site neocoelba.negocieonline.com.br."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "Até quando vale a negociação?",
+     "texto": "A Coelba não divulgou uma data final. A ideia das distribuidoras é quitar antes da virada do ano, mas o prazo não está escrito. Se você tem conta antiga, não deixe pra janeiro.",
+     "nota": "Fonte: Correio e Bnews, 28/11/2026."
+    },
+    {
+     "tipo": "oportunidade",
+     "pergunta": "E dá pra pagar menos todo mês?",
+     "texto": "Dá. Além de cuidar do consumo, existe a energia compartilhada: você recebe créditos de uma usina solar e paga <b>até 15% menos</b>, sem instalar nada e sem investimento. A conta continua chegando normalmente.",
+     "nota": "Para casa e empresa em baixa tensão."
+    }
+   ]
+  },
+  {
+   "id": "minimo-mei",
+   "rotulo": "Salário mínimo × MEI",
+   "quem": "tailine",
+   "data": "2026-12-19",
+   "num": 10,
+   "pergunta": "Tai, sou MEI. O salário mínimo novo mexe na minha guia?",
+   "enviar": "A guia do MEI vai subir em fevereiro. A conta do salário mínimo de 2027 fechou em R$ 1.743 e mexe no DAS e no INSS. Vê quanto fica:",
+   "a": {
+    "tag": "Salário mínimo",
+    "big": "R$ 1.743",
+    "sub": "a conta fechou",
+    "h": "Inflação de novembro fecha a conta do mínimo de 2027",
+    "p": "A inflação que corrige salários (INPC) somou <b>4,89%</b> em 12 meses até novembro. Com o ganho real de 2,5%, o mínimo vai a <b>R$ 1.743</b> em janeiro, só falta o decreto.",
+    "fonte": "Fonte: IBGE e Ministério do Planejamento, via meutudo",
+    "link": "https://meutudo.com.br/blog/noticias/2026/12/14/novo-salario-de-2027-pode-chegar-a-r-1-743-e-impactar-inss-pis-pasep-e-mei-entenda/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1606503825008-909a67e63c3d?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mão segurando uma carteira de couro"
+    },
+    "story_q": "Você já fez a conta do seu 2027?"
+   },
+   "b": {
+    "tag": "MEI",
+    "big": "R$ 87,15",
+    "sub": "de INSS na guia",
+    "h": "A guia do MEI sobe junto com o mínimo",
+    "p": "A parte do INSS é 5% do mínimo e passa de R$ 81,05 para <b>R$ 87,15</b>. Somando o ICMS (R$ 1) ou o ISS (R$ 5), a guia fica entre <b>R$ 88,15 e R$ 93,15</b>.",
+    "fonte": "Fonte: Lei Complementar 123/2006, art. 18-A, via meutudo",
+    "link": "https://meutudo.com.br/blog/noticias/2026/12/14/novo-salario-de-2027-pode-chegar-a-r-1-743-e-impactar-inss-pis-pasep-e-mei-entenda/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1683313107043-283d0319a11e?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Pagamento com cartão na maquininha de uma loja"
+    },
+    "story_q": "Você é MEI? Já sabia disso?"
+   },
+   "cruza": "O mínimo sobe e puxa junto a guia do MEI e o piso do INSS. Pra quem é MEI, são uns R$ 6 a mais por mês, a partir da guia que vence em fevereiro.",
+   "dia": "Anote a guia nova no orçamento de fevereiro. A de dezembro, que vence em <b>20 de janeiro</b>, ainda vem com o valor antigo. E pague em dia: guia atrasada tem multa e juros.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Quando eu começo a pagar o valor novo?",
+     "texto": "Na guia de janeiro, que vence em <b>20 de fevereiro de 2027</b>. A de dezembro, que vence em 20 de janeiro, ainda usa o mínimo de 2026.",
+     "nota": "O DAS do MEI vence todo dia 20 do mês seguinte. Fonte: LC 123/2006."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Sou aposentado e ganho um mínimo. Quando muda?",
+     "texto": "Quem recebe um salário mínimo do INSS passa a R$ 1.743 a partir da folha de janeiro. Quem ganha acima do mínimo tem outro reajuste, pela inflação do ano todo, que só sai em janeiro.",
+     "nota": "Fonte: INSS, via meutudo."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "Esse valor já é oficial?",
+     "texto": "Ainda não. A conta está fechada, mas falta o decreto do presidente. No ano passado, ele saiu em <b>23 de dezembro</b>. Até lá, R$ 1.743 é uma previsão muito provável, não um valor publicado.",
+     "nota": "O mínimo de 2026 foi fixado pelo Decreto 12.797, de 23/12/2025."
+    },
+    {
+     "tipo": "oportunidade",
+     "pergunta": "E tem alguma oportunidade nisso?",
+     "texto": "Tem: a guia do MEI também é a sua contribuição pro INSS. Pagando em dia, você conta tempo pra aposentadoria e tem proteção em caso de doença e maternidade, respeitadas as carências.",
+     "nota": "Fonte: Portal do Empreendedor (gov.br)."
+    }
+   ]
+  },
   {
    "id": "split-pix",
    "rotulo": "Split payment × Pix",
@@ -455,7 +590,7 @@
   }
  ],
  "destaques": {
-  "noticia": "split-pix",
+  "noticia": "verao-conta",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",
