@@ -76,8 +76,8 @@
     }
    ],
    "foto": {
-    "src": "https://images.unsplash.com/photo-1556742521-9713bf272865?w=900&h=560&q=70&auto=format&fit=crop",
-    "alt": "Pessoa pagando com o celular numa maquininha"
+    "src": "https://images.unsplash.com/photo-1599050751795-6cdaafbc2319?w=1200&h=675&q=70&auto=format&fit=crop",
+    "alt": "Celular encostado na maquininha para pagar"
    }
   },
   {
@@ -123,8 +123,8 @@
    ],
    "num": 8,
    "foto": {
-    "src": "https://images.unsplash.com/photo-1601118964938-228a89955311?w=900&h=560&q=70&auto=format&fit=crop",
-    "alt": "Família brindando em volta da mesa de Natal"
+    "src": "https://images.unsplash.com/photo-1669130183473-3a4c8524082f?w=1200&h=675&q=70&auto=format&fit=crop",
+    "alt": "Mesa de Natal com assado, batatas e velas acesas"
    }
   },
   {
@@ -165,7 +165,7 @@
    "data": "2026-12-18",
    "num": 7,
    "foto": {
-    "src": "https://images.unsplash.com/photo-1780445392792-556e5609c5ab?w=900&h=560&q=70&auto=format&fit=crop",
+    "src": "https://images.unsplash.com/photo-1780445392792-556e5609c5ab?w=1200&h=675&q=70&auto=format&fit=crop",
     "alt": "Telhado de casa com painéis solares"
    }
   },
@@ -206,7 +206,7 @@
    "data": "2026-12-17",
    "num": 6,
    "foto": {
-    "src": "https://images.unsplash.com/photo-1633158829875-e5316a358c6f?w=900&h=560&q=70&auto=format&fit=crop",
+    "src": "https://images.unsplash.com/photo-1633158829875-e5316a358c6f?w=1200&h=675&q=70&auto=format&fit=crop",
     "alt": "Pote de vidro com moedas e uma plantinha"
    }
   },
@@ -247,7 +247,7 @@
    "data": "2026-12-17",
    "num": 5,
    "foto": {
-    "src": "https://images.unsplash.com/photo-1761295142589-8dc02f83a514?w=900&h=560&q=70&auto=format&fit=crop",
+    "src": "https://images.unsplash.com/photo-1761295142589-8dc02f83a514?w=1200&h=675&q=70&auto=format&fit=crop",
     "alt": "Presentes embrulhados perto da árvore de Natal"
    }
   },
@@ -293,7 +293,7 @@
    "data": "2026-12-16",
    "num": 4,
    "foto": {
-    "src": "https://images.unsplash.com/photo-1653565217811-85b41bcd1edb?w=900&h=560&q=70&auto=format&fit=crop",
+    "src": "https://images.unsplash.com/photo-1653565217811-85b41bcd1edb?w=1200&h=675&q=70&auto=format&fit=crop",
     "alt": "Mão segurando a chave do carro"
    }
   },
@@ -334,8 +334,8 @@
    "data": "2026-12-16",
    "num": 3,
    "foto": {
-    "src": "https://images.unsplash.com/photo-1517940322679-2b003a168fd2?w=900&h=560&q=70&auto=format&fit=crop",
-    "alt": "Mulher olhando o celular apoiada na mesa"
+    "src": "https://images.unsplash.com/photo-1744751249852-77d9078175f7?w=1200&h=675&q=70&auto=format&fit=crop",
+    "alt": "Celular mostrando um aviso de alerta na tela"
    }
   },
   {
@@ -367,8 +367,8 @@
    "data": "2026-12-16",
    "num": 2,
    "foto": {
-    "src": "https://images.unsplash.com/photo-1758487406684-18ba99d39d89?w=900&h=560&q=70&auto=format&fit=crop",
-    "alt": "Tomates maduros na feira"
+    "src": "https://images.unsplash.com/photo-1485637701894-09ad422f6de6?w=1200&h=675&q=70&auto=format&fit=crop",
+    "alt": "Tomates e verduras nas cestinhas da feira"
    }
   },
   {
@@ -407,7 +407,7 @@
    "data": "2026-12-14",
    "num": 1,
    "foto": {
-    "src": "https://images.unsplash.com/photo-1776161560681-5f87875e04dd?w=900&h=560&q=70&auto=format&fit=crop",
+    "src": "https://images.unsplash.com/photo-1776161560681-5f87875e04dd?w=1200&h=675&q=70&auto=format&fit=crop",
     "alt": "Pote de vidro com dinheiro e moedas"
    }
   }
@@ -422,6 +422,15 @@
  },
  "posts": [
   {
+   "data": "2026-12-18",
+   "formato": "Reel",
+   "link": "https://www.instagram.com/reel/DhGFKOkhwaB/",
+   "capa": "Comprou na planta? <mark>Cuidado com o termo da multa</mark>",
+   "capa_sub": "Atraso de mais de 180 dias",
+   "titulo": "A construtora atrasou? Cuidado antes de assinar o termo da multa",
+   "resumo": "Quando a obra atrasa mais de 180 dias, a construtora pode oferecer pagar a multa se você assinar um termo. Esse termo pode fazer você abrir mão de direitos, e o cálculo costuma vir menor."
+  },
+  {
    "data": "2026-12-17",
    "formato": "Carrossel",
    "slides": 11,
@@ -430,6 +439,86 @@
    "capa_sub": "28 perguntas pra comparar orçamentos.",
    "titulo": "O que perguntar antes de instalar placas solares",
    "resumo": "28 perguntas em 8 temas, de preço e garantia a retorno, para comparar orçamentos antes de fechar. O sistema fica no telhado por 25 anos ou mais."
+  },
+  {
+   "data": "2026-11-26",
+   "formato": "Reel",
+   "link": "https://www.instagram.com/reel/DgMzSmwJULp/",
+   "capa": "Quem é o <mark>vilão</mark> da sua conta de luz?",
+   "capa_sub": "Spoiler: tem a ver com o banho",
+   "titulo": "Quem é o verdadeiro vilão da sua conta de luz?",
+   "resumo": "O chuveiro elétrico pode custar até R$ 5 por hora. Mas calma: dá pra pagar menos sem tomar banho gelado."
+  },
+  {
+   "data": "2026-11-18",
+   "formato": "Reel",
+   "link": "https://www.instagram.com/reel/Df5Y6flhtYF/",
+   "capa": "Energia solar <mark>sem placa</mark> no telhado",
+   "capa_sub": "Igual dividir o streaming",
+   "titulo": "Dá pra ter energia solar sem colocar placa no telhado",
+   "resumo": "Funciona como dividir a assinatura do streaming: você divide a energia de uma usina solar, que entra na rede da Coelba como créditos e abate parte da conta."
+  },
+  {
+   "data": "2026-11-18",
+   "formato": "Reel",
+   "link": "https://www.instagram.com/reel/Df45oZJMv7W/",
+   "capa": "Desconto na luz sem instalar nada: <mark>é golpe?</mark>",
+   "capa_sub": "Desconfiar é certo",
+   "titulo": "Desconto na conta de luz sem instalar nada é golpe?",
+   "resumo": "Desconfiar é certo. Mas a energia compartilhada está prevista na Lei 14.300, de 2022: várias pessoas dividem a energia de uma mesma usina solar, sem obra e sem instalação."
+  },
+  {
+   "data": "2026-11-17",
+   "formato": "Post",
+   "link": "https://www.instagram.com/p/Df2yVTqG1fv/",
+   "capa": "Galão de água <mark>ou filtro?</mark>",
+   "capa_sub": "A gente fez a conta",
+   "titulo": "Galão de água ou filtro: a gente fez a conta",
+   "resumo": "R$ 24 por semana em galão viram R$ 1.248 por ano. Um filtro em 8 vezes de R$ 64,63 ainda deixa sobrar R$ 39,37 por mês."
+  },
+  {
+   "data": "2026-11-13",
+   "formato": "Post",
+   "link": "https://www.instagram.com/p/DfsyRtgmw0i/",
+   "capa": "Conta de luz alta: <mark>7 jeitos</mark> de pagar menos",
+   "capa_sub": "O 7º quase ninguém conhece",
+   "titulo": "7 jeitos de pagar menos na conta de luz",
+   "resumo": "Não é só a bandeira: chuveiro, geladeira, aparelhos em stand-by e ar-condicionado são os que mais pesam. E o jeito 7 quase ninguém conhece."
+  },
+  {
+   "data": "2026-10-19",
+   "formato": "Reel",
+   "link": "https://www.instagram.com/reel/DesaURfR9g0/",
+   "capa": "Motorista, carro ou app? <mark>A gente escolheu R$ 490</mark>",
+   "capa_sub": "Antes de comprar, compare",
+   "titulo": "Por que a gente escolheu uma moto elétrica de R$ 490 por mês",
+   "resumo": "Motorista sairia R$ 1.000, carro R$ 1.100 e aplicativo R$ 500. A moto elétrica leva o Theo nas terapias, as crianças na escola e ainda faz a feira."
+  },
+  {
+   "data": "2026-10-16",
+   "formato": "Reel",
+   "link": "https://www.instagram.com/reel/DekepZOB97H/",
+   "capa": "Como ler a sua <mark>conta de luz</mark> em 1 minuto",
+   "capa_sub": "Consumo, bandeira, impostos",
+   "titulo": "Como ler a sua conta de luz em 1 minuto",
+   "resumo": "Consumo em kWh, histórico, bandeira, impostos com iluminação pública e a distribuidora. E no final: pra onde vai cada R$ 100 da conta."
+  },
+  {
+   "data": "2026-10-15",
+   "formato": "Reel",
+   "link": "https://www.instagram.com/reel/DehOMiJM2AX/",
+   "capa": "De cada R$ 100, <mark>só R$ 30</mark> pagam a energia",
+   "capa_sub": "O resto vai pra onde?",
+   "titulo": "De cada R$ 100 da conta de luz, só uns R$ 30 pagam a energia",
+   "resumo": "O resto vai para a rede da sua cidade, impostos, encargos do setor e transmissão. O número muda por estado e distribuidora (Abradee, com dados da Aneel, 2025)."
   }
- ]
+ ],
+ "guias": {
+  "compra": {
+   "titulo": "Guia da <em>Compra Perfeita</em>",
+   "sub": "Checklist gratuito pra quem vai comprar a primeira casa ou um apê na planta: o que perguntar, o que conferir no contrato e o que ninguém te conta antes de assinar.",
+   "mensagem": "Oi! Quero o Guia da Compra Perfeita da Conta Leve.",
+   "link": ""
+  }
+ }
 }

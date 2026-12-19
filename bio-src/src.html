@@ -231,7 +231,7 @@ header.hero{overflow-x:clip;overflow-y:visible}
 .half>*{position:relative}
 .tag{align-self:flex-start;justify-self:start;padding:3px 9px;border-radius:99px;background:rgba(223,123,62,.13);color:var(--cu)}.tag.k{background:rgba(127,202,242,.18);color:var(--sky)}
 .half .hd{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin-bottom:12px;padding-right:96px}
-.half .phf{grid-column:1/-1;position:relative;margin:-18px -18px 16px;height:clamp(150px,42vw,210px);overflow:hidden;background:#efe6da}
+.half .phf{grid-column:1/-1;position:relative;margin:-18px -18px 16px;aspect-ratio:16/9;max-height:300px;overflow:hidden;background:#efe6da}
 .half .phf img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.92) contrast(1.02)}
 .half .phf::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.18),transparent 35%,transparent 70%,rgba(0,0,0,.18))}
 .half .phf figcaption{position:absolute;left:12px;bottom:8px;z-index:1;font:500 10.5px Inter,sans-serif;color:rgba(255,255,255,.85)}
@@ -361,6 +361,9 @@ header.hero{overflow-x:clip;overflow-y:visible}
 .post .meta{font:500 12px "JetBrains Mono",monospace;color:var(--soft)}
 .post h3{margin:4px 0 6px;font:600 18px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.01em}
 .post p{margin:0 0 8px;font-size:14px;line-height:1.45;color:var(--soft)}
+.post.more-p{display:none}#posts.all .post.more-p{display:grid}
+.cov .play{position:absolute;top:7px;right:7px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:rgba(28,23,18,.8);color:#fff}
+.morebtn{display:block;margin:14px auto 0;min-height:46px;padding:0 20px;border-radius:99px;border:1.5px solid var(--line);background:var(--solid);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
 .post .go{font-weight:700;font-size:14px;color:var(--ink)}
 </style>
 <section class="wrap blog" id="blog">
@@ -395,6 +398,28 @@ header.hero{overflow-x:clip;overflow-y:visible}
     <ul class="pills"><li>Cardápio da semana</li><li>Lista de compras pronta</li><li>Receitas com as crianças</li></ul>
     <a class="get" href="https://wa.me/5575998398933?text=Oi!%20Quero%20o%20Guia%20Secreto%20das%20comidinhas%20naturais%20da%20Conta%20Leve." target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.9A11.82 11.82 0 0 0 12.05 0Zm0 21.79a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 5.45 0 9.88 4.43 9.88 9.89 0 5.45-4.44 9.88-9.89 9.88Z"/></svg>Quero a Lancheira Leve</a>
     <small>Toque e peça pelo WhatsApp: a gente te manda o link.</small>
+  </div>
+</section>
+
+<style>
+.gc{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;padding:20px;border-radius:28px;background:linear-gradient(150deg,#eef4ff,#f5efe6 60%,#fdf6ec);box-shadow:0 24px 50px -34px rgba(61,95,168,.55);color:#1f2a44}
+.gc .seal{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:99px;background:#1f2a44;color:#e8efff;font:600 12px Inter,sans-serif}
+.gc h2{margin:10px 0 6px;font-size:clamp(24px,6.4vw,32px);color:#1f2a44}
+.gc h2 em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;color:#3d5fa8;letter-spacing:0}
+.gc p{margin:0 0 14px;color:#4a5570;font-size:15px;max-width:44ch}
+.gc .get{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:99px;text-decoration:none;font-weight:700;color:#fff;background:linear-gradient(140deg,#5b7fd0,#3d5fa8 55%,#2c467e);box-shadow:0 14px 26px -14px rgba(61,95,168,.8)}
+.gc svg.art{width:92px;height:92px}
+@media (max-width:420px){.gc{grid-template-columns:1fr}.gc svg.art{position:absolute;right:-8px;top:14px;width:70px;height:70px;opacity:.9}.gc h2{padding-right:64px}}
+</style>
+<section class="wrap" id="compra">
+  <div class="gc">
+    <div>
+      <span class="seal">Grátis · pra quem vai comprar imóvel</span>
+      <h2 id="gcT">Guia da <em>Compra Perfeita</em></h2>
+      <p id="gcS">Checklist gratuito pra quem vai comprar a primeira casa ou um apê na planta: o que perguntar, o que conferir no contrato e o que ninguém te conta antes de assinar.</p>
+      <a class="get" id="gcA" href="https://wa.me/5575998398933?text=Oi!%20Quero%20o%20Guia%20da%20Compra%20Perfeita%20da%20Conta%20Leve." target="_blank" rel="noopener">Quero o guia</a>
+    </div>
+    <svg class="art" viewBox="0 0 120 120" aria-hidden="true"><path d="M20 58 60 24l40 34v40a6 6 0 0 1-6 6H26a6 6 0 0 1-6-6z" fill="#fff"/><path d="M14 60 60 20l46 40" stroke="#3d5fa8" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="50" y="72" width="20" height="32" rx="3" fill="#f3b46c"/><rect x="30" y="66" width="14" height="14" rx="2" fill="#cfe0ff"/><rect x="76" y="66" width="14" height="14" rx="2" fill="#cfe0ff"/><circle cx="92" cy="30" r="14" fill="#4fa77b"/><path d="M86 30l4 4 8-8" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </div>
 </section>
 
@@ -590,16 +615,18 @@ if(gu.titulo){$('hlGt').innerHTML=gu.titulo;const t=document.querySelector('#gui
 if(gu.sub)$('hlGs').textContent=gu.sub;
 if(gu.mensagem){const u='https://wa.me/5575998398933?text='+encodeURIComponent(gu.mensagem);document.querySelectorAll('#guia .get').forEach(e=>e.href=u)}
 $('hlNt').textContent=pc.rotulo;
+{const gc=(G.guias||{}).compra;if(gc){if(gc.titulo)$('gcT').innerHTML=gc.titulo;if(gc.sub)$('gcS').textContent=gc.sub;$('gcA').href=gc.link||('https://wa.me/5575998398933?text='+encodeURIComponent(gc.mensagem||''))}}
 const P=(G.posts||[]).slice().sort((x,y)=>(y.data||'').localeCompare(x.data||''));
 const fmt=d=>{const [y,m,dd]=d.split('-');return `${dd}/${m}`};
-if(P.length)$('posts').innerHTML=P.map(q=>`<a class="post gl" href="${q.link}" target="_blank" rel="noopener"><span class="cov" aria-hidden="true"><span class="h"><i></i>@contaleve.wt</span><b>${q.capa}</b>${q.capa_sub?`<small>${q.capa_sub}</small>`:''}<span class="n">${q.slides?'01/'+String(q.slides).padStart(2,'0'):''}</span></span><span><span class="meta">${q.formato||'Post'} · ${fmt(q.data)}</span><h3>${q.titulo}</h3><p>${q.resumo}</p><span class="go">Ver no Instagram →</span></span></a>`).join('');
-else $('blog').hidden=true;$('hlNs').textContent=pc.pergunta;$('hlN').href='#'+pc.id;}
+if(P.length)$('posts').innerHTML=P.map((q,n)=>`<a class="post gl${n>2?' more-p':''}" href="${q.link}" target="_blank" rel="noopener"><span class="cov" aria-hidden="true"><span class="h"><i></i>@contaleve.wt</span><b>${q.capa}</b>${q.capa_sub?`<small>${q.capa_sub}</small>`:''}<span class="n">${q.slides?'01/'+String(q.slides).padStart(2,'0'):''}</span>${q.formato==='Reel'?'<span class="play" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>':''}</span><span><span class="meta">${q.formato||'Post'} · ${fmt(q.data)}</span><h3>${q.titulo}</h3><p>${q.resumo}</p><span class="go">Ver no Instagram →</span></span></a>`).join('');
+else $('blog').hidden=true;
+if(P.length>3){const b=document.createElement('button');b.className='morebtn';b.type='button';b.textContent=`Ver mais ${P.length-3} explicações`;b.onclick=()=>{$('posts').classList.add('all');b.remove()};$('posts').after(b)}$('hlNs').textContent=pc.pergunta;$('hlN').href='#'+pc.id;}
 $('wk').textContent=G.edicao||('Newsletter da semana · '+G.semana);
 const NAR={tailine:{n:'Tailine',img:document.querySelector('img[alt="Tailine"]').src},wesley:{n:'Wesley',img:document.querySelector('img[alt="Wesley"]').src}};
 const secs=p=>Math.max(15,Math.round((p.cruza+' '+p.dia).replace(/<[^>]+>/g,'').split(/\s+/).length/3.4/5)*5);
 const half=(c,k,id,f)=>`<div class="half ${k}${f?' hasph':''}">${f?`<figure class="phf"><img src="${f.src}" alt="${f.alt||''}" loading="lazy" decoding="async"><figcaption>Foto: Unsplash</figcaption></figure>`:''}<span class="hd"><span class="tag m ${k==='b'?'k':''}">${c.tag}</span></span><button class="like" data-like="${id}-${k}" aria-pressed="false" aria-label="Curtir esta notícia"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.4 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.6 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg><span>Curtir</span></button><div class="num">${c.big}${c.sub?`<small>${c.sub}</small>`:''}</div><h3>${c.h}</h3><p>${c.p}</p>${c.reel?`<a class="reel" href="${c.reel}" target="_blank" rel="noopener">Ver o Reel no Instagram →</a>`:''}${c.fonte?(c.link?`<a class="src" href="${c.link}" target="_blank" rel="noopener">${c.fonte}</a>`:`<span class="src" style="text-decoration:none">${c.fonte}</span>`):''}</div>`;
 const plain=h=>h.replace(/<[^>]+>/g,'');
-$('cxs').innerHTML=pairs.map((p,i)=>{const q=NAR[p.quem]||NAR.tailine,wa='https://wa.me/5575998398933?text='+encodeURIComponent(`Oi, ${q.n}! Vi a conexão "${plain(p.rotulo)}" no link da bio e quero a simulação gratuita.`);const slug=p.id||("conexao-"+(i+1)),share="https://wa.me/?text="+encodeURIComponent(`${p.enviar||("Olha essa explicação da Conta Leve: "+plain(p.rotulo).replace("×","+"))} ${location.origin.startsWith("http")&&!location.hostname.endsWith("claude.ai")?location.origin:"https://contalevewt.vercel.app"}/#${slug}`);return `<article class="cx" id="cx${i}" data-slug="${slug}"><span class="anc" id="${slug}"></span>
+$('cxs').innerHTML=pairs.map((p,i)=>{const q=NAR[p.quem]||NAR.tailine,wa='https://wa.me/5575998398933?text='+encodeURIComponent(`Oi, ${q.n}! Vi a conexão "${plain(p.rotulo)}" no link da bio e quero a simulação gratuita.`);const slug=p.id||("conexao-"+(i+1)),share="https://wa.me/?text="+encodeURIComponent(`${p.enviar||("Olha essa explicação da Conta Leve: "+plain(p.rotulo).replace("×","+"))} https://contalevewt.vercel.app/n/${slug}/`);return `<article class="cx" id="cx${i}" data-slug="${slug}"><span class="anc" id="${slug}"></span>
   <p class="cxh"><span class="m">${String(p.num||N-i).padStart(2,'0')}</span><b>${p.rotulo.replace('×','+')}</b>${p.data&&p.data===NOVA?'<em class="nova">Nova</em>':''}<span class="m">${secs(p)} s</span><a class="shr" href="${share}" target="_blank" rel="noopener" aria-label="Mandar esta conexão para alguém no WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v13M7 8l5-5 5 5"/></svg>Enviar</a></p>
   <div class="pop">${half(p.a,'a',slug,p.foto)}
     <div class="mid"><span class="port t"></span><span class="port b"></span><button class="guide" data-i="${i}" aria-expanded="false" aria-controls="say${i}" aria-label="${p.pergunta||'Abrir a explicação'} Toque para ${q.n} responder"><span class="ph"><img src="${q.img}" alt=""></span><b class="q">${p.pergunta||(q.n+', como isso entra no meu dia a dia?')}<small>Toque para ${q.n==="Tailine"?"a Tai":"o Wesley"} responder</small></b></button></div>

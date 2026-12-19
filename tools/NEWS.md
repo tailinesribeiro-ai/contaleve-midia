@@ -98,7 +98,7 @@ Escreva como quem explica no café: frases curtas, palavras do dia a dia, no má
 
 ## Rotina diária (tarefa agendada das 9h15, horário da Bahia)
 1. Ler a curadoria da muse.ai (aba "Notícias do dia", itens "Pronta para a página") pelo Claude in Chrome. Se o Chrome não estiver disponível, fazer a curadoria pela busca na web com o critério das 3 perguntas, e avisar a Tai.
-2. Conferir cada número na fonte, montar as conexões novas em giro.json (num, data, foto, extras com dúvidas do leitor, "o que ainda não está claro"), atualizar a faixa e o destaque, e rodar o build.
+2. Olhar o Instagram @contaleve.wt e acrescentar em `posts` os posts e Reels novos de explicação (não o giro de notícias nem posts só de humor), com data, formato (Post ou Reel), capa curta com `<mark>` e resumo de duas frases. Depois, conferir cada número na fonte, montar as conexões novas em giro.json (num, data, foto, extras com dúvidas do leitor, "o que ainda não está claro"), atualizar a faixa e o destaque, e rodar o build.
 3. Subir numa branch `news-AAAA-MM-DD` (nunca direto na main), atualizar a prévia (artefato e54d1f6c-4349-498c-9fe2-e328b8491855) e criar um deploy de prévia na Vercel.
 4. Entregar até 9h30: o que entrou, o que ficou de fora e por quê, o link da prévia, e os roteiros de Reels da Tai e do Wesley (arquivo tools/roteiros/AAAA-MM-DD.md na mesma branch).
 5. Só publicar quando a Tai responder com o ok: juntar a branch na main, deploy de produção, conferir contalevewt.vercel.app e atualizar o artefato "Links Conta Leve" (7a40cae0-5a58-41d8-9604-b6143c5d0eea).
@@ -109,3 +109,9 @@ Escreva como quem explica no café: frases curtas, palavras do dia a dia, no má
 - Para cada bloco: o que mostrar na tela (qual card, onde parar a rolagem e por quantos segundos), a fala e o texto curto para pôr na tela.
 - Legenda: gancho com pergunta, um emoji por notícia, chamada para o link da bio, fontes e, quando falar de investimento, "Conteúdo educativo, não é recomendação de investimento." Hashtags com #FeiradeSantana.
 - Humor que não deboche de ninguém e nunca troque precisão por piada.
+
+## Link compartilhado (preview no WhatsApp)
+O botão "Enviar" e o "Mandar essa explicação" usam https://contalevewt.vercel.app/n/<id>/. O build gera essa página com a foto e o texto da própria notícia: título = primeira frase de `enviar`, descrição = o resto. Para escrever outro, use `og: {"t": "...", "d": "..."}` na conexão. Sem nomes da Tai e do Wesley no preview.
+
+## Guia da Compra Perfeita
+Fica num bloco azul logo depois do bloco da Lancheira Leve. O texto e o destino do botão estão em `guias.compra`. Hoje o botão abre o WhatsApp com "Quero o Guia da Compra Perfeita". Quando houver uma página própria do guia, coloque o endereço em `guias.compra.link` e o botão passa a abrir essa página.

@@ -45,4 +45,27 @@ open(os.path.join(OUT,'style.css'),'w',encoding='utf-8').write('\n'.join(styles)
 open(os.path.join(OUT,'app.js'),'w',encoding='utf-8').write(js)
 open(os.path.join(OUT,'giro.json'),'w',encoding='utf-8').write(json.dumps(g,ensure_ascii=False,indent=1)+'\n')
 for f in set(IMGS.values())|{'og.jpg'}: shutil.copy(os.path.join(SRC,'img',f),os.path.join(OUT,'img',f))
+# páginas de compartilhamento: cada notícia tem seu próprio preview no WhatsApp
+import html as H
+def og_texts(c):
+    e=(c.get('enviar') or '').strip()
+    m=re.match(r'(.+?[?.!])\s+(.*)',e)
+    t,d=(m.group(1),m.group(2)) if m else (e or c['rotulo'],c.get('pergunta',''))
+    o=c.get('og') or {}
+    return o.get('t',t),(o.get('d',d) or c.get('pergunta','')).rstrip(':').strip()
+shutil.rmtree(os.path.join(OUT,'n'),ignore_errors=True)
+for c in g['conexoes']:
+    t,d=og_texts(c); f=(c.get('foto') or {}).get('src','')
+    img=re.sub(r'\?.*$','',f)+'?w=1200&h=630&q=75&auto=format&fit=crop' if f else 'https://contalevewt.vercel.app/img/og.jpg'
+    url=f"https://contalevewt.vercel.app/n/{c['id']}/"
+    page=f"""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{H.escape(t)}</title><meta name="description" content="{H.escape(d)}">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Conta Leve · News"><meta property="og:url" content="{url}">
+<meta property="og:title" content="{H.escape(t)}"><meta property="og:description" content="{H.escape(d)}">
+<meta property="og:image" content="{H.escape(img)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/img/favicon.png">
+<meta http-equiv="refresh" content="0;url=/#{c['id']}"><script>location.replace('/#{c['id']}')</script>
+</head><body style="font-family:sans-serif;padding:24px"><a href="/#{c['id']}">{H.escape(t)}</a></body></html>"""
+    os.makedirs(os.path.join(OUT,'n',c['id']),exist_ok=True)
+    open(os.path.join(OUT,'n',c['id'],'index.html'),'w',encoding='utf-8').write(page)
 print('bio/ pronta')
