@@ -2,6 +2,9 @@
  "semana": "13 a 19 de dezembro",
  "economia": 0.15,
  "fita": [
+  "Pix à noite e no fim de semana: limite de <b>R$ 7 mil</b> a partir de 1º/03/2027",
+  "Golpe da falsa <b>taxa de embarque</b> da Gol no WhatsApp: não pague",
+  "Fim da escala 6x1: jornada máxima de <b>42 horas</b> desde 16/12",
   "Verão começa segunda, 21/12: Coelba prevê <b>35% mais consumo</b>",
   "Conta de luz atrasada há mais de 1 ano: até <b>100% de desconto</b> nos encargos",
   "Mínimo de 2027: INPC fecha em 4,89% e a conta dá <b>R$ 1.743</b>",
@@ -13,6 +16,135 @@
   "Aneel recebe contribuições sobre energia compartilhada até <b>31/01</b>"
  ],
  "conexoes": [
+  {
+   "id": "casa-nova",
+   "rotulo": "Entrega da casa × Juros de obra",
+   "quem": "tailine",
+   "data": "2026-12-19",
+   "num": 13,
+   "pergunta": "Tai, vocês acabaram de pegar a chave. O que a gente precisa saber antes de assinar?",
+   "enviar": "Vai pegar a chave da casa nova? Antes de assinar qualquer coisa, olha isso:",
+   "a": {
+    "tag": "Casa nova",
+    "big": "Vistoria",
+    "sub": "antes de assinar o termo",
+    "h": "Antes de pegar a chave, faça a vistoria",
+    "p": "Na entrega do imóvel, vistorie com calma, de preferência com um profissional. Confira o memorial descritivo e a planta, e registre por escrito tudo o que estiver errado <b>antes</b> de assinar o termo de recebimento.",
+    "fonte": "Fonte: Conta Leve, na entrega da nossa casa",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1737442886747-9fb768b96ed2?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mão segurando a chave na porta da casa nova"
+    },
+    "story_q": "Você já fez vistoria de imóvel?",
+    "enviar": "Vai receber a casa nova? Não assine o termo antes de fazer a vistoria. Olha o que conferir:"
+   },
+   "b": {
+    "tag": "Juros de obra",
+    "big": "Até a chave",
+    "sub": "é até quando se paga",
+    "h": "Juros de obra têm hora para acabar",
+    "p": "A taxa de evolução de obra é cobrada enquanto a casa é construída e deve parar com o habite-se e a entrega das chaves. Se a construtora atrasar além do prazo do contrato, com a tolerância, o STJ diz que cobrar juros de obra é <b>ilegal</b>.",
+    "fonte": "Fonte: STJ, Tema 996, via AASP",
+    "link": "https://www.aasp.org.br/?p=40871",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1603838656896-b8091f534d66?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Prédio em construção com guindaste"
+    },
+    "story_q": "Sabia que os juros de obra têm prazo?",
+    "enviar": "Ainda pagando juros de obra depois da chave? Pode estar errado. Entenda:"
+   },
+   "cruza": "Casa nova é sonho e é conta ao mesmo tempo. A gente viveu isso agora: na hora da chave, a emoção é tanta que dá vontade de assinar tudo correndo. É justamente aí que mora o cuidado.",
+   "dia": "Não assine o termo de recebimento com pendência sem anotar. Guarde o extrato dos juros de obra e confira se a cobrança parou depois da entrega. E organize as contas fixas da casa nova antes da mudança, a de luz também.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "O que eu olho na vistoria?",
+     "texto": "Portas, janelas, tomadas, pressão da água, infiltração, piso e acabamento, sempre comparando com o memorial descritivo. Fotografe tudo e peça que as pendências entrem por escrito, com prazo para consertar."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E se a construtora atrasou?",
+     "texto": "Passado o prazo do contrato, com a tolerância (que costuma ser de 180 dias), cobrar juros de obra é ilegal pelo STJ, e o contrato costuma prever multa por atraso. Cuidado com termo que oferece pagar a multa se você abrir mão de direitos: leia com calma antes de assinar.",
+     "nota": "Fonte: STJ, Tema 996."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "Quanto eu tenho para receber de volta?",
+     "texto": "Isso depende do seu contrato e de cada caso, e não dá para cravar um número. Guarde contrato, extratos e comprovantes e, na dúvida, procure um advogado de confiança ou o Procon.",
+     "nota": "Conteúdo informativo, não substitui orientação jurídica."
+    },
+    {
+     "tipo": "oportunidade",
+     "pergunta": "Tem algum material para me ajudar?",
+     "texto": "Tem: o <b>Guia da Compra Perfeita</b>, um checklist gratuito com o que perguntar e o que conferir no contrato. Peça no bloco azul mais abaixo nesta página."
+    }
+   ]
+  },
+  {
+   "id": "pix-noite",
+   "rotulo": "Pix à noite × Taxa de embarque",
+   "quem": "tailine",
+   "data": "2026-12-19",
+   "num": 12,
+   "pergunta": "Tai, meu Pix vai ficar preso no fim de semana?",
+   "enviar": "Golpe gosta de pressa e de banco fechado. Duas notícias que todo mundo precisa ver antes de fazer Pix:",
+   "a": {
+    "tag": "Banco Central",
+    "big": "R$ 7 mil",
+    "sub": "por noite ou fim de semana",
+    "h": "Dinheiro recebido à noite e no fim de semana vai ter limite",
+    "p": "A partir de 1º de março de 2027, do que cair na sua conta entre 20h e 6h, no sábado, no domingo ou no feriado, você só vai poder usar até <b>R$ 7 mil</b> antes do próximo dia útil. O resto libera às 6h do dia útil seguinte.",
+    "fonte": "Fonte: Banco Central (Resolução BCB 639), via Times Brasil",
+    "link": "https://timesbrasil.com.br/brasil/bc-limita-uso-de-valores-recebidos-a-noite-e-em-fins-de-semana/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1511283408945-65a38c055808?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Pessoa usando o celular à noite"
+    },
+    "story_q": "Você recebe Pix à noite?",
+    "enviar": "Pix recebido à noite ou no fim de semana vai ter limite de R$ 7 mil a partir de março. Entenda o que muda:"
+   },
+   "b": {
+    "tag": "Golpe",
+    "big": "R$ 0",
+    "sub": "é o que a Gol cobra pelo WhatsApp",
+    "h": "Golpe da taxa de embarque usa os dados reais do seu voo",
+    "p": "Depois de um acesso indevido aos sistemas da Gol em 10 de dezembro, golpistas mandam mensagem no WhatsApp com nome, voo e data certos, cobrando uma \"taxa de embarque\" por Pix. A Gol não cobra nada por WhatsApp.",
+    "fonte": "Fonte: Gol, via Seu Dinheiro",
+    "link": "https://www.seudinheiro.com/2026/empresas/gol-sofre-ataque-hacker-e-expoe-dados-de-passageiros-o-que-fazer-agora/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1522199873717-bc67b1a5e32b?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Passageiro olhando o painel de voos no aeroporto"
+    },
+    "story_q": "Já recebeu mensagem assim?",
+    "enviar": "Recebeu cobrança de taxa de embarque no WhatsApp com os dados certos do seu voo? É golpe. Olha isso:"
+   },
+   "cruza": "As duas notícias falam da mesma coisa: golpe gosta de pressa e de hora em que o banco está fechado. Por isso o BC vai segurar o dinheiro da noite e do fim de semana, e por isso o golpista manda seus dados certinhos, pra você não desconfiar.",
+   "dia": "Dado certo na mensagem não prova nada. Recebeu cobrança no WhatsApp? Não clique: abra você mesmo o app ou o site oficial. E se você vende no fim de semana, a partir de março conte que valores grandes podem só liberar no dia útil.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Meu Pix vai ficar preso?",
+     "texto": "Só o que passar de R$ 7 mil, somando tudo o que entrar à noite, no fim de semana ou no feriado. E até lá nada muda: a regra começa em 1º de março de 2027, e os bancos precisam avisar os clientes em janeiro e fevereiro.",
+     "nota": "Fonte: Banco Central."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Eu vendo no fim de semana. E agora?",
+     "texto": "Quem é MEI ou empresário individual entra no limite de R$ 7 mil, igual pessoa física. Se você recebe muito no sábado, planeje fornecedor e contas para segunda de manhã, sem contar com todo o Pix do fim de semana."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Já paguei a taxa falsa. O que eu faço?",
+     "texto": "Avise o seu banco na hora, peça o MED do Pix e faça boletim de ocorrência. Lembre: o MED é uma tentativa, não garantia. O dinheiro só volta se o banco confirmar o golpe e ainda houver saldo na conta do golpista."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "Quantas pessoas tiveram os dados expostos?",
+     "texto": "A Gol ainda não divulgou o número de passageiros afetados. Por isso, se você voou ou vai voar com a companhia, trate qualquer cobrança fora do app e do site oficial como golpe.",
+     "nota": "Fonte: Gol, via Seu Crédito Digital."
+    }
+   ]
+  },
   {
    "id": "verao-conta",
    "rotulo": "Verão × Conta atrasada",
@@ -590,7 +722,7 @@
   }
  ],
  "destaques": {
-  "noticia": "verao-conta",
+  "noticia": "pix-noite",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",
