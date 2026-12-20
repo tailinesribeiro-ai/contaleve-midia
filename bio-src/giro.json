@@ -1,21 +1,176 @@
 {
- "semana": "13 a 19 de dezembro",
+ "semana": "20 a 26 de dezembro",
  "economia": 0.15,
  "fita": [
+  "Troca de presente: compra on-line tem <b>7 dias</b> para desistir",
+  "Procon de Feira suspende audiências até <b>20/01</b>; atendimento segue",
+  "Conta de luz no Nordeste: encargo deve pesar <b>+0,67%</b> em 2027",
+  "Tarifa Social: <b>80 kWh</b> de graça por mês para quem tem direito",
   "Pix à noite e no fim de semana: limite de <b>R$ 7 mil</b> a partir de 1º/03/2027",
-  "Golpe da falsa <b>taxa de embarque</b> da Gol no WhatsApp: não pague",
-  "Fim da escala 6x1: jornada máxima de <b>42 horas</b> desde 16/12",
   "Verão começa segunda, 21/12: Coelba prevê <b>35% mais consumo</b>",
-  "Conta de luz atrasada há mais de 1 ano: até <b>100% de desconto</b> nos encargos",
   "Mínimo de 2027: INPC fecha em 4,89% e a conta dá <b>R$ 1.743</b>",
-  "MEI: INSS da guia deve ir a <b>R$ 87,15</b> a partir de fevereiro",
   "Feira: IPTU com <b>20% de desconto</b> até 29/12",
-  "Simples Nacional: prazo para cancelar opções termina <b>domingo, 20/12</b>",
-  "Split payment: em 2027, <b>só entre empresas</b>; compra de pessoa física fica de fora",
-  "Ceia para 8 pessoas: <b>R$ 591</b> em média",
-  "Aneel recebe contribuições sobre energia compartilhada até <b>31/01</b>"
+  "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02"
  ],
  "conexoes": [
+  {
+   "id": "troca-presente",
+   "rotulo": "Procon em recesso × Troca de presente",
+   "quem": "tailine",
+   "data": "2026-12-20",
+   "num": 15,
+   "pergunta": "Tai, e se o presente de Natal não servir? A loja é obrigada a trocar?",
+   "enviar": "E se o presente de Natal não servir? A loja nem sempre é obrigada a trocar, mas tem detalhe que muda tudo. Olha antes de ir:",
+   "a": {
+    "tag": "Procon Feira",
+    "big": "20/01",
+    "sub": "até quando vai o recesso",
+    "h": "Procon de Feira entra em recesso, mas o atendimento segue",
+    "p": "De <b>20 de dezembro a 20 de janeiro</b>, o Procon de Feira de Santana suspende audiências de conciliação, julgamentos e a contagem de prazos. O atendimento ao público e os agendamentos <b>continuam no horário normal</b>.",
+    "fonte": "Fonte: Procon de Feira de Santana, Portaria nº 08, via Acorda Cidade",
+    "link": "https://www.acordacidade.com.br/feira-de-santana/procon-de-feira-de-santana-suspende-audiencias-de-conciliacao-por-um-mes-a-partir-do-dia-20-de-dezembro/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1783099779469-5b02ae272c09?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Agenda aberta com caneta sobre a mesa"
+    },
+    "story_q": "Você já precisou do Procon?",
+    "enviar": "O Procon de Feira está em recesso até 20/01, mas o atendimento continua. Entenda o que para:"
+   },
+   "b": {
+    "tag": "Troca de presente",
+    "big": "7 dias",
+    "sub": "para desistir da compra on-line",
+    "h": "Não serviu? A troca depende da loja. Com defeito, é direito",
+    "p": "Na loja física, trocar por tamanho, cor ou gosto <b>não é obrigação</b>: vale o que a loja prometeu. Se quem deu comprou pela internet, pode desistir em <b>até 7 dias</b> da entrega, com o dinheiro e o frete de volta.",
+    "fonte": "Fonte: Código de Defesa do Consumidor, via Idec",
+    "link": "https://idec.org.br/node/28989",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1513980297158-ac7902b06406?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mãos segurando uma caixa de presente de Natal"
+    },
+    "story_q": "Você já precisou trocar presente de Natal?",
+    "enviar": "Presente que não serviu: a loja é obrigada a trocar? Depende. Olha antes de ir:"
+   },
+   "cruza": "Natal é dia de abrir presente junto, e janeiro é mês de troca. Justo nessa época, o Procon da cidade segura as audiências até 20 de janeiro. Quanto mais a gente souber dos nossos direitos, menos vai precisar dele.",
+   "dia": "Vai comprar presente até o dia 24? Peça a nota e o prazo de troca por escrito, e mande o cupom junto. Ganhou e não serviu? Guarde a embalagem e a nota, e procure a loja dentro do prazo que ela prometeu.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "E se o presente veio com defeito?",
+     "texto": "Aí é direito, mesmo sem política de troca. Você tem <b>30 dias</b> para reclamar de produto não durável e <b>90 dias</b> para durável. A loja tem até 30 dias para consertar; se não resolver, você escolhe: troca, dinheiro de volta ou abatimento no preço.",
+     "nota": "Fonte: Código de Defesa do Consumidor, via Idec."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "A loja prometeu troca e agora não quer. Pode?",
+     "texto": "Não pode. Se a loja anunciou troca, na placa, na etiqueta ou pelo vendedor, tem que cumprir do jeito que prometeu, com o prazo e as condições que disse.",
+     "nota": "Fonte: Código de Defesa do Consumidor, via Idec."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E o Procon de Feira, ainda posso procurar?",
+     "texto": "Pode. O atendimento e os agendamentos seguem normais. O que para são as audiências e os prazos dos processos, que voltam a contar no primeiro dia útil depois de 20 de janeiro.",
+     "nota": "Fonte: Procon de Feira de Santana, via Acorda Cidade."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: os 7 dias valem só para compra fora da loja, como pela internet, e quem desiste é <b>quem comprou</b>. E contam da <b>entrega</b>, não do Natal: se chegou dia 15, o prazo vai até o dia 22.",
+     "nota": "Fonte: Código de Defesa do Consumidor, via Idec."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "Geladeira com defeito também espera 30 dias?",
+     "texto": "A lei não diz quais produtos são essenciais. A Justiça tem entendido que geladeira, fogão e máquina de lavar devem ser trocados ou devolvidos na hora, sem esperar os 30 dias. Mas isso pode variar de caso para caso.",
+     "nota": "Fonte: Idec. Conteúdo informativo, não substitui orientação jurídica."
+    }
+   ],
+   "perfis": [
+    "familia"
+   ]
+  },
+  {
+   "id": "luz-2027",
+   "rotulo": "Conta de luz 2027 × Tarifa Social",
+   "quem": "wesley",
+   "data": "2026-12-20",
+   "num": 14,
+   "cta": true,
+   "pergunta": "Wesley, a minha conta de luz vai subir em 2027 por causa desse tal encargo?",
+   "enviar": "A conta de luz do Nordeste deve subir um pouco em 2027 por causa de um encargo. Mas tem família com direito a 80 kWh de graça por mês que nem sabe. Vê se é o seu caso:",
+   "a": {
+    "tag": "Aneel",
+    "big": "+0,67%",
+    "sub": "na conta do Nordeste em 2027",
+    "h": "Conta de luz do Nordeste deve subir 0,67% em 2027 por causa de um encargo",
+    "p": "Na terça, 15/12, a Aneel aprovou quanto vai custar em 2027 o encargo que banca descontos do setor elétrico: <b>R$ 56,4 bilhões</b>. A estimativa é de <b>+0,67%</b> na conta de casas e pequenos negócios do Norte e Nordeste.",
+    "fonte": "Fonte: Aneel",
+    "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/orcamento-da-cde-2027-de-r-56-4-bilhoes-e-aprovado-pela-aneel",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Torres de transmissão de energia no fim da tarde"
+    },
+    "story_q": "Você sabia que sua conta paga esse encargo?",
+    "enviar": "A conta de luz do Nordeste deve subir 0,67% em 2027 por causa de um encargo. Entenda o que é:"
+   },
+   "b": {
+    "tag": "Tarifa Social",
+    "big": "80 kWh",
+    "sub": "de graça por mês",
+    "h": "Tem família com direito a 80 kWh de luz de graça e que nem sabe",
+    "p": "Famílias do CadÚnico (o cadastro dos programas sociais) com renda de até <b>meio salário mínimo por pessoa</b>, e quem recebe o BPC (benefício para idosos de 65 anos ou mais e pessoas com deficiência), não pagam os primeiros 80 kWh do mês. O desconto é automático, mas só entra se o <b>CadÚnico estiver atualizado</b> e a conta estiver no nome de alguém da família.",
+    "fonte": "Fonte: Lei 15.235/2025 e Aneel, via Jornal do Brasil",
+    "link": "https://www.jb.com.br/editorias/2026/10/17/tarifa-social-energia-80-kwh-cadunico.html",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1778766017582-44ba4512f532?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Sala de casa com poltronas e um abajur aceso"
+    },
+    "story_q": "Conhece alguém que pode ter esse direito?",
+    "enviar": "Tem família com direito a 80 kWh de luz de graça por mês e que nem sabe. Vê quem tem direito:"
+   },
+   "cruza": "Esse encargo da nossa conta banca vários descontos, entre eles a Tarifa Social, e fica um pouco mais caro em 2027. Então vale conferir se a sua família, ou a da sua mãe, da sua avó, não tem esse direito e está pagando à toa.",
+   "dia": "Esta semana, olhe em nome de quem está a conta de luz. Se a família está no CadÚnico, confira no posto da Prefeitura se o cadastro foi atualizado nos últimos dois anos. E ajude quem você ama a fazer o mesmo.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Quando esse aumento chega na minha conta?",
+     "texto": "A Aneel fala em impacto “em 2027”, sem data. Na prática, ele entra no reajuste anual de cada distribuidora. O último reajuste da Coelba foi em <b>22 de abril de 2026</b>; se o calendário se repetir, o próximo vem em abril de 2027.",
+     "nota": "Fonte: Aneel; reajuste da Coelba via IstoÉ Dinheiro."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "0,67% é muito?",
+     "texto": "Numa conta de R$ 200, dá cerca de <b>R$ 1,34 a mais</b> por mês, se a estimativa se confirmar. Sozinho é pouco. Ele entra junto com os outros custos no reajuste da Coelba."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E quem ganha um pouco mais?",
+     "texto": "Famílias do CadÚnico com renda entre meio e um salário mínimo por pessoa não pagam esse encargo nos primeiros <b>120 kWh</b> do mês. Não é luz de graça, mas a conta fica menor.",
+     "nota": "Fonte: Lei 15.235/2025, via Jornal do Brasil. Vale desde 1º/01/2026."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Tenho direito e não recebo. E agora?",
+     "texto": "Atualize o CadÚnico no posto da Prefeitura e confira se a conta está no nome de alguém da família. Se o desconto ainda não aparecer, procure a Coelba.",
+     "nota": "Para confirmar a concessão, o Ministério de Minas e Energia indica o Disque 121. Fonte: Ministério de Minas e Energia, via Jornal do Brasil."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "Quanto vai subir a minha conta em 2027?",
+     "texto": "Ainda não dá para saber. Os 0,67% são só a estimativa média desse encargo. O número que vale é o do reajuste da Coelba, que a Aneel ainda vai calcular somando energia, transmissão e outros custos."
+    },
+    {
+     "tipo": "oportunidade",
+     "pergunta": "E dá pra pagar menos todo mês?",
+     "texto": "Dá. Com a energia compartilhada, você recebe créditos de uma usina solar e paga <b>até 15% menos</b> na conta de luz, sem instalar nada e sem investimento. A conta continua chegando normalmente."
+    }
+   ],
+   "perfis": [
+    "luz",
+    "familia",
+    "casa"
+   ]
+  },
   {
    "id": "casa-nova",
    "rotulo": "Entrega da casa × Juros de obra",
@@ -614,8 +769,8 @@
      "alt": "Mão segurando a chave do carro"
     }
    },
-   "cruza": "O 13º caiu esta semana e o IPVA com desconto começa a ser pago logo em 4 de janeiro. Separar agora o valor do IPVA à vista pode valer mais do que parcelar depois, ainda mais com juros altos.",
-   "dia": "Assim que o 13º cair: liste as contas de janeiro, separe o valor do IPVA com desconto e só depois decida o restante. Janeiro chega tranquilo, sem susto.",
+   "cruza": "A segunda parcela do 13º tinha que cair até sexta, 18/12, e o IPVA com desconto começa a ser pago logo em 4 de janeiro. Separar agora o valor do IPVA à vista pode valer mais do que parcelar depois, ainda mais com juros altos.",
+   "dia": "Com o 13º na conta: liste as contas de janeiro, separe o valor do IPVA com desconto e só depois decida o restante. Janeiro chega tranquilo, sem susto.",
    "quem": "tailine",
    "pergunta": "Tai, o 13º caiu. O que eu faço primeiro?",
    "id": "decimo-ipva",
@@ -779,7 +934,7 @@
   }
  ],
  "destaques": {
-  "noticia": "pix-noite",
+  "noticia": "troca-presente",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",
