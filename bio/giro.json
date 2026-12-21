@@ -2,17 +2,168 @@
  "semana": "20 a 26 de dezembro",
  "economia": 0.15,
  "fita": [
+  "Golpes de Natal: Febraban lista os <b>5</b> mais comuns",
+  "Pisca-pisca 5h por noite em vez de 11h: <b>55%</b> menos consumo",
+  "Comprovante do Pix sem propaganda nem link a partir de <b>1º/03/2027</b>",
   "Troca de presente: compra on-line tem <b>7 dias</b> para desistir",
-  "Procon de Feira suspende audiências até <b>20/01</b>; atendimento segue",
+  "Mínimo de 2027: governo confirma <b>R$ 1.743</b>; decreto previsto antes do Natal",
   "Conta de luz no Nordeste: encargo deve pesar <b>+0,67%</b> em 2027",
-  "Tarifa Social: <b>80 kWh</b> de graça por mês para quem tem direito",
-  "Pix à noite e no fim de semana: limite de <b>R$ 7 mil</b> a partir de 1º/03/2027",
-  "Verão começa segunda, 21/12: Coelba prevê <b>35% mais consumo</b>",
-  "Mínimo de 2027: INPC fecha em 4,89% e a conta dá <b>R$ 1.743</b>",
+  "Verão a partir de 21/12: Coelba prevê <b>35% mais consumo</b> até o Carnaval",
   "Feira: IPTU com <b>20% de desconto</b> até 29/12",
   "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02"
  ],
  "conexoes": [
+  {
+   "id": "golpe-natal",
+   "rotulo": "Golpes de Natal × Comprovante do Pix",
+   "quem": "tailine",
+   "data": "2026-12-21",
+   "num": 17,
+   "pergunta": "Tai, vou fazer as compras de última hora. Como eu não caio em golpe?",
+   "enviar": "A Febraban listou os 5 golpes que mais aparecem no Natal. Tem um que chega como presente e cobra taxa na maquininha. Olha antes de sair pra comprar:",
+   "a": {
+    "tag": "Golpes de Natal",
+    "big": "5",
+    "sub": "golpes mais comuns nesta época",
+    "h": "Febraban lista os golpes que mais aparecem no Natal",
+    "p": "Os mais comuns são a <b>loja falsa</b> com preço bom demais, o link falso por mensagem, a troca de cartão e a maquininha com visor quebrado. E tem o <b>falso presente</b>, que chega na sua porta cobrando uma \"taxa de entrega\" no cartão.",
+    "fonte": "Fonte: Febraban, via Viva (17/12/2026)",
+    "link": "https://viva.com.br/dinheiro/febraban-alerta-sobre-cinco-golpes-mais-comuns-na-temporada-de-natal.html",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1647427017067-8f33ccbae493?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mãos usando uma maquininha de cartão no balcão de uma loja"
+    },
+    "story_q": "Você já recebeu um presente que cobrava taxa?",
+    "enviar": "A Febraban listou os 5 golpes que mais aparecem no Natal. O do falso presente pega muita gente:"
+   },
+   "b": {
+    "tag": "Pix",
+    "big": "1º/03",
+    "sub": "comprovante sem propaganda nem link",
+    "h": "Comprovante do Pix vai ficar só com o que importa",
+    "p": "A partir de <b>1º de março de 2027</b>, o comprovante de Pix não pode ter propaganda, oferta nem link. O Banco Central quer que ele sirva só para provar o pagamento, e não vire isca de golpe.",
+    "fonte": "Fonte: Banco Central, Instrução Normativa BCB nº 774, via Tecnoblog",
+    "link": "https://tecnoblog.net/noticias/banco-central-proibe-publicidade-e-links-em-comprovantes-de-pix/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1760349748488-bd2a7ef25ea0?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mãos digitando uma mensagem no celular"
+    },
+    "story_q": "Você confere o Pix no app ou só no comprovante?",
+    "enviar": "Comprovante de Pix com link? A partir de março, nem pode mais. Entenda:"
+   },
+   "cruza": "As duas notícias falam do mesmo truque: golpe que se disfarça de coisa normal. Um link no comprovante, uma taxa no presente, uma promoção boa demais. O Banco Central está fechando uma porta, mas neste Natal a atenção ainda é nossa.",
+   "dia": "Antes de mandar o Pix, confira o nome de quem vai receber. Na maquininha, olhe o valor na tela e não solte o cartão. Chegou um presente que você não pediu, cobrando taxa? Não pague.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "O Pix vai ser taxado em 2027?",
+     "texto": "Não. O Banco Central não anunciou nenhum imposto sobre Pix. O que muda em 2027 são regras de segurança, como o comprovante sem propaganda.",
+     "nota": "Fonte: Banco Central, via O Povo (18/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "O que mais muda no Pix em março?",
+     "texto": "O app vai ter que avisar com clareza quando barrar um Pix por suspeita de fraude. E o extrato fica padronizado: <b>+</b> para o que entrou, <b>−</b> para o que saiu, e o dinheiro devolvido pelo mecanismo de devolução (MED) aparece identificado.",
+     "nota": "Fonte: Banco Central, via Tecnoblog."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: até março, o comprovante ainda pode vir com propaganda e link. E numa pesquisa da Serasa feita em novembro, entre quem recebeu (ou acha que recebeu) tentativa de golpe ligada às compras de Natal, <b>14% clicaram no link</b> e 10% chegaram a pagar. Na dúvida, abra você mesmo o app do banco.",
+     "nota": "Fonte: Serasa Experian, pesquisa de novembro de 2026, via Central do Varejo (09/12/2026)."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "E aquelas novidades contra golpe para 2027?",
+     "texto": "O Banco Central apresentou ideias, como uma nota de risco de fraude em cada Pix e um jeito mais fácil de devolver Pix feito por engano. Mas ainda não têm data nem regra publicada. Por enquanto, são planos.",
+     "nota": "Fonte: Fórum Pix do Banco Central, via O Povo."
+    }
+   ],
+   "perfis": [
+    "pix",
+    "familia",
+    "casa"
+   ]
+  },
+  {
+   "id": "pisca-pisca",
+   "rotulo": "Bandeira verde × Pisca-pisca",
+   "quem": "wesley",
+   "data": "2026-12-21",
+   "num": 16,
+   "pergunta": "Wesley, posso deixar o pisca-pisca ligado a noite toda?",
+   "enviar": "Pisca-pisca ligado a noite toda gasta mais que o dobro. E bandeira verde não garante conta menor. Olha a conta antes da ceia:",
+   "cta": true,
+   "a": {
+    "tag": "Bandeira de dezembro",
+    "big": "Verde",
+    "sub": "sem cobrança extra por kWh",
+    "h": "Dezembro segue na bandeira verde",
+    "p": "A Aneel manteve a <b>bandeira verde</b> em dezembro, então não tem cobrança extra por kWh. Mas ela só tira o adicional: quem decide o tamanho da conta é <b>quanto a casa gasta</b>.",
+    "fonte": "Fonte: Aneel, via Agência Gov (27/11/2026)",
+    "link": "https://agenciagov.ebc.com.br/noticias/202611/dezembro-tera-bandeira-tarifaria-verde",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Medidor de energia na parede de uma casa"
+    },
+    "story_q": "Sua conta de dezembro vai vir maior?",
+    "enviar": "Bandeira verde em dezembro não quer dizer conta menor. Entenda:"
+   },
+   "b": {
+    "tag": "Luzes de Natal",
+    "big": "55%",
+    "sub": "menos consumo ligando 5h em vez de 11h",
+    "h": "Pisca-pisca a noite toda gasta mais que o dobro",
+    "p": "Um conjunto de 100 luzinhas de 50 W ligado <b>11 horas por noite</b> gasta 16,5 kWh no mês. Ligado <b>5 horas</b>, cai para 7,5 kWh: 55% a menos.",
+    "fonte": "Fonte: Neoenergia, via Sou Brasília",
+    "link": "https://soubrasilia.com/luzes-natal-pisca-pisca-seguranca-neoenergia-df/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1733436134041-c0bed1cd888c?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Casa enfeitada com luzes de Natal à noite"
+    },
+    "story_q": "Pisca-pisca: a noite toda ou só até a ceia?",
+    "enviar": "Pisca-pisca ligado a noite toda gasta mais que o dobro. Olha a conta:"
+   },
+   "cruza": "Com a bandeira verde, cada kWh custa o preço normal, sem adicional. Então o que mexe na conta de dezembro é o que fica ligado. E o pisca-pisca é um dos poucos gastos que dá pra cortar sem perder a festa.",
+   "dia": "Ligue as luzes quando a família chegar e desligue na hora de dormir, ou use um timer de tomada. Na noite de 24, a noite especial, vale deixar aceso até a ceia acabar. E confira se o enfeite tem selo do Inmetro.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Quanto isso dá em reais?",
+     "texto": "Depende da tarifa. Pegue o valor do kWh na sua conta da Coelba e multiplique por <b>9</b>: é o que um conjunto desses economiza no mês ligado 5 horas em vez de 11.",
+     "nota": "Cálculo da Neoenergia: 50 W × horas por noite × 30 dias. O valor do kWh está na sua conta."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Tenho mais de um conjunto. Como faço a conta?",
+     "texto": "Some o consumo de cada um. Dois conjuntos iguais ligados 11 horas por noite dão <b>33 kWh</b> no mês. Ligados 5 horas, dão <b>15 kWh</b>.",
+     "nota": "Fonte: Neoenergia, via Sou Brasília."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "LED gasta menos mesmo?",
+     "texto": "Gasta. A luz de LED consome menos, esquenta menos e dura mais. Na loja, olhe a potência (W) na embalagem: quanto menor, menos gasta.",
+     "nota": "Fonte: Neoenergia, via Sou Brasília."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: fio ressecado ou com mau contato pode dar choque e começar incêndio. Não use benjamim (o \"T\"), prefira filtro de linha, e deixe as luzes longe da cortina. Na fachada, nunca instale perto de poste, fio ou medidor.",
+     "nota": "Fonte: Neoenergia, via Sou Brasília."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "E a bandeira de janeiro?",
+     "texto": "Ainda não saiu. A de dezembro foi anunciada em 27 de novembro, então a de janeiro deve vir nos próximos dias. Até lá, não dá para saber se janeiro vai ter cobrança extra.",
+     "nota": "Fonte: Aneel, via Agência Gov (27/11/2026)."
+    }
+   ],
+   "perfis": [
+    "luz",
+    "casa",
+    "familia"
+   ]
+  },
   {
    "id": "troca-presente",
    "rotulo": "Procon em recesso × Troca de presente",
@@ -317,13 +468,13 @@
    "num": 11,
    "cta": true,
    "pergunta": "Wesley, o calor chegou e tenho conta de luz atrasada. Por onde eu começo?",
-   "enviar": "Verão começa segunda e a Coelba espera 35% mais consumo na Bahia. Tem conta de luz atrasada há mais de um ano? Dá pra tirar até 100% dos encargos:",
+   "enviar": "Verão a partir de 21/12 e a Coelba espera 35% mais consumo na Bahia. Tem conta de luz atrasada há mais de um ano? Dá pra tirar até 100% dos encargos:",
    "a": {
     "tag": "Verão na Bahia",
     "big": "+35%",
     "sub": "de consumo previsto",
-    "h": "O verão começa segunda, e a conta de luz sente",
-    "p": "O verão começa na <b>segunda, 21/12, às 17h50</b>. A Coelba estima <b>35% a mais de consumo</b> na Bahia até o Carnaval, com pico entre 18h e 20h.",
+    "h": "Verão na Bahia: a conta de luz sente",
+    "p": "Verão a partir de <b>21/12, às 17h50</b>. A Coelba estima <b>35% a mais de consumo</b> na Bahia até o Carnaval, com pico entre 18h e 20h.",
     "fonte": "Fonte: Neoenergia Coelba, Plano Verão 2026/27, via Correio",
     "link": "https://www.correio24horas.com.br/minha-bahia/consumo-de-energia-pode-subir-35-por-causa-do-calor-intenso-do-el-nino-1226",
     "foto": {
@@ -396,11 +547,11 @@
    "a": {
     "tag": "Salário mínimo",
     "big": "R$ 1.743",
-    "sub": "a conta fechou",
+    "sub": "confirmado pelo governo",
     "h": "Inflação de novembro fecha a conta do mínimo de 2027",
-    "p": "A inflação que corrige salários (INPC) somou <b>4,89%</b> em 12 meses até novembro. Com o ganho real de 2,5%, o mínimo vai a <b>R$ 1.743</b> em janeiro, só falta o decreto.",
-    "fonte": "Fonte: IBGE e Ministério do Planejamento, via meutudo",
-    "link": "https://meutudo.com.br/blog/noticias/2026/12/14/novo-salario-de-2027-pode-chegar-a-r-1-743-e-impactar-inss-pis-pasep-e-mei-entenda/",
+    "p": "A inflação que corrige salários (INPC) somou <b>4,89%</b> em 12 meses até novembro. Com o ganho real de 2,5%, o mínimo vai a <b>R$ 1.743</b> em janeiro, valor confirmado pelo governo em 18/12.",
+    "fonte": "Fonte: IBGE e Ministério do Planejamento, via Bahia Notícias",
+    "link": "https://www.bahianoticias.com.br/noticia/324862-governo-confirma-salario-minimo-de-r-1743-para-janeiro-de-2027-decreto-deve-sair-antes-do-natal",
     "foto": {
      "src": "https://images.unsplash.com/photo-1606503825008-909a67e63c3d?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Mão segurando uma carteira de couro"
@@ -439,8 +590,8 @@
     {
      "tipo": "aberto",
      "pergunta": "Esse valor já é oficial?",
-     "texto": "Ainda não. A conta está fechada, mas falta o decreto do presidente. No ano passado, ele saiu em <b>23 de dezembro</b>. Até lá, R$ 1.743 é uma previsão muito provável, não um valor publicado.",
-     "nota": "O mínimo de 2026 foi fixado pelo Decreto 12.797, de 23/12/2025."
+     "texto": "Quase. O Ministério do Planejamento confirmou os R$ 1.743 em 18/12, mas o valor só vale de verdade com o decreto do presidente, previsto para antes do Natal. No ano passado, ele foi assinado em <b>23 de dezembro</b>.",
+     "nota": "Fonte: Ministério do Planejamento, via Bahia Notícias (18/12/2026). O mínimo de 2026 foi fixado pelo Decreto 12.797, de 23/12/2025."
     },
     {
      "tipo": "oportunidade",
@@ -890,12 +1041,13 @@
     "big": "R$ 1.743",
     "sub": "em 2027",
     "h": "Salário mínimo deve ir a R$ 1.743 em janeiro",
-    "p": "São R$ 122 a mais que os R$ 1.621 de hoje. A conta já fechou com a inflação de novembro, mas o valor só vira oficial com o decreto do presidente, que costuma sair no fim de dezembro.",
-    "fonte": "Fonte: IBGE e Ministério do Planejamento, via meutudo",
+    "p": "São R$ 122 a mais que os R$ 1.621 de hoje. O governo confirmou o valor em 18/12, e ele vira oficial com o decreto do presidente, previsto para antes do Natal.",
+    "fonte": "Fonte: IBGE e Ministério do Planejamento, via Bahia Notícias",
     "foto": {
      "src": "https://images.unsplash.com/photo-1776161560681-5f87875e04dd?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Pote de vidro com dinheiro e moedas"
-    }
+    },
+    "link": "https://www.bahianoticias.com.br/noticia/324862-governo-confirma-salario-minimo-de-r-1743-para-janeiro-de-2027-decreto-deve-sair-antes-do-natal"
    },
    "b": {
     "tag": "Juros",
@@ -934,7 +1086,7 @@
   }
  ],
  "destaques": {
-  "noticia": "troca-presente",
+  "noticia": "golpe-natal",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",
@@ -942,6 +1094,24 @@
   }
  },
  "posts": [
+  {
+   "data": "2026-12-19",
+   "formato": "Reel",
+   "link": "https://www.instagram.com/reel/DhI2O5XBZGp/",
+   "capa": "Feira: IPTU com <mark>20% de desconto</mark>",
+   "capa_sub": "Até terça, 29 de dezembro",
+   "titulo": "IPTU de Feira com 20% de desconto até 29/12",
+   "resumo": "Quem paga o IPTU 2026 de Feira de Santana até 29 de dezembro tem 20% de desconto, e quem parcelou pode quitar o que falta. A guia sai no site da Secretaria Municipal da Fazenda, com opção de Pix."
+  },
+  {
+   "data": "2026-12-19",
+   "formato": "Reel",
+   "link": "https://www.instagram.com/reel/DhIlXP0v2jo/",
+   "capa": "Simples Nacional: <mark>a decisão de 2027</mark>",
+   "capa_sub": "O prazo foi até 20 de dezembro",
+   "titulo": "Simples Nacional: o prazo para decidir o imposto de 2027",
+   "resumo": "Até 20 de dezembro, quem pediu para entrar no Simples em 2027 podia cancelar o pedido, e quem escolheu pagar os novos impostos sobre consumo (IBS e CBS) fora da guia no primeiro semestre podia voltar atrás. Quem quis manter as escolhas não precisava fazer nada."
+  },
   {
    "data": "2026-12-18",
    "formato": "Reel",
