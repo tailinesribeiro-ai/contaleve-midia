@@ -11,6 +11,13 @@ if(gu.sub)$('hlGs').textContent=gu.sub;
 $('hlNt').textContent=pc.rotulo;
 {const f=(pc.a&&pc.a.foto)||pc.foto;if(f){const i=$('hlNi');i.src=f.src.replace(/w=\d+&h=\d+/,'w=400&h=220');i.alt=f.alt||''}else $('hlNi').parentNode.remove()}
 {const gc=(G.guias||{}).compra;if(gc){if(gc.titulo)$('gcT').innerHTML=gc.titulo;if(gc.sub)$('gcS').textContent=gc.sub;}}
+
+/* Vagas da semana */
+(()=>{const V=G.vagas;if(!V||!(V.itens||[]).length)return;const fd=d=>{const [y,m,dd]=(d||'').split('-');return dd?`${dd}/${m}`:''};const sec=$('vagas');sec.hidden=false;if(V.intro)$('vgIntro').textContent=V.intro;
+ const it=V.itens.map(v=>`<article class="vg-i gl"><div class="meta"><b>${v.onde}</b><span>${fd(v.data)}</span></div><h3>${v.cargo}</h3><p>${v.resumo}</p>${v.como?`<p class="como">${v.como}</p>`:''}${v.aviso?`<p class="warn">${v.aviso}</p>`:''}<p class="src">${v.link?`<a href="${v.link}" target="_blank" rel="noopener">${v.fonte}</a>`:v.fonte}</p></article>`).join('');
+ const al=V.alerta?`<div class="vg-al"><b>${V.alerta.titulo}</b><p>${V.alerta.texto}</p><small>${V.alerta.link?`<a href="${V.alerta.link}" target="_blank" rel="noopener">${V.alerta.fonte}</a>`:V.alerta.fonte}</small></div>`:'';
+ const wa=V.whatsapp?`<a class="vg-wa" href="https://wa.me/5575998398933?text=${encodeURIComponent(V.whatsapp)}" target="_blank" rel="noopener">Quero receber as vagas no WhatsApp</a>`:'';
+ $('vg').innerHTML=it+al+wa})();
 const P=(G.posts||[]).slice().sort((x,y)=>(y.data||'').localeCompare(x.data||''));
 const fmt=d=>{const [y,m,dd]=d.split('-');return `${dd}/${m}`};
 if(P.length)$('posts').innerHTML=P.map((q,n)=>`<a class="post gl${n>2?' more-p':''}" href="${q.link}" target="_blank" rel="noopener"><span class="cov" aria-hidden="true"><span class="h"><i></i>@contaleve.wt</span><b>${q.capa}</b>${q.capa_sub?`<small>${q.capa_sub}</small>`:''}<span class="n">${q.slides?'01/'+String(q.slides).padStart(2,'0'):''}</span>${q.formato==='Reel'?'<span class="play" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>':''}</span><span><span class="meta">${q.formato||'Post'} · ${fmt(q.data)}</span><h3>${q.titulo}</h3><p>${q.resumo}</p><span class="go">Ver no Instagram →</span></span></a>`).join('');
@@ -55,24 +62,39 @@ const loadImg=src=>new Promise(r=>{if(!src)return r(null);const i=new Image();i.
 async function story(o){const W=1080,H=1920,cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d');
  try{await Promise.all(['600 80px "Space Grotesk"','400 40px Inter','600 40px Inter','italic 60px "Instrument Serif"'].map(f=>document.fonts.load(f)))}catch(_){}
  /* Zona segura de story (Instagram, WhatsApp, TikTok): o topo (até 250px) fica sob a barra de progresso e o nome do perfil,
-    e a base (últimos 340px) fica sob o campo de resposta e onde a pessoa costuma pôr o adesivo de link.
-    Todo texto fica entre SAFE_T e SAFE_B; acima e abaixo, só foto e fundo. */
- const SAFE_T=260,SAFE_B=1560,PH=840;
- x.fillStyle='#fbf6ef';x.fillRect(0,0,W,H);
- const ph=await loadImg(o.f&&o.f.src);
- if(ph){x.drawImage(ph,0,0,W,PH)}else{const g=x.createLinearGradient(0,0,W,PH);g.addColorStop(0,'#ffe2a8');g.addColorStop(1,'#d9e6ff');x.fillStyle=g;x.fillRect(0,0,W,PH)}
- let g=x.createLinearGradient(0,PH-320,0,PH+10);g.addColorStop(0,'rgba(251,246,239,0)');g.addColorStop(1,'#fbf6ef');x.fillStyle=g;x.fillRect(0,PH-320,W,330);
- x.fillStyle='rgba(255,255,255,.92)';rr(x,60,SAFE_T,410,68,34);x.fill();x.fillStyle='#2a1a0e';x.font='600 32px Inter';x.fillText('CONTA LEVE · NEWS',94,SAFE_T+45);
- x.font='600 32px Inter';const tg=(o.h.tag||'').toUpperCase(),tw=x.measureText(tg).width;x.fillStyle='#2a1a0e';rr(x,72,PH-90,tw+60,64,32);x.fill();x.fillStyle='#fff4e2';x.fillText(tg,102,PH-47);
- x.fillStyle='#c0562a';x.font='600 140px "Space Grotesk"';x.fillText(plain(o.h.big||''),68,PH+110);
- x.fillStyle='#6b5546';x.font='400 40px Inter';x.fillText(plain(o.h.sub||''),74,PH+170);
- x.fillStyle='#2a1a0e';x.font='600 62px "Space Grotesk"';let y=PH+262;const tl=wrap(x,plain(o.h.h||''),936).slice(0,3);for(const l of tl){x.fillText(l,72,y);y+=74}
- const q=o.h.story_q||'Você já sabia disso?';x.font='italic 54px "Instrument Serif"';const ql=wrap(x,q,860).slice(0,2);
- const bh=70+ql.length*62,by=Math.min(y-14,SAFE_B-90-bh);
- x.fillStyle='#fff';rr(x,72,by,936,bh,34);x.fill();x.strokeStyle='rgba(42,26,14,.12)';x.lineWidth=3;x.stroke();
- x.fillStyle='#2a1a0e';ql.forEach((l,i)=>x.fillText(l,110,by+82+i*62));
- x.fillStyle='#6b5546';x.font='400 32px Inter';const ft='Explicação completa: ';x.fillText(ft,72,by+bh+62);
- x.fillStyle='#2a1a0e';x.font='600 32px Inter';x.fillText('contalevewt.vercel.app',72+(()=>{x.font='400 32px Inter';const w=x.measureText(ft).width;x.font='600 32px Inter';return w})(),by+bh+62);
+    e a base (últimos 340px) fica sob o campo de resposta e onde a pessoa põe o adesivo de link.
+    Todo texto importante fica entre SAFE_T e SAFE_B. Layout: foto no alto, cartão claro ancorado na base da zona segura,
+    e fundo escuro embaixo (área do adesivo de link). */
+ const SAFE_T=260,SAFE_B=1560,BG='#24170e',CR='#fbf6ef',INK='#2a1a0e',SOFT='#6b5546',ACC='#c0562a';
+ x.fillStyle=BG;x.fillRect(0,0,W,H);
+ const ph=await loadImg(o.f&&o.f.src),PHH=1180;
+ if(ph){const r=Math.max(W/ph.width,PHH/ph.height),dw=ph.width*r,dh=ph.height*r;x.drawImage(ph,(W-dw)/2,(PHH-dh)/2,dw,dh)}
+ else{const g0=x.createLinearGradient(0,0,W,PHH);g0.addColorStop(0,'#e9b27a');g0.addColorStop(1,'#6d8fb8');x.fillStyle=g0;x.fillRect(0,0,W,PHH)}
+ let g=x.createLinearGradient(0,0,0,360);g.addColorStop(0,'rgba(36,23,14,.55)');g.addColorStop(1,'rgba(36,23,14,0)');x.fillStyle=g;x.fillRect(0,0,W,360);
+ g=x.createLinearGradient(0,PHH-420,0,PHH);g.addColorStop(0,'rgba(36,23,14,0)');g.addColorStop(1,BG);x.fillStyle=g;x.fillRect(0,PHH-420,W,422);
+ /* mede o conteúdo do cartão */
+ const PX=72,CX=40,CW=W-2*CX,IW=CW-2*(PX-CX)-8;
+ x.font='600 128px "Space Grotesk"';const big=plain(o.h.big||'');
+ x.font='400 38px Inter';const sl=wrap(x,plain(o.h.sub||''),IW).slice(0,2);
+ x.font='600 58px "Space Grotesk"';const tl=wrap(x,plain(o.h.h||''),IW).slice(0,3);
+ const q=o.h.story_q||'Você já sabia disso?';x.font='italic 52px "Instrument Serif"';const ql=wrap(x,q,IW-70).slice(0,2);
+ const hBig=118,hSub=sl.length*48,hT=tl.length*68,hQ=56+ql.length*60;
+ const CH=56+64+34+hBig+14+hSub+30+hT+34+hQ+30+40+48;
+ const CT=Math.max(SAFE_T+120,SAFE_B-CH);
+ /* selo da marca, no topo da zona segura */
+ x.fillStyle='rgba(251,246,239,.94)';rr(x,CX+8,SAFE_T,400,64,32);x.fill();x.fillStyle=INK;x.font='600 30px Inter';x.fillText('CONTA LEVE · NEWS',CX+40,SAFE_T+43);
+ /* cartão */
+ x.save();x.shadowColor='rgba(0,0,0,.35)';x.shadowBlur=60;x.shadowOffsetY=20;x.fillStyle=CR;rr(x,CX,CT,CW,SAFE_B-CT+40,48);x.fill();x.restore();
+ let y=CT+56;
+ x.font='600 30px Inter';const tg=(o.h.tag||'').toUpperCase(),tw=x.measureText(tg).width;x.fillStyle=INK;rr(x,PX,y,tw+56,60,30);x.fill();x.fillStyle='#fff4e2';x.fillText(tg,PX+28,y+41);
+ y+=64+34+hBig-14;x.fillStyle=ACC;x.font='600 128px "Space Grotesk"';x.fillText(big,PX-4,y);
+ y+=14;x.fillStyle=SOFT;x.font='400 38px Inter';sl.forEach(l=>{y+=48;x.fillText(l,PX,y)});
+ y+=30;x.fillStyle=INK;x.font='600 58px "Space Grotesk"';tl.forEach(l=>{y+=68;x.fillText(l,PX,y-12)});
+ y+=34;x.fillStyle='#fff1e3';rr(x,PX,y,IW,hQ,30);x.fill();x.fillStyle=ACC;rr(x,PX,y,10,hQ,5);x.fill();
+ x.fillStyle=INK;x.font='italic 52px "Instrument Serif"';ql.forEach((l,i)=>x.fillText(l,PX+40,y+70+i*60));
+ y+=hQ+30+40;x.font='400 30px Inter';x.fillStyle=SOFT;const ft='Explicação completa: ';x.fillText(ft,PX,y);const fw=x.measureText(ft).width;x.font='600 30px Inter';x.fillStyle=INK;x.fillText('contalevewt.vercel.app',PX+fw,y);
+ /* base escura: área do adesivo de link e do campo de resposta */
+ x.fillStyle='rgba(251,246,239,.55)';x.font='500 30px Inter';const bt='Conta Leve · Feira de Santana';x.fillText(bt,(W-x.measureText(bt).width)/2,1760);
  return new Promise(r=>cv.toBlob(b=>r(b),'image/png'))}
 async function open(id,k){const o=findH(id,k);if(!o)return;cur=o;blob=null;img.removeAttribute('src');wait.hidden=false;go.disabled=true;shs.hidden=false;
  $('shsWa').href='https://wa.me/?text='+encodeURIComponent(txt(o));

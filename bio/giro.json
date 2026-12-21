@@ -1241,5 +1241,27 @@
    "sub": "Lanches rápidos, naturais e que cabem no bolso para as férias das crianças.",
    "foto": "https://images.unsplash.com/photo-1656414270935-1dbf52b3bbca?w=400&h=400&q=70&auto=format&fit=crop"
   }
+ },
+ "vagas": {
+  "intro": "As vagas que a gente conferiu, em Feira e em home office, sempre com o caminho oficial para se candidatar.",
+  "itens": [
+   {
+    "onde": "Presencial · Feira de Santana",
+    "data": "2026-12-17",
+    "cargo": "243 vagas na Casa do Trabalhador",
+    "resumo": "Tem consultor de vendas (30), pedreiro (15), cozinheiro (15), vendedor interno pelo programa Empregabilidade da Mulher (13), pintor de obras (9), motorista de caminhão com CNH D (8) e empacotador para pessoa com deficiência (4).",
+    "como": "Vá à Casa do Trabalhador, na Rua Desembargador Felinto Bastos, 527A (antiga Rua de Aurora). Lá eles passam os requisitos de cada vaga.",
+    "aviso": "A lista é de 17/12 e muda todo dia. Algumas vagas (cozinheiro, recepcionista e chefias de cozinha e limpeza) são para morar um tempo em São Paulo, com moradia paga pela empresa.",
+    "fonte": "Fonte: Settdec, Prefeitura de Feira de Santana, via Jornal Grande Bahia",
+    "link": "https://jornalgrandebahia.com.br/2026/12/casa-do-trabalhador-oferece-243-vagas-de-emprego-em-feira-de-santana/"
+   }
+  ],
+  "alerta": {
+   "titulo": "Vaga de verdade não cobra nada",
+   "texto": "Não pague taxa de inscrição, exame ou curso para conseguir vaga. E só mande foto de documento ou dados do banco quando tiver certeza de que a empresa existe: confira a vaga no site oficial dela.",
+   "fonte": "Fonte: Febraban, via Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-05/febraban-alerta-para-golpe-do-falso-emprego"
+  },
+  "whatsapp": "Oi! Vim pelo link da bio e quero receber as vagas da semana."
  }
 }

@@ -100,6 +100,7 @@ Escreva como quem explica no café: frases curtas, palavras do dia a dia, no má
 1. Ler a curadoria da muse.ai (aba "Notícias do dia", itens "Pronta para a página") pelo Claude in Chrome. Se o Chrome não estiver disponível, fazer a curadoria pela busca na web com o critério das 3 perguntas, e avisar a Tai.
 2. Olhar o Instagram @contaleve.wt e acrescentar em `posts` os posts e Reels novos de explicação (não o giro de notícias nem posts só de humor), com data, formato (Post ou Reel), capa curta com `<mark>` e resumo de duas frases. Depois, conferir cada número na fonte, montar as conexões novas em giro.json (num, data, foto, extras com dúvidas do leitor, "o que ainda não está claro"), atualizar a faixa e o destaque, e rodar o build.
 3. Subir numa branch `news-AAAA-MM-DD` (nunca direto na main), atualizar a prévia (artefato e54d1f6c-4349-498c-9fe2-e328b8491855) e criar um deploy de prévia na Vercel.
+3b. Vagas da semana: conferir vagas novas em Feira (Casa do Trabalhador/Settdec, empresas da cidade) e home office aberto para quem mora na Bahia, seguindo a seção "Vagas da semana". Tirar as vencidas.
 4. Entregar até 9h30: o que entrou, o que ficou de fora e por quê, o link da prévia, e os roteiros de Reels da Tai e do Wesley (arquivo tools/roteiros/AAAA-MM-DD.md na mesma branch).
 5. Só publicar quando a Tai responder com o ok: juntar a branch na main, deploy de produção, conferir contalevewt.vercel.app e atualizar o artefato "Links Conta Leve" (7a40cae0-5a58-41d8-9604-b6143c5d0eea).
 
@@ -152,3 +153,11 @@ Conteúdo que está bombando no nosso nicho em outros países, para a Tai e o We
 - **Roteiros:** siga a skill `roteirista-reels-conta-leve`.
 - **Pauta para o Guilt (Muse):** o build de produção gera `/pauta.json` com os posts das conexões do dia (título, gancho, legenda com fontes, link de compartilhamento e imagem) e o roteiro do dia. Como produção só é publicada depois do ok da Tai, o arquivo no ar é sempre conteúdo aprovado. O Guilt lê `https://contalevewt.vercel.app/pauta.json` e agenda pelo Muse.
 - **Versão uau (teste):** é uma camada sobre a página oficial, ligada com `?uau=1` (o endereço `/uau/` redireciona). Arquivos em `bio-src/uau/uau.css` e `uau.js`. Usa o campo `perfis` de cada conexão para o "Pra você": negocio, casa, pix, luz, salario, dividas, guardar, familia, carro. Toda conexão nova precisa de `perfis`.
+
+## Vagas da semana (desde 21/12/2026)
+Muita gente pergunta para a Tai e o Wesley sobre emprego. O bloco "Vagas da semana" fica logo depois do Do nosso blog e lê `giro.json > vagas`.
+- **O que entra:** vaga presencial em Feira de Santana e região, ou home office que aceite quem mora na Bahia. Vaga que exige morar em outra cidade (por exemplo, "residir na cidade da vaga") não entra, mesmo sendo home office depois do treinamento.
+- **Fonte:** só com caminho oficial para se candidatar (Casa do Trabalhador/Settdec, SineBahia, site ou página de vagas da própria empresa, Gupy etc.) e com a data em que a vaga foi publicada. Agregador (Glassdoor, Indeed, InfoJobs) serve para achar a vaga, mas confira no site da empresa.
+- **Cada vaga** (`itens`): `onde` (ex.: "Presencial · Feira de Santana", "Home office · Bahia"), `data`, `cargo`, `resumo` (o que é, requisitos, salário quando informado), `como` (onde e como se candidatar, com prazo), `aviso` (o que muda tudo: lista que muda todo dia, vaga em outra cidade, prazo curto), `fonte` e `link`.
+- **Validade:** vaga envelhece rápido. Tire da página a vaga com mais de 7 dias ou com prazo vencido, e diga a data da lista.
+- **Alerta fixo** (`alerta`): vaga de verdade não cobra taxa de inscrição, exame ou curso (Febraban). O botão do WhatsApp (`whatsapp`) abre a conversa pedindo para receber as vagas da semana.
