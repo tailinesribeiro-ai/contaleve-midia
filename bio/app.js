@@ -54,19 +54,25 @@ const rr=(x,a,b,w,h,r)=>{x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);
 const loadImg=src=>new Promise(r=>{if(!src)return r(null);const i=new Image();i.crossOrigin='anonymous';i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src.replace(/\?.*$/,'')+'?w=1080&h=1100&q=80&auto=format&fit=crop'});
 async function story(o){const W=1080,H=1920,cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d');
  try{await Promise.all(['600 80px "Space Grotesk"','400 40px Inter','600 40px Inter','italic 60px "Instrument Serif"'].map(f=>document.fonts.load(f)))}catch(_){}
+ /* Zona segura de story (Instagram, WhatsApp, TikTok): o topo (até 250px) fica sob a barra de progresso e o nome do perfil,
+    e a base (últimos 340px) fica sob o campo de resposta e onde a pessoa costuma pôr o adesivo de link.
+    Todo texto fica entre SAFE_T e SAFE_B; acima e abaixo, só foto e fundo. */
+ const SAFE_T=260,SAFE_B=1560,PH=840;
  x.fillStyle='#fbf6ef';x.fillRect(0,0,W,H);
  const ph=await loadImg(o.f&&o.f.src);
- if(ph){x.drawImage(ph,0,0,W,1100)}else{const g=x.createLinearGradient(0,0,W,1100);g.addColorStop(0,'#ffe2a8');g.addColorStop(1,'#d9e6ff');x.fillStyle=g;x.fillRect(0,0,W,1100)}
- let g=x.createLinearGradient(0,700,0,1110);g.addColorStop(0,'rgba(251,246,239,0)');g.addColorStop(1,'#fbf6ef');x.fillStyle=g;x.fillRect(0,700,W,410);
- x.fillStyle='rgba(255,255,255,.92)';rr(x,60,70,430,76,38);x.fill();x.fillStyle='#2a1a0e';x.font='600 34px Inter';x.fillText('CONTA LEVE · NEWS',96,120);
- x.font='600 34px Inter';const tg=(o.h.tag||'').toUpperCase(),tw=x.measureText(tg).width;x.fillStyle='#2a1a0e';rr(x,72,1010,tw+64,68,34);x.fill();x.fillStyle='#fff4e2';x.fillText(tg,104,1056);
- x.fillStyle='#c0562a';x.font='600 150px "Space Grotesk"';x.fillText(plain(o.h.big||''),68,1250);
- x.fillStyle='#6b5546';x.font='400 42px Inter';x.fillText(plain(o.h.sub||''),74,1312);
- x.fillStyle='#2a1a0e';x.font='600 66px "Space Grotesk"';let y=1420;for(const l of wrap(x,plain(o.h.h||''),936).slice(0,4)){x.fillText(l,72,y);y+=80}
- const q=o.h.story_q||'Você já sabia disso?';const by=Math.max(y+30,1640);x.fillStyle='#fff';rr(x,72,by,936,150,36);x.fill();x.strokeStyle='rgba(42,26,14,.12)';x.lineWidth=3;x.stroke();
- x.fillStyle='#2a1a0e';x.font='italic 60px "Instrument Serif"';x.fillText(q,110,by+95);
- x.fillStyle='#6b5546';x.font='400 34px Inter';x.fillText('A explicação completa está no link 👆',72,by+222);
- x.fillStyle='#2a1a0e';x.font='600 34px Inter';x.fillText('contalevewt.vercel.app',72,by+272);
+ if(ph){x.drawImage(ph,0,0,W,PH)}else{const g=x.createLinearGradient(0,0,W,PH);g.addColorStop(0,'#ffe2a8');g.addColorStop(1,'#d9e6ff');x.fillStyle=g;x.fillRect(0,0,W,PH)}
+ let g=x.createLinearGradient(0,PH-320,0,PH+10);g.addColorStop(0,'rgba(251,246,239,0)');g.addColorStop(1,'#fbf6ef');x.fillStyle=g;x.fillRect(0,PH-320,W,330);
+ x.fillStyle='rgba(255,255,255,.92)';rr(x,60,SAFE_T,410,68,34);x.fill();x.fillStyle='#2a1a0e';x.font='600 32px Inter';x.fillText('CONTA LEVE · NEWS',94,SAFE_T+45);
+ x.font='600 32px Inter';const tg=(o.h.tag||'').toUpperCase(),tw=x.measureText(tg).width;x.fillStyle='#2a1a0e';rr(x,72,PH-90,tw+60,64,32);x.fill();x.fillStyle='#fff4e2';x.fillText(tg,102,PH-47);
+ x.fillStyle='#c0562a';x.font='600 140px "Space Grotesk"';x.fillText(plain(o.h.big||''),68,PH+110);
+ x.fillStyle='#6b5546';x.font='400 40px Inter';x.fillText(plain(o.h.sub||''),74,PH+170);
+ x.fillStyle='#2a1a0e';x.font='600 62px "Space Grotesk"';let y=PH+262;const tl=wrap(x,plain(o.h.h||''),936).slice(0,3);for(const l of tl){x.fillText(l,72,y);y+=74}
+ const q=o.h.story_q||'Você já sabia disso?';x.font='italic 54px "Instrument Serif"';const ql=wrap(x,q,860).slice(0,2);
+ const bh=70+ql.length*62,by=Math.min(y-14,SAFE_B-90-bh);
+ x.fillStyle='#fff';rr(x,72,by,936,bh,34);x.fill();x.strokeStyle='rgba(42,26,14,.12)';x.lineWidth=3;x.stroke();
+ x.fillStyle='#2a1a0e';ql.forEach((l,i)=>x.fillText(l,110,by+82+i*62));
+ x.fillStyle='#6b5546';x.font='400 32px Inter';const ft='Explicação completa: ';x.fillText(ft,72,by+bh+62);
+ x.fillStyle='#2a1a0e';x.font='600 32px Inter';x.fillText('contalevewt.vercel.app',72+(()=>{x.font='400 32px Inter';const w=x.measureText(ft).width;x.font='600 32px Inter';return w})(),by+bh+62);
  return new Promise(r=>cv.toBlob(b=>r(b),'image/png'))}
 async function open(id,k){const o=findH(id,k);if(!o)return;cur=o;blob=null;img.removeAttribute('src');wait.hidden=false;go.disabled=true;shs.hidden=false;
  $('shsWa').href='https://wa.me/?text='+encodeURIComponent(txt(o));

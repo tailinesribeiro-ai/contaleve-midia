@@ -33,7 +33,7 @@
      "src": "https://images.unsplash.com/photo-1647427017067-8f33ccbae493?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Mãos usando uma maquininha de cartão no balcão de uma loja"
     },
-    "story_q": "Você já recebeu um presente que cobrava taxa?",
+    "story_q": "Entregador com presente e maquininha: você pagaria a taxa?",
     "enviar": "A Febraban listou os 5 golpes que mais aparecem no Natal. O do falso presente pega muita gente:"
    },
    "b": {
@@ -48,7 +48,7 @@
      "src": "https://images.unsplash.com/photo-1760349748488-bd2a7ef25ea0?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Mãos digitando uma mensagem no celular"
     },
-    "story_q": "Você confere o Pix no app ou só no comprovante?",
+    "story_q": "Recebeu Pix: você confere no app ou confia no comprovante?",
     "enviar": "Comprovante de Pix com link? A partir de março, nem pode mais. Entenda:"
    },
    "cruza": "As duas notícias falam do mesmo truque: golpe que se disfarça de coisa normal. Um link no comprovante, uma taxa no presente, uma promoção boa demais. O Banco Central está fechando uma porta, mas neste Natal a atenção ainda é nossa.",
@@ -106,7 +106,7 @@
      "src": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Medidor de energia na parede de uma casa"
     },
-    "story_q": "Sua conta de dezembro vai vir maior?",
+    "story_q": "Bandeira verde: você achou que a conta ia cair?",
     "enviar": "Bandeira verde em dezembro não quer dizer conta menor. Entenda:"
    },
    "b": {
@@ -121,7 +121,7 @@
      "src": "https://images.unsplash.com/photo-1733436134041-c0bed1cd888c?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Casa enfeitada com luzes de Natal à noite"
     },
-    "story_q": "Pisca-pisca: a noite toda ou só até a ceia?",
+    "story_q": "Aí em casa o pisca-pisca apaga à meia-noite ou fica até janeiro?",
     "enviar": "Pisca-pisca ligado a noite toda gasta mais que o dobro. Olha a conta:"
    },
    "cruza": "Com a bandeira verde, cada kWh custa o preço normal, sem adicional. Então o que mexe na conta de dezembro é o que fica ligado. E o pisca-pisca é um dos poucos gastos que dá pra cortar sem perder a festa.",
@@ -184,7 +184,7 @@
      "src": "https://images.unsplash.com/photo-1783099779469-5b02ae272c09?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Agenda aberta com caneta sobre a mesa"
     },
-    "story_q": "Você já precisou do Procon?",
+    "story_q": "Procon em recesso: você sabia que o atendimento continua?",
     "enviar": "O Procon de Feira está em recesso até 20/01, mas o atendimento continua. Entenda o que para:"
    },
    "b": {
@@ -199,7 +199,7 @@
      "src": "https://images.unsplash.com/photo-1513980297158-ac7902b06406?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Mãos segurando uma caixa de presente de Natal"
     },
-    "story_q": "Você já precisou trocar presente de Natal?",
+    "story_q": "Presente não serviu: você troca ou fica com ele mesmo assim?",
     "enviar": "Presente que não serviu: a loja é obrigada a trocar? Depende. Olha antes de ir:"
    },
    "cruza": "Natal é dia de abrir presente junto, e janeiro é mês de troca. Justo nessa época, o Procon da cidade segura as audiências até 20 de janeiro. Quanto mais a gente souber dos nossos direitos, menos vai precisar dele.",
@@ -261,7 +261,7 @@
      "src": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Torres de transmissão de energia no fim da tarde"
     },
-    "story_q": "Você sabia que sua conta paga esse encargo?",
+    "story_q": "Sabia que sua conta de luz ajuda a pagar a Tarifa Social?",
     "enviar": "A conta de luz do Nordeste deve subir 0,67% em 2027 por causa de um encargo. Entenda o que é:"
    },
    "b": {
@@ -276,7 +276,7 @@
      "src": "https://images.unsplash.com/photo-1778766017582-44ba4512f532?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Sala de casa com poltronas e um abajur aceso"
     },
-    "story_q": "Conhece alguém que pode ter esse direito?",
+    "story_q": "Conhece uma família que pode ter esse direito?",
     "enviar": "Tem família com direito a 80 kWh de luz de graça por mês e que nem sabe. Vê quem tem direito:"
    },
    "cruza": "Esse encargo da nossa conta banca vários descontos, entre eles a Tarifa Social, e fica um pouco mais caro em 2027. Então vale conferir se a sua família, ou a da sua mãe, da sua avó, não tem esse direito e está pagando à toa.",
@@ -341,7 +341,7 @@
      "src": "https://images.unsplash.com/photo-1737442886747-9fb768b96ed2?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Mão segurando a chave na porta da casa nova"
     },
-    "story_q": "Você já fez vistoria de imóvel?",
+    "story_q": "Casa nova: você faria a vistoria sozinho ou com ajuda?",
     "enviar": "Vai receber a casa nova? Não assine o termo antes de fazer a vistoria. Olha o que conferir:",
     "guia": "vistoria"
    },
@@ -357,7 +357,7 @@
      "src": "https://images.unsplash.com/photo-1603838656896-b8091f534d66?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Prédio em construção com guindaste"
     },
-    "story_q": "Sabia que os juros de obra têm prazo?",
+    "story_q": "Comprou na planta: você ainda paga juros de obra?",
     "enviar": "Ainda pagando juros de obra depois da chave? Pode estar errado. Entenda:",
     "guia": "compra"
    },
@@ -411,7 +411,7 @@
      "src": "https://images.unsplash.com/photo-1511283408945-65a38c055808?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Pessoa usando o celular à noite"
     },
-    "story_q": "Você recebe Pix à noite?",
+    "story_q": "Você vende no fim de semana e recebe por Pix?",
     "enviar": "Pix recebido à noite ou no fim de semana vai ter limite de R$ 7 mil a partir de março. Entenda o que muda:"
    },
    "b": {
@@ -426,7 +426,7 @@
      "src": "https://images.unsplash.com/photo-1522199873717-bc67b1a5e32b?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Passageiro olhando o painel de voos no aeroporto"
     },
-    "story_q": "Já recebeu mensagem assim?",
+    "story_q": "Já recebeu cobrança de \"taxa de embarque\" no WhatsApp?",
     "enviar": "Recebeu cobrança de taxa de embarque no WhatsApp com os dados certos do seu voo? É golpe. Olha isso:"
    },
    "cruza": "As duas notícias falam da mesma coisa: golpe gosta de pressa e de hora em que o banco está fechado. Por isso o BC vai segurar o dinheiro da noite e do fim de semana, e por isso o golpista manda seus dados certinhos, pra você não desconfiar.",
@@ -481,7 +481,7 @@
      "src": "https://images.unsplash.com/photo-1778080129715-45a449f18645?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Medidores de energia na parede de casa"
     },
-    "story_q": "Sua conta de luz sobe no verão?"
+    "story_q": "Aí em casa, verão é ventilador ou ar-condicionado?"
    },
    "b": {
     "tag": "Conta atrasada",
@@ -495,7 +495,7 @@
      "src": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Contas, papéis e calculadora na mesa"
     },
-    "story_q": "Você sabia que dá pra negociar?"
+    "story_q": "Sabia que dá pra tirar até 100% dos encargos da conta atrasada?"
    },
    "cruza": "No verão, a casa inteira pede ventilador, ar e banho, e a conta cresce. Quem já carrega uma conta antiga entra na estação pagando duas: a de agora e a velha. Resolver a velha antes deixa o mês respirar.",
    "dia": "Hoje: entre no site neocoelba.negocieonline.com.br e veja se tem fatura antiga com desconto. Em casa: chuveiro no morno, porta da geladeira fechada e ventilador onde der no lugar do ar.",
@@ -556,7 +556,7 @@
      "src": "https://images.unsplash.com/photo-1606503825008-909a67e63c3d?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Mão segurando uma carteira de couro"
     },
-    "story_q": "Você já fez a conta do seu 2027?"
+    "story_q": "Mínimo de R$ 1.743: muda alguma coisa aí na sua casa?"
    },
    "b": {
     "tag": "MEI",
@@ -570,7 +570,7 @@
      "src": "https://images.unsplash.com/photo-1683313107043-283d0319a11e?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Pagamento com cartão na maquininha de uma loja"
     },
-    "story_q": "Você é MEI? Já sabia disso?"
+    "story_q": "É MEI? Já anotou o valor novo da guia de fevereiro?"
    },
    "cruza": "O mínimo sobe e puxa junto a guia do MEI e o piso do INSS. Pra quem é MEI, são uns R$ 6 a mais por mês, a partir da guia que vence em fevereiro.",
    "dia": "Anote a guia nova no orçamento de fevereiro. A de dezembro, que vence em <b>20 de janeiro</b>, ainda vem com o valor antigo. E pague em dia: guia atrasada tem multa e juros.",
@@ -625,7 +625,7 @@
      "src": "https://images.unsplash.com/photo-1599050751795-6cdaafbc2319?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Celular encostado na maquininha para pagar"
     },
-    "story_q": "Você já tinha ouvido falar disso?"
+    "story_q": "Imposto na hora do pagamento: você já tinha ouvido falar?"
    },
    "b": {
     "tag": "Pix",
@@ -639,7 +639,7 @@
      "src": "https://images.unsplash.com/photo-1517940322679-2b003a168fd2?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Mulher olhando o celular, preocupada"
     },
-    "story_q": "Você sabia que o MED não é garantia?"
+    "story_q": "Caiu em golpe no Pix: você sabia que a devolução não é garantida?"
    },
    "cruza": "Calma: pra você que compra, o split não muda nada em 2027. O que já vale hoje é outra coisa, e pouca gente sabe: Pix não tem botão de desfazer.",
    "dia": "Loja que você conhece? Pix tranquilo. Loja nova, anúncio que apareceu do nada ou compra cara? Vai no cartão de crédito: se der problema, você pode contestar com o banco.",
@@ -713,7 +713,7 @@
      "src": "https://images.unsplash.com/photo-1559499395-e9b0d89c26fa?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Rua com casas coloridas"
     },
-    "story_q": "Já pagou o seu IPTU?"
+    "story_q": "IPTU de Feira: à vista com 20% ou parcelado?"
    },
    "cruza": "Natal é pra estar junto, não pra começar janeiro apertado. E dezembro junta tudo na mesma semana: a ceia, o IPTU com desconto e, logo depois, o IPVA.",
    "dia": "O que deixa a noite especial é quem está na mesa, não o prato mais caro. Um pernil ou um frango bem feito, cada um levando um prato, e a ceia fica farta e leve no bolso. Se o 13º deixou uma folga, quitar o IPTU com 20% até o dia 29 é desconto garantido.",
@@ -751,7 +751,7 @@
      "src": "https://images.unsplash.com/photo-1778080129715-45a449f18645?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Medidores de energia na parede de casa"
     },
-    "story_q": "Você sabe quanto sua casa gasta de luz?"
+    "story_q": "Você sabe quantos kWh sua casa gasta por mês?"
    },
    "b": {
     "tag": "Aneel",
@@ -765,7 +765,7 @@
      "src": "https://images.unsplash.com/photo-1780445392792-556e5609c5ab?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Telhado de casa com painéis solares"
     },
-    "story_q": "Você lê o contrato antes de assinar?"
+    "story_q": "Desconto na luz: você lê o contrato antes de assinar?"
    },
    "cruza": "A Aneel está mexendo em duas pontas da conta de luz. Uma é só para 2028, a outra ainda é proposta, mas o recado é um só: quem entende a própria conta não cai em pegadinha.",
    "dia": "Tem ou vai contratar desconto na luz? Leia o contrato com calma e pergunte: tem prazo de permanência? Como eu saio? Se a regra mudar, o que acontece comigo?",
@@ -805,7 +805,8 @@
     "foto": {
      "src": "https://images.unsplash.com/photo-1606503825008-909a67e63c3d?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Mão segurando uma carteira de couro"
-    }
+    },
+    "story_q": "Abono de 2027: você sabe se tem direito?"
    },
    "b": {
     "tag": "Investimentos",
@@ -818,7 +819,8 @@
     "foto": {
      "src": "https://images.unsplash.com/photo-1633158829875-e5316a358c6f?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Pote de vidro com moedas e uma plantinha"
-    }
+    },
+    "story_q": "LCI e LCA: você sabia que as novas vão pagar imposto?"
    },
    "cruza": "Em 2027 chega dinheiro com data marcada, como o abono, e muda a regra de um investimento muito procurado. Quem vai guardar precisa olhar o rendimento depois do imposto, e não só a taxa anunciada.",
    "dia": "Antes de aplicar, compare o rendimento líquido: LCI e LCA novas com 5% de IR, CDB e Tesouro com a tabela do IR. E a reserva de emergência continua em algo com liquidez diária, para usar quando precisar.",
@@ -860,7 +862,8 @@
     "foto": {
      "src": "https://images.unsplash.com/photo-1761295142589-8dc02f83a514?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Presentes embrulhados perto da árvore de Natal"
-    }
+    },
+    "story_q": "Presente de Natal: à vista ou parcelado?"
    },
    "b": {
     "tag": "Crédito",
@@ -873,7 +876,8 @@
     "foto": {
      "src": "https://images.unsplash.com/photo-1683313107043-283d0319a11e?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Pagamento com cartão na maquininha"
-    }
+    },
+    "story_q": "Você já parcelou presente e se arrependeu depois?"
    },
    "cruza": "Quase metade vai dividir o Natal em parcelas justo quando o atraso nas dívidas está no maior nível da história e o crédito está caro. A parcela de dezembro chega junto com IPVA, material escolar e as contas de janeiro.",
    "dia": "Antes de parcelar, some as parcelas que você já tem e veja quanto sobra em janeiro. Se der, prefira Pix ou à vista e escolha os presentes por faixa de valor. Parcelar sem juros pode ajudar, desde que caiba no mês seguinte.",
@@ -905,7 +909,8 @@
     "foto": {
      "src": "https://images.unsplash.com/photo-1586430156076-4f400aeebef1?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Moedas guardadas num pote"
-    }
+    },
+    "story_q": "13º na conta: pagar o que deve ou guardar?"
    },
    "b": {
     "tag": "IPVA Bahia",
@@ -918,7 +923,8 @@
     "foto": {
      "src": "https://images.unsplash.com/photo-1653565217811-85b41bcd1edb?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Mão segurando a chave do carro"
-    }
+    },
+    "story_q": "IPVA: à vista com 15% ou parcelado?"
    },
    "cruza": "A segunda parcela do 13º tinha que cair até sexta, 18/12, e o IPVA com desconto começa a ser pago logo em 4 de janeiro. Separar agora o valor do IPVA à vista pode valer mais do que parcelar depois, ainda mais com juros altos.",
    "dia": "Com o 13º na conta: liste as contas de janeiro, separe o valor do IPVA com desconto e só depois decida o restante. Janeiro chega tranquilo, sem susto.",
@@ -962,7 +968,8 @@
     "foto": {
      "src": "https://images.unsplash.com/photo-1509017174183-0b7e0278f1ec?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Celular encostado no leitor para pagar"
-    }
+    },
+    "story_q": "Você já mandou Pix pra pessoa errada?"
    },
    "b": {
     "tag": "Golpes",
@@ -975,7 +982,8 @@
     "foto": {
      "src": "https://images.unsplash.com/photo-1744751249852-77d9078175f7?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Celular mostrando um aviso de alerta na tela"
-    }
+    },
+    "story_q": "Já recebeu ligação da \"central do banco\"?"
    },
    "cruza": "Quanto mais Pix circula, mais os golpistas aparecem. Dezembro junta 13º na conta, compras e pressa: o cenário perfeito para a falsa central e o Pix errado.",
    "dia": "Recebeu ligação do “banco”? Desligue e ligue você, de outro telefone, para o número do seu cartão. Caiu um Pix que você não esperava? Devolva só pelo botão “Devolver” do app, nunca para uma chave que a pessoa passar. Se cair num golpe, avise o banco na hora e peça a devolução pelo aplicativo.",
@@ -1010,7 +1018,8 @@
     "foto": {
      "src": "https://images.unsplash.com/photo-1485637701894-09ad422f6de6?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Tomates e verduras nas cestinhas da feira"
-    }
+    },
+    "story_q": "O que mais pesou no seu mercado este mês?"
    },
    "b": {
     "tag": "Natal em casa",
@@ -1023,7 +1032,8 @@
     "foto": {
      "src": "https://images.unsplash.com/photo-1531856396526-a0c8d7bd628b?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Mesa simples com assado e pratos"
-    }
+    },
+    "story_q": "Na sua ceia, cada um leva um prato?"
    },
    "cruza": "A comida ficou mais cara justo no mês da ceia. Com os alimentos em alta, a mesma lista de compras pesa mais no bolso do que pesaria um mês atrás.",
    "dia": "Monte o cardápio antes de ir ao mercado, troque o que disparou de preço por outro ingrediente da estação e divida os pratos com a família. Dá para celebrar bem e ainda guardar fôlego para janeiro.",
@@ -1047,7 +1057,8 @@
      "src": "https://images.unsplash.com/photo-1776161560681-5f87875e04dd?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Pote de vidro com dinheiro e moedas"
     },
-    "link": "https://www.bahianoticias.com.br/noticia/324862-governo-confirma-salario-minimo-de-r-1743-para-janeiro-de-2027-decreto-deve-sair-antes-do-natal"
+    "link": "https://www.bahianoticias.com.br/noticia/324862-governo-confirma-salario-minimo-de-r-1743-para-janeiro-de-2027-decreto-deve-sair-antes-do-natal",
+    "story_q": "Mínimo novo: vai dar pra guardar um pouco?"
    },
    "b": {
     "tag": "Juros",
@@ -1060,7 +1071,8 @@
     "foto": {
      "src": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Contas, papéis e calculadora na mesa"
-    }
+    },
+    "story_q": "Você evita parcelar no cartão?"
    },
    "cruza": "O salário sobe um pouco, mas o crédito continua caro. Se os <b>R$ 122 a mais</b> virarem uma parcela nova com juros altos, o aumento some rapidinho e o poder de compra continua apertado.",
    "dia": "O segredo é <b>proteger o aumento</b>: fugir de dívida cara e fazer esse valor render dentro de casa. E sem contar com juros baixos tão cedo: o mercado só espera os primeiros cortes ao longo de 2027, aos poucos, com a Selic ainda alta no fim do ano.",
