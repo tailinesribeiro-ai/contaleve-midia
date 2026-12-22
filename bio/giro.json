@@ -2,17 +2,175 @@
  "semana": "20 a 26 de dezembro",
  "economia": 0.15,
  "fita": [
+  "Bancos: agência abre só das <b>9h às 11h</b> no dia 24 e fecha no dia 31",
+  "Tarifa Social: prazo para acertar o cadastro vai até <b>30/04/2027</b>",
+  "Conta de casa que vence em 25/12, 31/12 ou 1º/01: paga no <b>dia útil seguinte</b>, sem multa",
   "Golpes de Natal: Febraban lista os <b>5</b> mais comuns",
   "Pisca-pisca 5h por noite em vez de 11h: <b>55%</b> menos consumo",
   "Comprovante do Pix sem propaganda nem link a partir de <b>1º/03/2027</b>",
-  "Troca de presente: compra on-line tem <b>7 dias</b> para desistir",
   "Mínimo de 2027: governo confirma <b>R$ 1.743</b>; decreto previsto antes do Natal",
-  "Conta de luz no Nordeste: encargo deve pesar <b>+0,67%</b> em 2027",
-  "Verão a partir de 21/12: Coelba prevê <b>35% mais consumo</b> até o Carnaval",
   "Feira: IPTU com <b>20% de desconto</b> até 29/12",
   "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02"
  ],
  "conexoes": [
+  {
+   "id": "bancos-fim-de-ano",
+   "rotulo": "Banco no fim de ano × Contas no feriado",
+   "quem": "tailine",
+   "data": "2026-12-22",
+   "num": 19,
+   "pergunta": "Tai, preciso resolver uma coisa no banco antes do Ano Novo. Até quando dá?",
+   "enviar": "Agência abre só das 9h às 11h no dia 24 e fica fechada no dia 31. Conta de luz que vence no feriado dá pra pagar depois sem multa, mas imposto não. Olha o calendário:",
+   "a": {
+    "tag": "Bancos no fim de ano",
+    "big": "30/12",
+    "sub": "último dia normal nas agências",
+    "h": "Agência abre só duas horinhas na véspera de Natal e fecha no dia 31",
+    "p": "Na quinta, 24/12, as agências abrem só das <b>9h às 11h</b>. Depois do Natal, o último dia normal é <b>quarta, 30/12</b>: no dia 31 não tem atendimento, e tudo volta na segunda, 4 de janeiro.",
+    "fonte": "Fonte: Febraban (11/12/2026)",
+    "link": "https://portal.febraban.org.br/noticia/4540/pt-br/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mão digitando no teclado de um caixa eletrônico"
+    },
+    "story_q": "Você ainda vai precisar ir ao banco este ano?",
+    "enviar": "Agência abre só das 9h às 11h no dia 24 e fecha no dia 31. Veja o calendário:"
+   },
+   "b": {
+    "tag": "Contas de fim de ano",
+    "big": "Dia útil",
+    "sub": "seguinte, sem multa, para conta de casa",
+    "h": "Conta de luz que vence no feriado pode esperar. Imposto, não",
+    "p": "Conta de luz, água ou telefone que vence em dia sem expediente bancário (25/12, 31/12 ou 1º/01) pode ser paga no <b>dia útil seguinte</b>, sem multa. Já o <b>imposto</b> que vence nesses dias tem que ser pago antes.",
+    "fonte": "Fonte: Febraban, via O Tempo (12/12/2026)",
+    "link": "https://www.otempo.com.br/economia/2026/12/12/bancos-ficam-abertos-nos-dias-24-e-31-de-dezembro-vesperas-de-natal-e-ano-novo",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1595079676339-1534801ad6cf?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Celular mostrando um código para pagar uma conta"
+    },
+    "story_q": "Tem alguma conta vencendo no feriado?",
+    "enviar": "Conta de luz que vence no feriado pode ser paga depois, sem multa. Imposto, não. Entenda:"
+   },
+   "cruza": "Agência fechada não muda só o dia de ir ao banco: muda o dia de pagar. A conta de casa pode esperar o dia útil seguinte, mas o imposto não espera. E o Pix e o app do banco seguem funcionando todos os dias.",
+   "dia": "Precisa sacar ou falar com o gerente? Vá até quarta, 30/12 (no dia 24, só das 9h às 11h). Conta de luz, água ou telefone que vence em 25/12, 31/12 ou 1º/01 pode ser paga no dia útil seguinte sem multa; imposto, não: pague antes.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Minha conta de luz vence no dia 31. E agora?",
+     "texto": "Pode pagar na segunda, <b>4 de janeiro</b>, sem juros nem multa. Vale para contas de consumo, como luz, água e telefone, que vencem em dia sem expediente bancário.",
+     "nota": "Fonte: Febraban, via O Tempo (12/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E imposto que vence no feriado?",
+     "texto": "Esse não espera: se vencer em dia sem expediente bancário, <b>pague antes</b> para não ter juros e multa. O IPTU de Feira com 20% de desconto, por exemplo, vai até terça, 29/12, que é dia útil.",
+     "nota": "Fonte: Febraban (11/12/2026); Prefeitura de Feira de Santana."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "TED e transferência funcionam?",
+     "texto": "Nos dias 25/12, 31/12 e 1º/01 não tem compensação bancária, então a <b>TED não cai</b>. O Pix cai na hora, todos os dias, e o app do banco funciona normalmente.",
+     "nota": "Fonte: Febraban (11/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "O limite do Pix à noite já vale no Réveillon?",
+     "texto": "Ainda não. O limite de R$ 7 mil para o que você recebe à noite, no fim de semana e no feriado só começa em <b>1º de março de 2027</b>. Neste fim de ano, valem os limites que já estão no seu app.",
+     "nota": "Fonte: Banco Central (Resolução BCB 639), via Times Brasil. Veja a conexão nº 12."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: com a agência fechada, fica mais difícil conferir uma ligação ou mensagem do \"banco\". Nenhum banco pede senha, código ou Pix para \"proteger\" a sua conta. Na dúvida, desligue e ligue você mesmo, de outro telefone, para o número que está atrás do cartão.",
+     "nota": "Fonte: Febraban, via Jornal do Brasil (11/12/2026). Veja também a conexão nº 3, Pix × Golpes."
+    }
+   ],
+   "perfis": [
+    "pix",
+    "casa",
+    "familia",
+    "negocio"
+   ]
+  },
+  {
+   "id": "tarifa-social-prazo",
+   "rotulo": "Tarifa Social × Bahia",
+   "quem": "wesley",
+   "data": "2026-12-22",
+   "num": 18,
+   "cta": true,
+   "pergunta": "Wesley, ouvi que muita família ia perder o desconto da luz em janeiro. É verdade?",
+   "enviar": "Quem tem pendência na Tarifa Social ganhou até 30 de abril para não perder o desconto na luz. Na Bahia, são cerca de 305 mil famílias. Vê se é o caso da sua ou de alguém que você ama:",
+   "a": {
+    "tag": "Tarifa Social",
+    "big": "30/04",
+    "sub": "novo prazo para acertar o cadastro",
+    "h": "Quem tem pendência na Tarifa Social ganhou até 30 de abril",
+    "p": "A Aneel adiou de 31 de dezembro para <b>30 de abril de 2027</b> o prazo para acertar o cadastro no CadÚnico (o cadastro dos programas sociais) e na conta de luz. Sem isso, cerca de <b>2,7 milhões de famílias</b> no país perderiam o desconto já na conta de janeiro.",
+    "fonte": "Fonte: Aneel, via SBT News e Agência Brasil (dez/2026)",
+    "link": "https://sbtnews.sbt.com.br/noticia/economia/conta-de-luz-2-7-milhoes-ganham-prazo-para-desconto",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1758522487431-59d9a990dd5f?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mulher lendo uma carta na mesa da cozinha"
+    },
+    "story_q": "Na sua casa, a conta de luz está no nome de quem?",
+    "enviar": "A Aneel deu até 30 de abril para quem tem pendência na Tarifa Social. Veja se é o seu caso:"
+   },
+   "b": {
+    "tag": "Bahia",
+    "big": "305 mil",
+    "sub": "famílias com pendência no estado",
+    "h": "Na Bahia, eram cerca de 305 mil famílias com pendência em novembro",
+    "p": "Em novembro, as distribuidoras apontaram cerca de <b>304,9 mil famílias</b> baianas com pendência na Tarifa Social. O que se confere: se a conta está no nome de <b>alguém da família</b> do CadÚnico e se a cidade é a mesma do cadastro.",
+    "fonte": "Fonte: Abradee, via A Tarde (10/11/2026)",
+    "link": "https://atarde.com.br/bahia/conta-de-luz-pode-ficar-mais-cara-para-304-mil-familias-baianas-1409047",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1637119106020-dd3255d5fa6d?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Vista do alto de um bairro com muitas casas"
+    },
+    "story_q": "Conhece alguém que recebe a Tarifa Social?",
+    "enviar": "Na Bahia, cerca de 305 mil famílias podem perder o desconto na luz se não acertarem o cadastro. Repassa:"
+   },
+   "cruza": "O prazo maior vale para todo mundo, inclusive para essas famílias da Bahia. A gente ganhou tempo, não o desconto garantido: quem não acertar até 30 de abril pode ficar sem ele. E muitas vezes é a conta da mãe ou da avó que ainda está no nome de quem já não mora lá.",
+   "dia": "Pegue a conta de luz e veja em nome de quem está. Se não for de alguém da família do CadÚnico, peça a troca de titularidade à Coelba. Endereço ou cidade desatualizados no cadastro? Atualize no CRAS (o posto de assistência social da Prefeitura) do seu bairro, sem deixar para abril.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Vou perder o desconto em janeiro?",
+     "texto": "Não por causa do cadastro. Quem tem pendência segue com o desconto até o prazo de <b>30 de abril de 2027</b>. De janeiro a abril, a distribuidora tem que avisar todo mês, e o aviso pode vir na própria conta de luz.",
+     "nota": "Fonte: Aneel, via SBT News."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "O que precisa estar certo?",
+     "texto": "Duas coisas. A conta tem que estar no nome de <b>alguém da família</b> inscrita no CadÚnico ou que recebe o BPC (benefício para idosos e pessoas com deficiência). E a <b>cidade do cadastro</b> tem que ser a mesma da casa.",
+     "nota": "Regra definida pela Aneel em dezembro de 2025. Fonte: Aneel, via SBT News e Agência Brasil."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Quanto vale esse desconto?",
+     "texto": "Para quem tem direito à gratuidade, os primeiros <b>80 kWh do mês</b> são de graça. É o desconto que a gente explicou na conexão nº 14.",
+     "nota": "Fonte: Lei 15.235/2025 e Aneel."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: golpe. Desconfie de mensagem que cobra taxa para \"manter\" a Tarifa Social. A troca de titularidade se pede nos canais oficiais da Coelba, e o CadÚnico se atualiza no CRAS.",
+     "nota": "Canais indicados pela Aneel: a distribuidora (titularidade) e o CRAS (CadÚnico), via Agência Brasil."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "E quem não acertar até abril?",
+     "texto": "A Aneel abriu uma consulta pública, até 29 de janeiro, com uma proposta: suspender o desconto de maio a julho de 2027 para quem não regularizar, e recalcular as contas se a família acertar a tempo de o desconto voltar na conta de agosto. É proposta, ainda não é regra.",
+     "nota": "Fonte: Aneel, via SBT News."
+    }
+   ],
+   "perfis": [
+    "luz",
+    "casa",
+    "familia"
+   ]
+  },
   {
    "id": "golpe-natal",
    "rotulo": "Golpes de Natal × Comprovante do Pix",
@@ -468,13 +626,13 @@
    "num": 11,
    "cta": true,
    "pergunta": "Wesley, o calor chegou e tenho conta de luz atrasada. Por onde eu começo?",
-   "enviar": "Verão a partir de 21/12 e a Coelba espera 35% mais consumo na Bahia. Tem conta de luz atrasada há mais de um ano? Dá pra tirar até 100% dos encargos:",
+   "enviar": "O verão começou em 21/12, e a Coelba espera 35% mais consumo na Bahia. Tem conta de luz atrasada há mais de um ano? Dá pra tirar até 100% dos encargos:",
    "a": {
     "tag": "Verão na Bahia",
     "big": "+35%",
     "sub": "de consumo previsto",
     "h": "Verão na Bahia: a conta de luz sente",
-    "p": "Verão a partir de <b>21/12, às 17h50</b>. A Coelba estima <b>35% a mais de consumo</b> na Bahia até o Carnaval, com pico entre 18h e 20h.",
+    "p": "O verão começou em <b>21/12, às 17h50</b>. A Coelba estima <b>35% a mais de consumo</b> na Bahia até o Carnaval, com pico entre 18h e 20h.",
     "fonte": "Fonte: Neoenergia Coelba, Plano Verão 2026/27, via Correio",
     "link": "https://www.correio24horas.com.br/minha-bahia/consumo-de-energia-pode-subir-35-por-causa-do-calor-intenso-do-el-nino-1226",
     "foto": {
@@ -1086,7 +1244,7 @@
   }
  ],
  "destaques": {
-  "noticia": "golpe-natal",
+  "noticia": "bancos-fim-de-ano",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",
