@@ -2,17 +2,174 @@
  "semana": "20 a 26 de dezembro",
  "economia": 0.15,
  "fita": [
+  "Prévia da inflação: 2026 fecha em <b>5,08%</b>, acima do teto da meta",
+  "Baixa renda no CadÚnico: <b>100%</b> da CBS da conta de luz de volta a partir de 2027",
   "Bancos: agência abre só das <b>9h às 11h</b> no dia 24 e fecha no dia 31",
   "Tarifa Social: prazo para acertar o cadastro vai até <b>30/04/2027</b>",
   "Conta de casa que vence em 25/12, 31/12 ou 1º/01: paga no <b>dia útil seguinte</b>, sem multa",
   "Golpes de Natal: Febraban lista os <b>5</b> mais comuns",
-  "Pisca-pisca 5h por noite em vez de 11h: <b>55%</b> menos consumo",
-  "Comprovante do Pix sem propaganda nem link a partir de <b>1º/03/2027</b>",
   "Mínimo de 2027: governo confirma <b>R$ 1.743</b>; decreto previsto antes do Natal",
   "Feira: IPTU com <b>20% de desconto</b> até 29/12",
   "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02"
  ],
  "conexoes": [
+  {
+   "id": "inflacao-2026",
+   "rotulo": "Prévia da inflação × Dinheiro guardado",
+   "quem": "tailine",
+   "data": "2026-12-23",
+   "num": 21,
+   "pergunta": "Tai, a inflação passou do teto. O meu dinheiro guardado está perdendo valor?",
+   "enviar": "A prévia da inflação de 2026 deu 5,08%, acima do teto da meta. Dinheiro parado na conta perde valor, mas hoje, com o juro alto, a renda fixa rende mais que isso. Olha a conta:",
+   "a": {
+    "tag": "Inflação",
+    "big": "5,08%",
+    "sub": "prévia da inflação de 2026",
+    "h": "Prévia da inflação fecha 2026 acima do teto da meta",
+    "p": "O IPCA-15, a prévia da inflação oficial, subiu <b>0,67% em dezembro</b>, puxado pela comida, pelas passagens de avião e pela conta de luz. Em 2026, somou <b>5,08%</b>, acima do teto da meta, que é 4,5%.",
+    "fonte": "Fonte: IBGE, via SBT News e Money Times (23/12/2026)",
+    "link": "https://sbtnews.sbt.com.br/noticia/economia/previa-da-inflacao-acelera-em-dezembro-e-fecha-2026-em-5-08",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1601598851547-4302969d0614?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Carrinho de compras no corredor de um supermercado"
+    },
+    "story_q": "No seu mercado, o que mais subiu este ano?",
+    "enviar": "A prévia da inflação de 2026 deu 5,08%, acima do teto. Veja o que isso faz com o seu dinheiro:"
+   },
+   "b": {
+    "tag": "Dinheiro guardado",
+    "big": "R$ 834",
+    "sub": "é quanto R$ 10 mil rendem em 12 meses na poupança",
+    "h": "Com juro alto, dinheiro guardado ganha da inflação. Parado na conta, não",
+    "p": "Com a Selic (a taxa básica de juros) em 13,75%, R$ 10 mil na poupança rendem cerca de <b>R$ 834 em 12 meses</b>. Num CDB que paga 100% do CDI (a taxa que guia a renda fixa) ou no Tesouro Selic, seriam uns <b>R$ 1.126</b>, já descontado o imposto.",
+    "fonte": "Fonte: simulação da Exame com dados do Banco Central (09/12/2026). Conteúdo educativo, não é recomendação de investimento.",
+    "link": "https://exame.com/invest/minhas-financas/quanto-rendem-r-10-mil-com-a-selic-em-1375-simulacao-compara-cdb-lca-e-poupanca/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Calculadora sobre a mesa ao lado de um notebook"
+    },
+    "story_q": "Seu dinheiro guardado está rendendo ou parado?",
+    "enviar": "Inflação de 5% e poupança rendendo uns 8%: dinheiro parado na conta perde valor. Entenda:"
+   },
+   "cruza": "Inflação é o preço das coisas subindo. Com 5% em um ano, os mesmos R$ 100 compram uns R$ 95 de mercadoria. Mas o mesmo juro alto que deixa o crédito caro faz o dinheiro guardado render mais que a inflação.",
+   "dia": "Tem dinheiro da reserva parado na conta corrente? Antes de janeiro chegar com IPVA e material escolar, leve para uma aplicação com resgate no mesmo dia que renda pelo menos 100% do CDI, a taxa de referência da renda fixa. Se tiver dívida no cartão ou no cheque especial, quite primeiro: eles cobram muito mais do que qualquer aplicação paga.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "O que é esse IPCA-15? Não é a inflação oficial?",
+     "texto": "É a prévia. O IBGE pesquisa os preços de meados de um mês a meados do outro. O número oficial do ano, o IPCA, sai em janeiro.",
+     "nota": "Fonte: IBGE."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Meu salário vai subir com isso?",
+     "texto": "Quem ganha o mínimo deve passar a <b>R$ 1.743</b> em janeiro: o governo confirmou o valor, e falta o decreto, previsto para antes do Natal. Quem recebe acima do mínimo pelo INSS tem reajuste pela inflação que corrige salários (INPC) do ano todo, que só sai em janeiro. Os outros salários dependem do acordo de cada categoria.",
+     "nota": "Fonte: Governo Federal, via Bahia Notícias (18/12/2026)."
+    },
+    {
+     "tipo": "oportunidade",
+     "pergunta": "E tem alguma oportunidade nisso?",
+     "texto": "Tem um prazo: LCI e LCA emitidas e pagas até <b>31 de dezembro</b> continuam sem imposto de renda até o vencimento (explicamos na conexão nº 6). Como o dia 31 não tem expediente bancário, confirme com o seu banco até quarta, 30/12.",
+     "nota": "Conteúdo educativo, não é recomendação de investimento. Fonte: Lei 15.588/2026; Febraban."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: inflação alta é prato cheio para promessa de rendimento garantido. Se a oferta paga muito mais que a renda fixa e jura que não tem risco, desconfie.",
+     "nota": "Conteúdo educativo, não é recomendação de investimento."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "E quando os juros vão cair?",
+     "texto": "Ninguém sabe a data. Na pesquisa do Banco Central com o mercado, a previsão é a Selic em <b>12,75% no fim de 2027</b>, só um ponto abaixo de hoje, com inflação de 5,38% no ano que vem. É previsão, não promessa.",
+     "nota": "Fonte: Boletim Focus do Banco Central (21/12/2026), via Central do Varejo."
+    }
+   ],
+   "perfis": [
+    "guardar",
+    "salario",
+    "casa"
+   ]
+  },
+  {
+   "id": "cbs-luz",
+   "rotulo": "CBS na conta de luz × Cashback",
+   "quem": "wesley",
+   "data": "2026-12-23",
+   "num": 20,
+   "cta": true,
+   "pergunta": "Wesley, vi que vem imposto novo na conta de luz em janeiro. Vai ficar mais cara?",
+   "enviar": "Em janeiro, a conta de luz troca de imposto. E família de baixa renda do CadÚnico vai ter esse imposto de volta, sem cadastro. Vê se é o caso de alguém da sua família:",
+   "a": {
+    "tag": "Reforma tributária",
+    "big": "1º/01",
+    "sub": "a conta de luz troca de imposto",
+    "h": "Em janeiro, PIS e Cofins saem da conta de luz e entra a CBS",
+    "p": "A partir de <b>1º de janeiro de 2027</b>, a CBS, o novo imposto federal sobre o consumo, entra no lugar do PIS e da Cofins, também na conta de luz. A Receita diz que é falso que tudo vai ficar 10,5% mais caro: a CBS <b>troca</b> impostos antigos, não se soma a eles.",
+    "fonte": "Fonte: Receita Federal, cartilha da CBS, via Ministério da Fazenda (dez/2026)",
+    "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1758523418784-efd368723c42?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Homem lendo uma conta na mesa da cozinha, com uma xícara de café"
+    },
+    "story_q": "Você já olhou os impostos que vêm na sua conta de luz?",
+    "enviar": "Em janeiro, a conta de luz troca de imposto. Não é tudo 10,5% mais caro. Entenda:"
+   },
+   "b": {
+    "tag": "Cashback",
+    "big": "100%",
+    "sub": "da CBS da conta de luz de volta, para quem tem direito",
+    "h": "Família de baixa renda do CadÚnico vai ter o imposto da conta de volta",
+    "p": "Famílias do CadÚnico (o cadastro dos programas sociais) com renda de até <b>meio salário mínimo por pessoa</b> vão ter de volta 100% da CBS das contas de luz, água, gás e celular. É automático, sem cadastro, vale para as contas a partir de <b>janeiro de 2027</b>, e a data da primeira devolução ainda não está fechada.",
+    "fonte": "Fonte: Ministério da Fazenda e Receita Federal (dez/2026)",
+    "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1758691031730-640885ad19e5?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Casal de idosos conferindo papéis em casa"
+    },
+    "story_q": "Você conhece alguém do CadÚnico que paga conta de luz?",
+    "enviar": "Família de baixa renda do CadÚnico vai ter o imposto da conta de luz de volta, sem cadastro. Repassa pra quem precisa:"
+   },
+   "cruza": "É a mesma conta de luz: em janeiro saem o PIS e a Cofins e entra a CBS, e para as famílias de baixa renda esse imposto volta para o bolso. É o mesmo CadÚnico da Tarifa Social (conexão nº 18): cadastro em dia agora vale duas vezes.",
+   "dia": "Confira no CRAS se o CadÚnico da sua família está atualizado, e veja se o CPF do responsável está regular na Receita. Em janeiro, olhe a fatura e guarde as contas de janeiro a março. Para receber a devolução, ninguém precisa pagar nem preencher nada.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Então a minha conta vai ficar mais cara em janeiro?",
+     "texto": "Não dá para cravar um número para cada casa. A CBS entra no lugar do PIS e da Cofins, e a Aneel aprovou em dezembro regras para tirar da tarifa os impostos que deixam de existir. O ICMS, que é o imposto do estado, continua na conta.",
+     "nota": "Fonte: Receita Federal; Aneel, Resoluções 1.181 e 1.182, publicadas em 02/12/2026, via eixos; Lei Complementar 214/2025."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Preciso me cadastrar em algum lugar?",
+     "texto": "Não. A inclusão é automática para quem está no CadÚnico com renda de até meio salário mínimo por pessoa e CPF regular. Nas compras do dia a dia também tem devolução (20% da CBS), mas aí precisa pedir nota com o CPF de alguém da família.",
+     "nota": "Fonte: Receita Federal, cartilha da CBS."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Como o dinheiro volta?",
+     "texto": "Em regra, como desconto na própria conta de luz, água, gás ou celular. Se a empresa ainda não conseguir dar o desconto, a família recebe por depósito. Quando a primeira devolução chega ainda não está fechado: veja abaixo.",
+     "nota": "Fonte: Ministério da Fazenda (18/12/2026)."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: golpe. Mensagem pedindo para você se cadastrar num link para receber o cashback é falsa, porque não existe cadastro nem taxa. A Receita avisa que criminosos usam esse assunto para roubar dados.",
+     "nota": "Fonte: Receita Federal, cartilha da CBS."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Os textos oficiais ainda não batem. A cartilha da Receita fala em desconto já nas faturas de janeiro, com limite de R$ 37 por conta; a notícia do Ministério da Fazenda de 18/12 fala na primeira devolução em abril. E ninguém disse ainda quanto a conta de cada casa vai mudar.",
+     "nota": "Fonte: Receita Federal, cartilha da CBS (atualizada em 16/12/2026); Ministério da Fazenda (18/12/2026)."
+    }
+   ],
+   "perfis": [
+    "luz",
+    "casa",
+    "familia"
+   ]
+  },
   {
    "id": "bancos-fim-de-ano",
    "rotulo": "Banco no fim de ano × Contas no feriado",
@@ -1244,7 +1401,7 @@
   }
  ],
  "destaques": {
-  "noticia": "bancos-fim-de-ano",
+  "noticia": "cbs-luz",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",
@@ -1252,6 +1409,15 @@
   }
  },
  "posts": [
+  {
+   "data": "2026-12-22",
+   "formato": "Reel",
+   "link": "https://www.instagram.com/reel/DhQDu1jB1Go/",
+   "capa": "R$ 50 mil em 2027 <mark>com uma tabelinha?</mark>",
+   "capa_sub": "A gente conferiu se a conta fecha",
+   "titulo": "Desafio dos R$ 50 mil em 2027: a conta fecha?",
+   "resumo": "A tabelinha de 190 depósitos soma mesmo R$ 50 mil, mas pede guardar R$ 4.167 por mês, mais de dois salários mínimos. Se não sobra tudo isso, a mesma tabela em 2 anos (R$ 2.083 por mês) ou em 4 anos (uns R$ 1.042) cabe melhor no mês."
+  },
   {
    "data": "2026-12-19",
    "formato": "Reel",

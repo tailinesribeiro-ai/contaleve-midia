@@ -1,36 +1,36 @@
 {
- "data": "2026-12-22",
+ "data": "2026-12-23",
  "para": "Guilt (Muse): posts prontos para agendar",
  "status": "aprovado pela Tai: este arquivo só muda quando a Tai aprova a publicação do site",
  "itens": [
   {
-   "id": "bancos-fim-de-ano",
-   "num": 19,
+   "id": "inflacao-2026",
+   "num": 21,
    "quem": "Tai",
-   "titulo": "Banco no fim de ano × Contas no feriado",
-   "gancho": "Agência abre só das 9h às 11h no dia 24 e fica fechada no dia 31. Conta de luz que vence no feriado dá pra pagar depois sem multa, mas imposto não. Olha o calendário:",
-   "link": "https://contalevewt.vercel.app/n/bancos-fim-de-ano/",
-   "imagem": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?w=1080&h=1350&q=70&auto=format&fit=crop",
+   "titulo": "Prévia da inflação × Dinheiro guardado",
+   "gancho": "A prévia da inflação de 2026 deu 5,08%, acima do teto da meta. Dinheiro parado na conta perde valor, mas hoje, com o juro alto, a renda fixa rende mais que isso. Olha a conta:",
+   "link": "https://contalevewt.vercel.app/n/inflacao-2026/",
+   "imagem": "https://images.unsplash.com/photo-1601598851547-4302969d0614?w=1080&h=1350&q=70&auto=format&fit=crop",
    "fontes": [
-    "Febraban (11/12/2026)",
-    "Febraban, via O Tempo (12/12/2026)"
+    "IBGE, via SBT News e Money Times (23/12/2026)",
+    "simulação da Exame com dados do Banco Central (09/12/2026). Conteúdo educativo, não é recomendação de investimento."
    ],
-   "legenda": "Agência abre só das 9h às 11h no dia 24 e fica fechada no dia 31. Conta de luz que vence no feriado dá pra pagar depois sem multa, mas imposto não. Olha o calendário:\n\nPrecisa sacar ou falar com o gerente? Vá até quarta, 30/12 (no dia 24, só das 9h às 11h). Conta de luz, água ou telefone que vence em 25/12, 31/12 ou 1º/01 pode ser paga no dia útil seguinte sem multa; imposto, não: pague antes.\n\nTudo explicado no link da bio.\n\nFontes: Febraban (11/12/2026); Febraban, via O Tempo (12/12/2026)\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
+   "legenda": "A prévia da inflação de 2026 deu 5,08%, acima do teto da meta. Dinheiro parado na conta perde valor, mas hoje, com o juro alto, a renda fixa rende mais que isso. Olha a conta:\n\nTem dinheiro da reserva parado na conta corrente? Antes de janeiro chegar com IPVA e material escolar, leve para uma aplicação com resgate no mesmo dia que renda pelo menos 100% do CDI, a taxa de referência da renda fixa. Se tiver dívida no cartão ou no cheque especial, quite primeiro: eles cobram muito mais do que qualquer aplicação paga.\n\nTudo explicado no link da bio.\n\nFontes: IBGE, via SBT News e Money Times (23/12/2026); simulação da Exame com dados do Banco Central (09/12/2026). Conteúdo educativo, não é recomendação de investimento.\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
   },
   {
-   "id": "tarifa-social-prazo",
-   "num": 18,
+   "id": "cbs-luz",
+   "num": 20,
    "quem": "Wesley",
-   "titulo": "Tarifa Social × Bahia",
-   "gancho": "Quem tem pendência na Tarifa Social ganhou até 30 de abril para não perder o desconto na luz. Na Bahia, são cerca de 305 mil famílias. Vê se é o caso da sua ou de alguém que você ama:",
-   "link": "https://contalevewt.vercel.app/n/tarifa-social-prazo/",
-   "imagem": "https://images.unsplash.com/photo-1758522487431-59d9a990dd5f?w=1080&h=1350&q=70&auto=format&fit=crop",
+   "titulo": "CBS na conta de luz × Cashback",
+   "gancho": "Em janeiro, a conta de luz troca de imposto. E família de baixa renda do CadÚnico vai ter esse imposto de volta, sem cadastro. Vê se é o caso de alguém da sua família:",
+   "link": "https://contalevewt.vercel.app/n/cbs-luz/",
+   "imagem": "https://images.unsplash.com/photo-1758523418784-efd368723c42?w=1080&h=1350&q=70&auto=format&fit=crop",
    "fontes": [
-    "Aneel, via SBT News e Agência Brasil (dez/2026)",
-    "Abradee, via A Tarde (10/11/2026)"
+    "Receita Federal, cartilha da CBS, via Ministério da Fazenda (dez/2026)",
+    "Ministério da Fazenda e Receita Federal (dez/2026)"
    ],
-   "legenda": "Quem tem pendência na Tarifa Social ganhou até 30 de abril para não perder o desconto na luz. Na Bahia, são cerca de 305 mil famílias. Vê se é o caso da sua ou de alguém que você ama:\n\nPegue a conta de luz e veja em nome de quem está. Se não for de alguém da família do CadÚnico, peça a troca de titularidade à Coelba. Endereço ou cidade desatualizados no cadastro? Atualize no CRAS (o posto de assistência social da Prefeitura) do seu bairro, sem deixar para abril.\n\nTudo explicado no link da bio.\n\nFontes: Aneel, via SBT News e Agência Brasil (dez/2026); Abradee, via A Tarde (10/11/2026)\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
+   "legenda": "Em janeiro, a conta de luz troca de imposto. E família de baixa renda do CadÚnico vai ter esse imposto de volta, sem cadastro. Vê se é o caso de alguém da sua família:\n\nConfira no CRAS se o CadÚnico da sua família está atualizado, e veja se o CPF do responsável está regular na Receita. Em janeiro, olhe a fatura e guarde as contas de janeiro a março. Para receber a devolução, ninguém precisa pagar nem preencher nada.\n\nTudo explicado no link da bio.\n\nFontes: Receita Federal, cartilha da CBS, via Ministério da Fazenda (dez/2026); Ministério da Fazenda e Receita Federal (dez/2026)\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
   }
  ],
- "roteiros": ""
+ "roteiros": "# Roteiros de Reels · quarta, 23/12/2026\n\nGravação: tela do celular rolando contalevewt.vercel.app, com quem fala no cantinho. 30 segundos cada.\n\n---\n\n## Tai · \"E o seu dinheiro, passou da inflação?\"\n\nGrava: Tai, na frente da tela, de preferência na cozinha, com a lista do mercado na mão.\n\n| Tempo | Na tela (rolagem) | Fala | Texto de tela |\n|---|---|---|---|\n| 0–4s | Topo da página, faixa do News passando (\"Prévia da inflação: 2026 fecha em 5,08%\"). Parar 3s. | \"A inflação passou do teto. E o seu dinheiro, passou da inflação?\" | A inflação passou do teto 📈 |\n| 4–10s | Conexão nº 21 \"Prévia da inflação × Dinheiro guardado\", card A (5,08%). Parar 6s. | \"A prévia de 2026 deu cinco vírgula zero oito por cento. Comida, passagem e luz puxaram.\" | Prévia 2026: 5,08% · teto: 4,5% |\n| 10–15s | Mesma conexão, card B (R$ 834). Parar 5s. | \"Dez mil na poupança rendem uns oitocentos e trinta e quatro reais num ano. Parado na conta, nada.\" | R$ 10 mil na poupança: ~R$ 834 em 12 meses |\n| 15–21s | Mesma conexão, tocar no extra \"E tem alguma oportunidade nisso?\". Parar 5s na resposta. | \"LCI e LCA emitidas até 31 seguem sem imposto. Resolve até quarta, dia 30.\" | LCI e LCA sem IR: resolva até 30/12 |\n| 21–26s | Mesma conexão, bloco \"No seu dia a dia\". Parar 5s. | \"Mas antes, quita o cartão. Esse juro engole qualquer rendimento.\" | Dívida cara primeiro 💳 |\n| 26–30s | Botão \"Enviar\" da conexão nº 21. Parar 3s. | \"Tá no link da bio. Manda pra quem guarda dinheiro no colchão.\" | Link na bio 🔗 |\n\nFala total: 82 palavras.\n\n**Legenda (Tai)**\n\nA inflação passou do teto. E o seu dinheiro guardado, acompanhou? 🤔\n\n📈 A prévia da inflação (IPCA-15) fechou 2026 em 5,08%, acima do teto da meta, que é 4,5%. Comida, passagens de avião e conta de luz puxaram\n🏦 Com a Selic em 13,75%, R$ 10 mil na poupança rendem cerca de R$ 834 em 12 meses. Num CDB que paga 100% do CDI ou no Tesouro Selic, seriam uns R$ 1.126, já descontado o imposto\n⏳ LCI e LCA emitidas e pagas até 31/12 continuam sem imposto de renda até o vencimento. Como o dia 31 não tem expediente bancário, confirme com o seu banco até quarta, 30/12\n💳 Tem dívida no cartão ou no cheque especial? Quite primeiro: esse juro engole qualquer rendimento\n\nA conta completa está no link da bio. Manda pra quem ainda deixa o dinheiro parado na conta 💛\n\nSimulação com os juros de hoje; rendimento não é garantido. Conteúdo educativo, não é recomendação de investimento.\n\nFontes: IBGE, via SBT News e Money Times (23/12/2026); simulação da Exame com dados do Banco Central (09/12/2026); Lei 15.588/2026; Febraban.\n\n#FeiradeSantana #ContaLeve #Inflacao #RendaFixa #ReservaDeEmergencia #EducacaoFinanceira\n\n---\n\n## Wesley · \"Imposto novo na conta de luz\"\n\nGrava: Wesley, na frente da tela, com uma conta de luz na mão apontando para a parte dos impostos.\n\n| Tempo | Na tela (rolagem) | Fala | Texto de tela |\n|---|---|---|---|\n| 0–4s | Card \"Mais comentada\" no topo (CBS na conta de luz × Cashback). Parar 3s. | \"Imposto novo na conta de luz em janeiro. Calma: não é dez e meio por cento a mais.\" | Imposto novo na conta de luz ⚡ |\n| 4–10s | Conexão nº 20 \"CBS na conta de luz × Cashback\", card A (1º/01). Parar 6s. | \"A CBS entra no lugar do PIS e da Cofins. Troca, não soma.\" | 1º/01: sai PIS/Cofins, entra CBS |\n| 10–15s | Mesma conexão, card B (100%). Parar 5s. | \"E família de baixa renda do CadÚnico vai ter esse imposto de volta. Automático.\" | Baixa renda no CadÚnico: 100% de volta |\n| 15–21s | Mesma conexão, tocar no extra \"Tem algum perigo escondido aqui?\". Parar 5s na resposta. | \"Chegou link pedindo cadastro pro cashback? É golpe.\" | Link pedindo cadastro = golpe 🚫 |\n| 21–26s | Mesma conexão, tocar no extra \"O que ainda não está claro?\". Parar 5s. | \"Quando o dinheiro volta? Janeiro ou abril: o governo ainda não fechou.\" | Janeiro ou abril? Ainda não fechado |\n| 26–30s | Botão \"Quer que eu simule a sua conta?\". Parar 3s. | \"Olha a conta da sua mãe também. Tá no link da bio.\" | Link na bio 🔗 |\n\nFala total: 77 palavras.\n\n**Legenda (Wesley)**\n\nImposto novo na conta de luz em janeiro: vai ficar mais cara? ⚡\n\n🧾 A partir de 1º/01/2027, a CBS, o novo imposto federal sobre o consumo, entra no lugar do PIS e da Cofins. A Receita diz que é falso que tudo vai ficar 10,5% mais caro: ela troca impostos antigos, não se soma a eles\n💚 Família do CadÚnico com renda de até meio salário mínimo por pessoa vai ter de volta 100% da CBS das contas de luz, água, gás e celular. É automático, sem cadastro\n🚫 Mensagem com link pedindo cadastro para receber o cashback é golpe. Não existe cadastro nem taxa\n❓ Quando o dinheiro volta? A cartilha da Receita fala em desconto já nas contas de janeiro; o Ministério da Fazenda fala na primeira devolução em abril. Ainda não está fechado\n\nDeixe o CadÚnico em dia no CRAS: ele vale para o cashback e para a Tarifa Social, que tem prazo até 30/04/2027. Tudo explicado no link da bio 💚\n\nFontes: Receita Federal, cartilha da CBS (dez/2026); Ministério da Fazenda (18/12/2026); Aneel, Resoluções 1.181 e 1.182 (02/12/2026), via eixos; Aneel, via SBT News e Agência Brasil.\n\n#FeiradeSantana #ContaLeve #ContaDeLuz #ReformaTributaria #Cashback #CadUnico\n\n---\n\n## O que ainda não está claro\n- Quando o cashback da CBS aparece na conta de luz: a cartilha da Receita (atualizada em 16/12) fala em desconto desde as faturas de janeiro, até R$ 37 por conta, por regras provisórias; a notícia do Ministério da Fazenda de 18/12 fala em devolução trimestral, com a primeira em abril de 2027.\n- Quanto a conta de luz de cada casa vai mudar em janeiro com a troca de PIS/Cofins pela CBS: nenhuma fonte oficial deu número.\n- O IPCA-15 é prévia; o IPCA oficial de 2026 sai em janeiro.\n- O decreto do salário mínimo de 2027 (R$ 1.743) ainda não apareceu publicado na manhã de 23/12.\n- A bandeira tarifária de janeiro de 2027 ainda não foi anunciada.\n"
 }
