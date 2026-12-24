@@ -2,17 +2,168 @@
  "semana": "20 a 26 de dezembro",
  "economia": 0.15,
  "fita": [
+  "Pix: dados de <b>471 mil</b> chaves ficaram expostos; o aviso oficial vem só pelo app",
+  "Janeiro de 2027 com bandeira <b>verde</b>: sem taxa extra na conta de luz",
+  "Mínimo de 2027: decreto publicado, <b>R$ 1.743</b> a partir de 1º/01",
   "Prévia da inflação: 2026 fecha em <b>5,08%</b>, acima do teto da meta",
   "Baixa renda no CadÚnico: <b>100%</b> da CBS da conta de luz de volta a partir de 2027",
   "Bancos: agência abre só das <b>9h às 11h</b> no dia 24 e fecha no dia 31",
-  "Tarifa Social: prazo para acertar o cadastro vai até <b>30/04/2027</b>",
   "Conta de casa que vence em 25/12, 31/12 ou 1º/01: paga no <b>dia útil seguinte</b>, sem multa",
-  "Golpes de Natal: Febraban lista os <b>5</b> mais comuns",
-  "Mínimo de 2027: governo confirma <b>R$ 1.743</b>; decreto previsto antes do Natal",
   "Feira: IPTU com <b>20% de desconto</b> até 29/12",
   "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02"
  ],
  "conexoes": [
+  {
+   "id": "chaves-pix",
+   "rotulo": "Chaves Pix expostas × Relatório do Banco Central",
+   "quem": "tailine",
+   "data": "2026-12-24",
+   "num": 23,
+   "pergunta": "Tai, vazaram dados de chaves Pix de novo. Como eu sei se a minha está em risco?",
+   "enviar": "Dados de 471 mil chaves Pix ficaram expostos, e o aviso oficial chega só pelo app do banco. Ligação ou mensagem falando disso é golpe. E dá pra ver de graça quais chaves estão no seu CPF:",
+   "a": {
+    "tag": "Pix",
+    "big": "471 mil",
+    "sub": "chaves Pix com dados expostos",
+    "h": "Banco Central avisa: dados de 471 mil chaves Pix ficaram expostos",
+    "p": "Eram chaves de clientes da Neon Pagamentos, e os dados ficaram expostos de <b>1º de agosto a 27 de novembro</b>. Apareceram nome, CPF, agência e conta; <b>senha, saldo e extrato, não</b>. O Banco Central avisou na terça, 22/12.",
+    "fonte": "Fonte: Banco Central, via Correio do Estado e InfoMoney (22/12/2026)",
+    "link": "https://correiodoestado.com.br/economia/2026/12/23/banco-central-comunica-exposicao-de-dados-de-471-mil-chaves-pix.html",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1703863128671-76fa78f21bd8?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mulher sentada à mesa olhando o celular"
+    },
+    "story_q": "Você atende ligação da \"central do banco\"?",
+    "enviar": "Dados de 471 mil chaves Pix ficaram expostos. O aviso oficial vem só pelo app. Entenda:"
+   },
+   "b": {
+    "tag": "Meu BC",
+    "big": "Grátis",
+    "sub": "relatório das chaves Pix no seu CPF",
+    "h": "Dá para ver todas as chaves Pix que estão no seu nome",
+    "p": "No Meu BC, o site do Banco Central, você entra com a conta gov.br (prata ou ouro, com a verificação em duas etapas ligada) e tira o <b>relatório de chaves Pix</b>, de graça. Ele mostra as chaves no seu CPF e ajuda a ver se tem <b>alguma que você não criou</b>.",
+    "fonte": "Fonte: gov.br, serviço \"Emitir relatório de chaves Pix\"",
+    "link": "https://www.gov.br/pt-br/servicos/emitir-relatorio-de-chaves-pix",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1758876020343-c8c2add9d527?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Homem de óculos conferindo papéis e o notebook na mesa"
+    },
+    "story_q": "Você sabe quantas chaves Pix tem no seu nome?",
+    "enviar": "Dá pra ver de graça todas as chaves Pix que estão no seu CPF. Veja como:"
+   },
+   "cruza": "Os dados expostos não mexem no dinheiro, mas ajudam o golpista a parecer o seu banco: ele pode ligar sabendo seu nome, seu CPF e sua agência. O relatório do Banco Central é o jeito de conferir se alguém criou chave no seu nome.",
+   "dia": "Hoje, na correria da ceia: se ligarem ou mandarem mensagem falando desse vazamento, desligue. O aviso verdadeiro vem só pelo app ou internet banking. Até domingo, 27/12, tire o relatório de chaves no Meu BC e confira se você reconhece todas.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "O meu dinheiro corre risco?",
+     "texto": "Não diretamente. O Banco Central diz que os dados são de cadastro e não permitem mexer no dinheiro. O risco é o golpe que usa esses dados para convencer você.",
+     "nota": "Fonte: Banco Central, via InfoMoney (22/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Como eu sei se sou um dos afetados?",
+     "texto": "O caso é de chaves de clientes da Neon. Se você é cliente, o aviso chega <b>só pelo aplicativo ou pelo internet banking</b>. O Banco Central e os bancos não avisam por ligação, SMS, WhatsApp ou e-mail.",
+     "nota": "Fonte: Banco Central, via InfoMoney e Correio do Estado (22/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Achei uma chave que eu não criei. E agora?",
+     "texto": "Fale com o seu banco pelo app ou pelo telefone oficial, nunca por link que chegou por mensagem. O relatório das chaves de agora sai na hora; o completo, com as que foram excluídas, sai em até 2 dias úteis.",
+     "nota": "Fonte: gov.br, serviço \"Emitir relatório de chaves Pix\"."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: com nome, CPF e agência na mão, a ligação falsa parece de verdade. Banco não liga pedindo Pix, senha ou código. Desligue e ligue você, pelo número que está atrás do cartão.",
+     "nota": "Aviso sobre ligação e mensagem: Banco Central, via Correio do Estado (22/12/2026). A dica de ligar pelo número do cartão é orientação da Conta Leve."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "O Banco Central diz que exposição não quer dizer que os dados foram copiados: eles ficaram visíveis por um tempo e <b>podem</b> ter sido capturados. Ninguém disse ainda quando cada cliente vai receber o aviso. O caso está sendo investigado e pode terminar em multa ou suspensão da instituição no Pix.",
+     "nota": "Fonte: Banco Central, via Correio do Estado (22/12/2026)."
+    }
+   ],
+   "perfis": [
+    "pix",
+    "familia",
+    "guardar"
+   ]
+  },
+  {
+   "id": "verde-janeiro",
+   "rotulo": "Bandeira verde em janeiro × Chuveiro no verão",
+   "quem": "wesley",
+   "data": "2026-12-24",
+   "num": 22,
+   "cta": true,
+   "pergunta": "Wesley, janeiro vai ter bandeira verde. A minha conta vai vir menor?",
+   "enviar": "Janeiro vai ter bandeira verde, sem taxa extra na conta de luz. Mas com calor e criança de férias em casa, quem manda na conta é o consumo. Tem um ajuste no chuveiro que gasta até 30% menos:",
+   "a": {
+    "tag": "Bandeira de janeiro",
+    "big": "Verde",
+    "sub": "sem cobrança extra em janeiro de 2027",
+    "h": "Aneel mantém a bandeira verde em janeiro",
+    "p": "A Aneel anunciou na quarta, 23/12, que a <b>bandeira verde</b> segue em janeiro de 2027, por causa da chuva e dos reservatórios das hidrelétricas em bom nível. Ela só tira o adicional: <b>quem decide o tamanho da conta é o consumo</b>.",
+    "fonte": "Fonte: Aneel, via Reuters/Terra e Metrópoles (23/12/2026)",
+    "link": "https://www.terra.com.br/economia/aneel-anuncia-bandeira-verde-para-contas-de-luz-em-janeiro,31580bd6c35cc41b14a33b7609059afc3yerhtdj.html",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1762478153928-53e0c30e1e82?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Água passando pela barragem de uma hidrelétrica num dia nublado"
+    },
+    "story_q": "Bandeira verde: você acha que sua conta de janeiro vem menor?",
+    "enviar": "Janeiro vai ter bandeira verde. Mas isso não quer dizer conta menor. Entenda:"
+   },
+   "b": {
+    "tag": "Chuveiro",
+    "big": "30%",
+    "sub": "menos energia na posição verão",
+    "h": "No calor, o chuveiro na posição verão gasta até 30% menos",
+    "p": "A Neoenergia, dona da Coelba, diz que o chuveiro elétrico na <b>posição verão</b> consome até <b>30% menos</b>. E o ar-condicionado gasta menos entre <b>23 e 24 °C</b>, com o filtro limpo a cada duas semanas.",
+    "fonte": "Fonte: Neoenergia, orientações de economia no verão",
+    "link": "https://www.neoenergia.com/w/neoenergia-orienta-consumidores-para-economia-de-energia-no-verao",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1520156353154-28a9c9d46098?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Chuveiro na parede de um banheiro claro"
+    },
+    "story_q": "Na sua casa, o chuveiro fica no inverno ou no verão?",
+    "enviar": "O chuveiro na posição verão gasta até 30% menos. Faz a conta da sua casa:"
+   },
+   "cruza": "Com a bandeira verde, cada kWh custa o preço normal, sem adicional. Em janeiro, com calor e criança de férias em casa, o consumo sobe, e é aí que a conta cresce. O chuveiro tem um ajuste de um toque que já ajuda.",
+   "dia": "Hoje: vire a chave do chuveiro para verão. Se tem ar-condicionado, deixe entre 23 e 24 °C e limpe o filtro antes da virada do ano. E lembre: a conta que chega em janeiro ainda traz boa parte do consumo das festas de dezembro.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Quanto a bandeira verde economiza?",
+     "texto": "Numa casa que gasta 200 kWh no mês, a bandeira amarela somaria uns <b>R$ 3,77</b>, e a vermelha mais alta, uns <b>R$ 15,75</b>. Em janeiro, esse adicional é zero.",
+     "nota": "Conta feita pela Conta Leve com os valores das bandeiras: R$ 1,885 (amarela) e R$ 7,877 (vermelha patamar 2) a cada 100 kWh. Fonte: Aneel, via Metrópoles (23/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Quanto o chuveiro no verão faz de diferença?",
+     "texto": "Imagina uma família de 4 pessoas, com banhos de 8 minutos num chuveiro de 5.500 W: dá uns <b>88 kWh</b> no mês. Com até 30% a menos, são uns <b>26 kWh</b> de folga. Multiplique pelo valor do kWh na sua conta da Coelba.",
+     "nota": "Conta feita pela Conta Leve: 5,5 kW × 32 minutos por dia × 30 dias. O consumo real depende do chuveiro e do tempo de banho."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Ventilador ou ar-condicionado?",
+     "texto": "Se tiver ar, a Neoenergia orienta deixar entre 23 e 24 °C e limpar o filtro a cada duas semanas. O modelo inverter chega a gastar até 60% menos que o comum, o que vale lembrar na hora de trocar de aparelho.",
+     "nota": "Fonte: Neoenergia, orientações de economia no verão."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "A bandeira de fevereiro. A Aneel decide mês a mês, olhando a chuva e o custo de gerar energia, e anuncia perto do fim do mês anterior. Verde em janeiro não garante verde no Carnaval.",
+     "nota": "Como funciona a bandeira: Aneel, via Terra Brasil Notícias (21/12/2026). Bandeira de janeiro: Aneel, via Metrópoles (23/12/2026)."
+    }
+   ],
+   "perfis": [
+    "luz",
+    "casa",
+    "familia"
+   ]
+  },
   {
    "id": "inflacao-2026",
    "rotulo": "Prévia da inflação × Dinheiro guardado",
@@ -63,8 +214,8 @@
     {
      "tipo": "duvida",
      "pergunta": "Meu salário vai subir com isso?",
-     "texto": "Quem ganha o mínimo deve passar a <b>R$ 1.743</b> em janeiro: o governo confirmou o valor, e falta o decreto, previsto para antes do Natal. Quem recebe acima do mínimo pelo INSS tem reajuste pela inflação que corrige salários (INPC) do ano todo, que só sai em janeiro. Os outros salários dependem do acordo de cada categoria.",
-     "nota": "Fonte: Governo Federal, via Bahia Notícias (18/12/2026)."
+     "texto": "Quem ganha o mínimo passa a <b>R$ 1.743</b> em janeiro: o decreto com esse valor saiu em 23/12. Quem recebe acima do mínimo pelo INSS tem reajuste pela inflação que corrige salários (INPC) do ano todo, que só sai em janeiro. Os outros salários dependem do acordo de cada categoria.",
+     "nota": "Fonte: Decreto 13.219/2026, via VG Notícias (24/12/2026)."
     },
     {
      "tipo": "oportunidade",
@@ -818,7 +969,7 @@
     {
      "tipo": "duvida",
      "pergunta": "A conta vai ficar mais cara no verão?",
-     "texto": "O preço do kWh não muda por ser verão. O que muda é o quanto a gente usa. Por isso a conta de janeiro costuma vir mais alta, mesmo sem reajuste. A bandeira de janeiro a Aneel ainda vai anunciar.",
+     "texto": "O preço do kWh não muda por ser verão. O que muda é o quanto a gente usa. Por isso a conta de janeiro costuma vir mais alta, mesmo sem reajuste. Em janeiro, a bandeira segue verde, sem adicional (conexão nº 22).",
      "nota": "Os 35% são estimativa da Coelba para o consumo na Bahia, não aumento de tarifa."
     },
     {
@@ -862,9 +1013,9 @@
    "a": {
     "tag": "Salário mínimo",
     "big": "R$ 1.743",
-    "sub": "confirmado pelo governo",
+    "sub": "fixado por decreto em 23/12",
     "h": "Inflação de novembro fecha a conta do mínimo de 2027",
-    "p": "A inflação que corrige salários (INPC) somou <b>4,89%</b> em 12 meses até novembro. Com o ganho real de 2,5%, o mínimo vai a <b>R$ 1.743</b> em janeiro, valor confirmado pelo governo em 18/12.",
+    "p": "A inflação que corrige salários (INPC) somou <b>4,89%</b> em 12 meses até novembro. Com o ganho real de 2,5%, o mínimo vai a <b>R$ 1.743</b> em janeiro, valor fixado pelo Decreto 13.219, de 23/12.",
     "fonte": "Fonte: IBGE e Ministério do Planejamento, via Bahia Notícias",
     "link": "https://www.bahianoticias.com.br/noticia/324862-governo-confirma-salario-minimo-de-r-1743-para-janeiro-de-2027-decreto-deve-sair-antes-do-natal",
     "foto": {
@@ -903,10 +1054,10 @@
      "nota": "Fonte: INSS, via meutudo."
     },
     {
-     "tipo": "aberto",
+     "tipo": "duvida",
      "pergunta": "Esse valor já é oficial?",
-     "texto": "Quase. O Ministério do Planejamento confirmou os R$ 1.743 em 18/12, mas o valor só vale de verdade com o decreto do presidente, previsto para antes do Natal. No ano passado, ele foi assinado em <b>23 de dezembro</b>.",
-     "nota": "Fonte: Ministério do Planejamento, via Bahia Notícias (18/12/2026). O mínimo de 2026 foi fixado pelo Decreto 12.797, de 23/12/2025."
+     "texto": "Sim. O decreto saiu em 23/12/2026, numa edição extra do Diário Oficial: <b>R$ 1.743</b> por mês, R$ 58,10 por dia e R$ 8,30 por hora, a partir de 1º de janeiro.",
+     "nota": "Fonte: Decreto 13.219/2026, via VG Notícias e Atlas Público (23 e 24/12/2026)."
     },
     {
      "tipo": "oportunidade",
@@ -1401,7 +1552,7 @@
   }
  ],
  "destaques": {
-  "noticia": "cbs-luz",
+  "noticia": "chaves-pix",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",
@@ -1409,6 +1560,24 @@
   }
  },
  "posts": [
+  {
+   "data": "2026-12-24",
+   "formato": "Reel",
+   "link": "https://www.instagram.com/reel/DhU6zgPsFB0/",
+   "capa": "3 golpes reais <mark>com cara de série</mark>",
+   "capa_sub": "Taxa de embarque, falsa central e boleto de luz",
+   "titulo": "3 golpes reais que parecem roteiro de série",
+   "resumo": "Tem mensagem com dados reais do voo cobrando taxa por Pix, ligação da falsa central do banco e boleto falso da conta de luz. A fantasia muda, mas a pressa é a mesma: confira no app oficial e, se já pagou, conteste no banco o quanto antes."
+  },
+  {
+   "data": "2026-12-23",
+   "formato": "Reel",
+   "link": "https://www.instagram.com/reel/DhTG2Fwu0Lf/",
+   "capa": "Pisca-pisca a noite toda <mark>gasta mais que o dobro</mark>",
+   "capa_sub": "E bandeira verde não garante conta menor",
+   "titulo": "Bandeira verde e pisca-pisca: o que pesa na conta de dezembro",
+   "resumo": "A bandeira verde só tira o adicional: quem decide o tamanho da conta é o consumo. Um pisca-pisca de 100 luzinhas que puxa 50 W no total, ligado 11 horas por noite, gasta 16,5 kWh no mês; ligado 5 horas, cai para 7,5 kWh."
+  },
   {
    "data": "2026-12-22",
    "formato": "Reel",
