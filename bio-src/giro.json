@@ -2,17 +2,174 @@
  "semana": "20 a 26 de dezembro",
  "economia": 0.15,
  "fita": [
+  "INSS: pagamento de dezembro volta em <b>28/12</b> e vai até 8 de janeiro",
+  "Placa solar nova: Fio B sobe para <b>75%</b> em 1º/01",
   "Pix: dados de <b>471 mil</b> chaves ficaram expostos; o aviso oficial vem só pelo app",
   "Janeiro de 2027 com bandeira <b>verde</b>: sem taxa extra na conta de luz",
   "Mínimo de 2027: decreto publicado, <b>R$ 1.743</b> a partir de 1º/01",
   "Prévia da inflação: 2026 fecha em <b>5,08%</b>, acima do teto da meta",
-  "Baixa renda no CadÚnico: <b>100%</b> da CBS da conta de luz de volta a partir de 2027",
-  "Bancos: agência abre só das <b>9h às 11h</b> no dia 24 e fecha no dia 31",
-  "Conta de casa que vence em 25/12, 31/12 ou 1º/01: paga no <b>dia útil seguinte</b>, sem multa",
+  "Bancos: sem atendimento no dia <b>31</b>; tudo volta em 4 de janeiro",
   "Feira: IPTU com <b>20% de desconto</b> até 29/12",
   "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02"
  ],
  "conexoes": [
+  {
+   "id": "inss-fim-de-ano",
+   "rotulo": "INSS no fim de ano × Aposentadoria de 2027",
+   "quem": "tailine",
+   "data": "2026-12-25",
+   "num": 25,
+   "pergunta": "Tai, a aposentadoria da minha mãe ainda não caiu. E o aumento de 2027, vem quando?",
+   "enviar": "A aposentadoria de dezembro volta a cair na segunda, 28/12, e vai até 8 de janeiro. Mas o aumento de 2027 só aparece no fim de janeiro. Veja o dia certo pelo final do cartão:",
+   "a": {
+    "tag": "INSS",
+    "big": "28/12",
+    "sub": "o pagamento de dezembro volta depois do Natal",
+    "h": "Aposentadoria de dezembro: quem ainda não recebeu, recebe a partir de segunda",
+    "p": "Quem ganha até um salário mínimo com final <b>3, 4 e 5</b> recebe em <b>28, 29 e 30/12</b>; finais 6 a 0, de 4 a 8 de janeiro. Quem ganha acima do mínimo recebe tudo de <b>4 a 8 de janeiro</b>.",
+    "fonte": "Fonte: INSS, via Agência Gov (22/12/2026)",
+    "link": "https://agenciagov.ebc.com.br/noticias/202612/comeca-nesta-terca-22-o-pagamento-de-beneficios-referentes-ao-mes-de-dezembro",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1758686253992-62c9c69dfe61?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Casal de idosos no sofá olhando juntos o celular"
+    },
+    "story_q": "Você sabe o final do cartão da aposentadoria lá de casa?",
+    "enviar": "A aposentadoria de dezembro volta a cair na segunda, 28/12. Veja o dia pelo final do cartão:"
+   },
+   "b": {
+    "tag": "2027",
+    "big": "R$ 1.743",
+    "sub": "o novo piso do INSS, com o dinheiro no fim de janeiro",
+    "h": "O aumento vale a partir de 1º de janeiro, mas só cai no fim do mês",
+    "p": "Quem recebe um salário mínimo passa a <b>R$ 1.743</b>, R$ 122 a mais. O primeiro pagamento com esse valor cai de <b>25/01 a 05/02</b>. Quem ganha acima do mínimo recebe o reajuste de 1º a 5 de fevereiro.",
+    "fonte": "Fonte: INSS, calendário de 2027, via Agência Brasil e O Povo (08/12/2026); Decreto 13.219/2026",
+    "link": "https://www.opovo.com.br/noticias/economia/2026/12/08/inss-divulga-calendario-de-pagamentos-para-2027.html",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1758874960868-eebf9d36d5d5?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Senhora sentada à mesa da cozinha"
+    },
+    "story_q": "O aumento do INSS cai em janeiro ou em fevereiro? Chuta aí",
+    "enviar": "O aumento do INSS de 2027 só cai no fim de janeiro. Veja as datas:"
+   },
+   "cruza": "O dinheiro que cai de 4 a 8 de janeiro ainda é o de dezembro, com o valor antigo. O aumento de 2027 só chega na conta a partir de 25 de janeiro. Quem soma os dois na cabeça corre o risco de fazer as contas do começo do ano com um dinheiro que ainda não veio.",
+   "dia": "Até domingo, 27/12, descubra o final do cartão de quem você ajuda a cuidar: é o último número antes do traço. Na hora de dividir IPVA, material escolar e as contas de janeiro, conte com o valor antigo até o fim do mês.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Como eu sei o final do benefício?",
+     "texto": "É o último número do benefício <b>sem contar o dígito depois do traço</b>. Exemplo: 0102-4 tem final 2.",
+     "nota": "Fonte: INSS, via Agência Gov (22/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Onde eu confiro se já caiu?",
+     "texto": "No site ou no aplicativo Meu INSS, em <b>Extrato de Pagamento</b>. Também pelo telefone <b>135</b>, de segunda a sábado, das 7h às 22h.",
+     "nota": "Fonte: INSS, via Agência Gov (22/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Quanto aumenta para quem ganha o mínimo?",
+     "texto": "De R$ 1.621 para <b>R$ 1.743</b>: R$ 122 a mais por mês, uns R$ 4 por dia. Vale também para pensão e BPC de um salário mínimo.",
+     "nota": "Fonte: Decreto 13.219/2026, via VG Notícias (24/12/2026). A conta por dia é da Conta Leve."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: achar que o dinheiro de 4 a 8 de janeiro já vem com aumento. Ele ainda é o pagamento de dezembro, com o valor antigo. Planeje o começo do ano com esse número.",
+     "nota": "Fonte: calendário do INSS, via Agência Gov (22/12/2026) e Agência Brasil (08/12/2026)."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Quanto sobe quem ganha <b>acima do mínimo</b>. O reajuste segue o INPC de 2026, o índice de inflação que corrige salários e benefícios, que o IBGE divulga em <b>12 de janeiro</b>. Até lá, qualquer porcentagem que circular é só estimativa.",
+     "nota": "Fonte: Jornal do Brasil (21/12/2026)."
+    }
+   ],
+   "perfis": [
+    "salario",
+    "familia",
+    "guardar"
+   ]
+  },
+  {
+   "id": "fio-b-2027",
+   "rotulo": "Fio B em 2027 × Placas no telhado",
+   "quem": "wesley",
+   "data": "2026-12-25",
+   "num": 24,
+   "cta": true,
+   "pergunta": "Wesley, ouvi que quem tem placa solar vai pagar mais em 2027. É verdade?",
+   "enviar": "Quem pediu a ligação da placa solar depois de 7 de janeiro de 2023 paga um pouco mais pela rede a partir de 1º/01. Quem pediu até essa data não muda nada. Entenda antes de fechar orçamento:",
+   "a": {
+    "tag": "Placa solar",
+    "big": "75%",
+    "sub": "do Fio B pago por quem tem placa nova, a partir de 1º/01",
+    "h": "Em janeiro, sobe a parte da rede que a placa solar nova paga",
+    "p": "A energia que a placa joga na rede e volta como crédito paga uma parte do <b>uso dos fios</b> da distribuidora, o Fio B. Essa parte sobe de 60% para <b>75% em 1º de janeiro de 2027</b> e para 90% em 2028. Vale para quem pediu a ligação depois de 7/1/2023.",
+    "fonte": "Fonte: Lei 14.300/2022, art. 27 (Planalto)",
+    "link": "https://planalto.gov.br/ccivil_03/_Ato2019-2022/2022/Lei/L14300.htm",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1780445392792-556e5609c5ab?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Placas solares num telhado de telhas de casa"
+    },
+    "story_q": "Você tem placa solar ou está pensando em ter?",
+    "enviar": "Em 1º/01, quem tem placa solar nova passa a pagar 75% do Fio B. Veja se é o seu caso:"
+   },
+   "b": {
+    "tag": "Na conta",
+    "big": "Não zera",
+    "sub": "mesmo com placa, a conta de luz continua",
+    "h": "Com placa no telhado, a conta de luz fica menor, mas não some",
+    "p": "Mesmo gerando a própria energia, a casa continua pagando o <b>custo mínimo da ligação</b>, a contribuição da iluminação pública e os impostos. Especialistas ouvidos pelo jornal falam em queda de até 85% na fatura, nunca em conta zero.",
+    "fonte": "Fonte: especialistas, via Correio (03/09/2026)",
+    "link": "https://www.correio24horas.com.br/economia/planejando-gastar-r-15-mil-em-placas-solares-saiba-por-que-a-conta-de-luz-nao-zera-0926",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1655300283246-1ef0317a565d?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Casa com placas solares no telhado num dia de sol"
+    },
+    "story_q": "Conta de luz zerada com placa solar: mito ou verdade?",
+    "enviar": "Placa solar diminui a conta de luz, mas não zera. Veja o que continua vindo:"
+   },
+   "cruza": "O Fio B é o \"aluguel\" dos fios que levam e trazem a energia. Na energia que volta como crédito, quem tem placa nova paga hoje R$ 60 de cada R$ 100 desse aluguel. Em 2027, passa a pagar R$ 75. É mais um motivo para desconfiar de quem promete conta zero.",
+   "dia": "Vai pedir orçamento de placa em janeiro? Peça a simulação já com o Fio B de 2027 (75%) e de 2028 (90%), e veja quanto a conta cai em cada um desses anos. Já tem placa? Confirme com a empresa que instalou a data do pedido de ligação à distribuidora: é ela que diz se a regra nova vale para você.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Já tenho placa. Muda alguma coisa para mim?",
+     "texto": "Depende da data do pedido. Quem já gerava antes da lei, ou pediu a ligação à distribuidora <b>até 7 de janeiro de 2023</b>, segue a regra antiga até 31 de dezembro de 2045. Quem pediu depois entra na regra nova.",
+     "nota": "Fonte: Lei 14.300/2022, art. 26."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "O Fio B cobra toda a energia que a placa gera?",
+     "texto": "Não. Ele incide só sobre a energia que vai para a rede e <b>volta como crédito</b>. A energia usada na hora em que a placa está gerando não passa pela conta da rede.",
+     "nota": "Fonte: Lei 14.300/2022, art. 27. A explicação sobre o uso na hora é da Conta Leve."
+    },
+    {
+     "tipo": "oportunidade",
+     "pergunta": "E tem alguma oportunidade nisso?",
+     "texto": "Tem: quem tem placa nova aproveita melhor usando os aparelhos de dia, enquanto o sol gera. Máquina de lavar, ferro e bomba d'água no meio do dia aproveitam a energia antes de ela virar crédito.",
+     "nota": "Orientação da Conta Leve, com base na Lei 14.300/2022, art. 27."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: orçamento que promete <b>conta zero</b> ou retorno rápido sem mostrar o Fio B de 2027 e 2028. A conta continua, e o retorno muda com a regra nova.",
+     "nota": "Fonte: especialistas, via Correio (03/09/2026); Lei 14.300/2022."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Quanto isso dá em reais na sua conta: depende da tarifa de cada distribuidora e de quanto a casa joga na rede. E a regra a partir de 2029 ainda depende de um cálculo que a Aneel não concluiu.",
+     "nota": "Fonte: Lei 14.300/2022, art. 17 e 27; Click Petróleo e Gás (11/11/2026)."
+    }
+   ],
+   "perfis": [
+    "luz",
+    "casa",
+    "negocio"
+   ]
+  },
   {
    "id": "chaves-pix",
    "rotulo": "Chaves Pix expostas × Relatório do Banco Central",
@@ -52,7 +209,7 @@
     "enviar": "Dá pra ver de graça todas as chaves Pix que estão no seu CPF. Veja como:"
    },
    "cruza": "Os dados expostos não mexem no dinheiro, mas ajudam o golpista a parecer o seu banco: ele pode ligar sabendo seu nome, seu CPF e sua agência. O relatório do Banco Central é o jeito de conferir se alguém criou chave no seu nome.",
-   "dia": "Hoje, na correria da ceia: se ligarem ou mandarem mensagem falando desse vazamento, desligue. O aviso verdadeiro vem só pelo app ou internet banking. Até domingo, 27/12, tire o relatório de chaves no Meu BC e confira se você reconhece todas.",
+   "dia": "Nestes dias de festa: se ligarem ou mandarem mensagem falando desse vazamento, desligue. O aviso verdadeiro vem só pelo app ou internet banking. Até domingo, 27/12, tire o relatório de chaves no Meu BC e confira se você reconhece todas.",
    "extras": [
     {
      "tipo": "duvida",
@@ -328,13 +485,13 @@
    "data": "2026-12-22",
    "num": 19,
    "pergunta": "Tai, preciso resolver uma coisa no banco antes do Ano Novo. Até quando dá?",
-   "enviar": "Agência abre só das 9h às 11h no dia 24 e fica fechada no dia 31. Conta de luz que vence no feriado dá pra pagar depois sem multa, mas imposto não. Olha o calendário:",
+   "enviar": "Agência fecha no dia 31 e só volta em 4 de janeiro. Conta de luz que vence no feriado dá pra pagar depois sem multa, mas imposto não. Olha o calendário:",
    "a": {
     "tag": "Bancos no fim de ano",
     "big": "30/12",
     "sub": "último dia normal nas agências",
-    "h": "Agência abre só duas horinhas na véspera de Natal e fecha no dia 31",
-    "p": "Na quinta, 24/12, as agências abrem só das <b>9h às 11h</b>. Depois do Natal, o último dia normal é <b>quarta, 30/12</b>: no dia 31 não tem atendimento, e tudo volta na segunda, 4 de janeiro.",
+    "h": "Agência abriu só duas horinhas na véspera de Natal e fecha no dia 31",
+    "p": "Na quinta, 24/12, as agências abriram só das <b>9h às 11h</b>. Depois do Natal, o último dia normal é <b>quarta, 30/12</b>: no dia 31 não tem atendimento, e tudo volta na segunda, 4 de janeiro.",
     "fonte": "Fonte: Febraban (11/12/2026)",
     "link": "https://portal.febraban.org.br/noticia/4540/pt-br/",
     "foto": {
@@ -342,7 +499,7 @@
      "alt": "Mão digitando no teclado de um caixa eletrônico"
     },
     "story_q": "Você ainda vai precisar ir ao banco este ano?",
-    "enviar": "Agência abre só das 9h às 11h no dia 24 e fecha no dia 31. Veja o calendário:"
+    "enviar": "Agência fecha no dia 31 e só volta em 4 de janeiro. Veja o calendário:"
    },
    "b": {
     "tag": "Contas de fim de ano",
@@ -360,7 +517,7 @@
     "enviar": "Conta de luz que vence no feriado pode ser paga depois, sem multa. Imposto, não. Entenda:"
    },
    "cruza": "Agência fechada não muda só o dia de ir ao banco: muda o dia de pagar. A conta de casa pode esperar o dia útil seguinte, mas o imposto não espera. E o Pix e o app do banco seguem funcionando todos os dias.",
-   "dia": "Precisa sacar ou falar com o gerente? Vá até quarta, 30/12 (no dia 24, só das 9h às 11h). Conta de luz, água ou telefone que vence em 25/12, 31/12 ou 1º/01 pode ser paga no dia útil seguinte sem multa; imposto, não: pague antes.",
+   "dia": "Precisa sacar ou falar com o gerente? Vá até quarta, 30/12. Conta de luz, água ou telefone que vence em 25/12, 31/12 ou 1º/01 pode ser paga no dia útil seguinte sem multa; imposto, não: pague antes.",
    "extras": [
     {
      "tipo": "duvida",
@@ -558,7 +715,7 @@
    "data": "2026-12-21",
    "num": 16,
    "pergunta": "Wesley, posso deixar o pisca-pisca ligado a noite toda?",
-   "enviar": "Pisca-pisca ligado a noite toda gasta mais que o dobro. E bandeira verde não garante conta menor. Olha a conta antes da ceia:",
+   "enviar": "Pisca-pisca ligado a noite toda gasta mais que o dobro. E bandeira verde não garante conta menor. Olha a conta antes da virada:",
    "cta": true,
    "a": {
     "tag": "Bandeira de dezembro",
@@ -587,11 +744,11 @@
      "src": "https://images.unsplash.com/photo-1733436134041-c0bed1cd888c?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Casa enfeitada com luzes de Natal à noite"
     },
-    "story_q": "Pisca-pisca: a noite toda ou só até a ceia?",
+    "story_q": "Pisca-pisca: a noite toda ou só até a hora de dormir?",
     "enviar": "Pisca-pisca ligado a noite toda gasta mais que o dobro. Olha a conta:"
    },
    "cruza": "Com a bandeira verde, cada kWh custa o preço normal, sem adicional. Então o que mexe na conta de dezembro é o que fica ligado. E o pisca-pisca é um dos poucos gastos que dá pra cortar sem perder a festa.",
-   "dia": "Ligue as luzes quando a família chegar e desligue na hora de dormir, ou use um timer de tomada. Na noite de 24, a noite especial, vale deixar aceso até a ceia acabar. E confira se o enfeite tem selo do Inmetro.",
+   "dia": "Ligue as luzes quando a família chegar e desligue na hora de dormir, ou use um timer de tomada. Na virada do ano, a noite especial, vale deixar aceso até a festa acabar. E confira se o enfeite tem selo do Inmetro.",
    "extras": [
     {
      "tipo": "duvida",
@@ -669,7 +826,7 @@
     "enviar": "Presente que não serviu: a loja é obrigada a trocar? Depende. Olha antes de ir:"
    },
    "cruza": "Natal é dia de abrir presente junto, e janeiro é mês de troca. Justo nessa época, o Procon da cidade segura as audiências até 20 de janeiro. Quanto mais a gente souber dos nossos direitos, menos vai precisar dele.",
-   "dia": "Vai comprar presente até o dia 24? Peça a nota e o prazo de troca por escrito, e mande o cupom junto. Ganhou e não serviu? Guarde a embalagem e a nota, e procure a loja dentro do prazo que ela prometeu.",
+   "dia": "Ainda vai dar presente na virada? Peça a nota e o prazo de troca por escrito, e mande o cupom junto. Ganhou e não serviu? Guarde a embalagem e a nota, e procure a loja dentro do prazo que ela prometeu.",
    "extras": [
     {
      "tipo": "duvida",
@@ -1552,7 +1709,7 @@
   }
  ],
  "destaques": {
-  "noticia": "chaves-pix",
+  "noticia": "inss-fim-de-ano",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",

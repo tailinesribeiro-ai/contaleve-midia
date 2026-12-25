@@ -1,35 +1,35 @@
 {
- "data": "2026-12-24",
+ "data": "2026-12-25",
  "para": "Guilt (Muse): posts prontos para agendar",
  "status": "aprovado pela Tai: este arquivo só muda quando a Tai aprova a publicação do site",
  "itens": [
   {
-   "id": "chaves-pix",
-   "num": 23,
+   "id": "inss-fim-de-ano",
+   "num": 25,
    "quem": "Tai",
-   "titulo": "Chaves Pix expostas × Relatório do Banco Central",
-   "gancho": "Dados de 471 mil chaves Pix ficaram expostos, e o aviso oficial chega só pelo app do banco. Ligação ou mensagem falando disso é golpe. E dá pra ver de graça quais chaves estão no seu CPF:",
-   "link": "https://contalevewt.vercel.app/n/chaves-pix/",
-   "imagem": "https://images.unsplash.com/photo-1703863128671-76fa78f21bd8?w=1080&h=1350&q=70&auto=format&fit=crop",
+   "titulo": "INSS no fim de ano × Aposentadoria de 2027",
+   "gancho": "A aposentadoria de dezembro volta a cair na segunda, 28/12, e vai até 8 de janeiro. Mas o aumento de 2027 só aparece no fim de janeiro. Veja o dia certo pelo final do cartão:",
+   "link": "https://contalevewt.vercel.app/n/inss-fim-de-ano/",
+   "imagem": "https://images.unsplash.com/photo-1758686253992-62c9c69dfe61?w=1080&h=1350&q=70&auto=format&fit=crop",
    "fontes": [
-    "Banco Central, via Correio do Estado e InfoMoney (22/12/2026)",
-    "gov.br, serviço \"Emitir relatório de chaves Pix\""
+    "INSS, via Agência Gov (22/12/2026)",
+    "INSS, calendário de 2027, via Agência Brasil e O Povo (08/12/2026); Decreto 13.219/2026"
    ],
-   "legenda": "Dados de 471 mil chaves Pix ficaram expostos, e o aviso oficial chega só pelo app do banco. Ligação ou mensagem falando disso é golpe. E dá pra ver de graça quais chaves estão no seu CPF:\n\nHoje, na correria da ceia: se ligarem ou mandarem mensagem falando desse vazamento, desligue. O aviso verdadeiro vem só pelo app ou internet banking. Até domingo, 27/12, tire o relatório de chaves no Meu BC e confira se você reconhece todas.\n\nTudo explicado no link da bio.\n\nFontes: Banco Central, via Correio do Estado e InfoMoney (22/12/2026); gov.br, serviço \"Emitir relatório de chaves Pix\"\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
+   "legenda": "A aposentadoria de dezembro volta a cair na segunda, 28/12, e vai até 8 de janeiro. Mas o aumento de 2027 só aparece no fim de janeiro. Veja o dia certo pelo final do cartão:\n\nAté domingo, 27/12, descubra o final do cartão de quem você ajuda a cuidar: é o último número antes do traço. Na hora de dividir IPVA, material escolar e as contas de janeiro, conte com o valor antigo até o fim do mês.\n\nTudo explicado no link da bio.\n\nFontes: INSS, via Agência Gov (22/12/2026); INSS, calendário de 2027, via Agência Brasil e O Povo (08/12/2026); Decreto 13.219/2026\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
   },
   {
-   "id": "verde-janeiro",
-   "num": 22,
+   "id": "fio-b-2027",
+   "num": 24,
    "quem": "Wesley",
-   "titulo": "Bandeira verde em janeiro × Chuveiro no verão",
-   "gancho": "Janeiro vai ter bandeira verde, sem taxa extra na conta de luz. Mas com calor e criança de férias em casa, quem manda na conta é o consumo. Tem um ajuste no chuveiro que gasta até 30% menos:",
-   "link": "https://contalevewt.vercel.app/n/verde-janeiro/",
-   "imagem": "https://images.unsplash.com/photo-1762478153928-53e0c30e1e82?w=1080&h=1350&q=70&auto=format&fit=crop",
+   "titulo": "Fio B em 2027 × Placas no telhado",
+   "gancho": "Quem pediu a ligação da placa solar depois de 7 de janeiro de 2023 paga um pouco mais pela rede a partir de 1º/01. Quem pediu até essa data não muda nada. Entenda antes de fechar orçamento:",
+   "link": "https://contalevewt.vercel.app/n/fio-b-2027/",
+   "imagem": "https://images.unsplash.com/photo-1780445392792-556e5609c5ab?w=1080&h=1350&q=70&auto=format&fit=crop",
    "fontes": [
-    "Aneel, via Reuters/Terra e Metrópoles (23/12/2026)",
-    "Neoenergia, orientações de economia no verão"
+    "Lei 14.300/2022, art. 27 (Planalto)",
+    "especialistas, via Correio (03/09/2026)"
    ],
-   "legenda": "Janeiro vai ter bandeira verde, sem taxa extra na conta de luz. Mas com calor e criança de férias em casa, quem manda na conta é o consumo. Tem um ajuste no chuveiro que gasta até 30% menos:\n\nHoje: vire a chave do chuveiro para verão. Se tem ar-condicionado, deixe entre 23 e 24 °C e limpe o filtro antes da virada do ano. E lembre: a conta que chega em janeiro ainda traz boa parte do consumo das festas de dezembro.\n\nTudo explicado no link da bio.\n\nFontes: Aneel, via Reuters/Terra e Metrópoles (23/12/2026); Neoenergia, orientações de economia no verão\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
+   "legenda": "Quem pediu a ligação da placa solar depois de 7 de janeiro de 2023 paga um pouco mais pela rede a partir de 1º/01. Quem pediu até essa data não muda nada. Entenda antes de fechar orçamento:\n\nVai pedir orçamento de placa em janeiro? Peça a simulação já com o Fio B de 2027 (75%) e de 2028 (90%), e veja quanto a conta cai em cada um desses anos. Já tem placa? Confirme com a empresa que instalou a data do pedido de ligação à distribuidora: é ela que diz se a regra nova vale para você.\n\nTudo explicado no link da bio.\n\nFontes: Lei 14.300/2022, art. 27 (Planalto); especialistas, via Correio (03/09/2026)\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
   }
  ],
  "roteiros": ""
