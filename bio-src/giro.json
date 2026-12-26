@@ -26,7 +26,7 @@
     "big": "Alerta",
     "sub": "de calor e de temporal na Bahia neste fim de semana",
     "h": "Fim de semana com calor forte e risco de temporal na Bahia",
-    "p": "O Inmet pôs a Bahia em alerta de <b>onda de calor até segunda, 28/12</b>, e de tempestade no sábado e no domingo, com chuva forte e vento. Na hora do temporal, a orientação é <b>tirar os aparelhos da tomada</b>.",
+    "p": "O Inmet pôs a Bahia em alerta de <b>onda de calor até segunda, 28/12</b>, e a reportagem cita risco de temporal no fim de semana. Dica nossa: <b>tire os aparelhos da tomada antes da chuva</b>.",
     "fonte": "Fonte: Inmet, via Metrópoles (26/12/2026)",
     "link": "https://www.metropoles.com/brasil/ultimo-fim-de-semana-do-ano-sera-marcado-por-calor-extremo-e-risco-de-enchentes",
     "foto": {
@@ -34,7 +34,7 @@
      "alt": "Raios sobre uma cidade à noite, com nuvens de tempestade"
     },
     "story_q": "Na sua casa, vocês tiram tudo da tomada quando começa a trovejar?",
-    "enviar": "Bahia em alerta de calor e temporal neste fim de semana. Antes da chuva, tire os aparelhos da tomada:"
+    "enviar": "Bahia em alerta de calor neste fim de semana, com risco de temporal. Antes da chuva, tire os aparelhos da tomada:"
    },
    "b": {
     "tag": "Seu direito",
@@ -64,7 +64,7 @@
      "tipo": "duvida",
      "pergunta": "Como eu peço na Coelba?",
      "texto": "Pelo <b>116</b>, ligação grátis, no site da Neoenergia Coelba, na área de ressarcimento de danos elétricos, ou numa agência.",
-     "nota": "Fonte: Neoenergia Coelba, via A Tarde."
+     "nota": "Fonte: Neoenergia Coelba, via A Tarde (02/05/2025)."
     },
     {
      "tipo": "duvida",
@@ -76,7 +76,7 @@
      "tipo": "perigo",
      "pergunta": "Tem algum perigo escondido aqui?",
      "texto": "Deixar para depois. Passados 90 dias, a empresa já pode pedir a nota fiscal. E não mexa em tomada nem em fio no meio do temporal: tire os aparelhos antes de a chuva chegar.",
-     "nota": "Fontes: Idec; Inmet, via Metrópoles (26/12/2026)."
+     "nota": "Fonte: Aneel, Resolução 1.000/2021, via Idec. A dica da tomada é da Conta Leve."
     },
     {
      "tipo": "aberto",
@@ -142,7 +142,7 @@
     {
      "tipo": "duvida",
      "pergunta": "Quem tem direito ao Gás do Povo?",
-     "texto": "Famílias do CadÚnico com renda de até <b>meio salário mínimo por pessoa</b>; em 2027, R$ 871,50. Família de 2 ou 3 pessoas recebe um botijão a cada 3 meses; de 4 ou mais, a cada 2 meses.",
+     "texto": "Famílias do CadÚnico com renda de até <b>meio salário mínimo por pessoa</b>; em 2027, R$ 871,50. Segundo o A Tarde, família de 2 ou 3 pessoas recebe um botijão a cada 3 meses; de 4 ou mais, a cada 2 meses.",
      "nota": "Fontes: MME (22/12/2026) e A Tarde (26/11/2026). O valor de 2027 é conta da Conta Leve sobre o mínimo de R$ 1.743."
     },
     {
