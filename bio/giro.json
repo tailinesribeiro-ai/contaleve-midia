@@ -2,17 +2,174 @@
  "semana": "20 a 26 de dezembro",
  "economia": 0.15,
  "fita": [
+  "Aparelho queimado no temporal: até <b>5 anos</b> para pedir ressarcimento",
+  "Gás de cozinha: imposto sobe <b>R$ 0,91</b> por botijão em 1º/02",
   "INSS: pagamento de dezembro volta em <b>28/12</b> e vai até 8 de janeiro",
   "Placa solar nova: Fio B sobe para <b>75%</b> em 1º/01",
-  "Pix: dados de <b>471 mil</b> chaves ficaram expostos; o aviso oficial vem só pelo app",
   "Janeiro de 2027 com bandeira <b>verde</b>: sem taxa extra na conta de luz",
   "Mínimo de 2027: decreto publicado, <b>R$ 1.743</b> a partir de 1º/01",
-  "Prévia da inflação: 2026 fecha em <b>5,08%</b>, acima do teto da meta",
   "Bancos: sem atendimento no dia <b>31</b>; tudo volta em 4 de janeiro",
   "Feira: IPTU com <b>20% de desconto</b> até 29/12",
   "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02"
  ],
  "conexoes": [
+  {
+   "id": "aparelho-queimado",
+   "rotulo": "Temporal de verão × Aparelho queimado",
+   "quem": "wesley",
+   "data": "2026-12-26",
+   "num": 27,
+   "pergunta": "Wesley, caiu um raio aqui perto e a TV não liga mais. A Coelba paga?",
+   "enviar": "Aparelho queimado no temporal: você tem até 5 anos para pedir o ressarcimento à distribuidora. Veja o passo a passo antes da chuva do fim de semana:",
+   "a": {
+    "tag": "Inmet",
+    "big": "Alerta",
+    "sub": "de calor e de temporal na Bahia neste fim de semana",
+    "h": "Fim de semana com calor forte e risco de temporal na Bahia",
+    "p": "O Inmet pôs a Bahia em alerta de <b>onda de calor até segunda, 28/12</b>, e de tempestade no sábado e no domingo, com chuva forte e vento. Na hora do temporal, a orientação é <b>tirar os aparelhos da tomada</b>.",
+    "fonte": "Fonte: Inmet, via Metrópoles (26/12/2026)",
+    "link": "https://www.metropoles.com/brasil/ultimo-fim-de-semana-do-ano-sera-marcado-por-calor-extremo-e-risco-de-enchentes",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1642947746939-f49ca9096628?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Raios sobre uma cidade à noite, com nuvens de tempestade"
+    },
+    "story_q": "Na sua casa, vocês tiram tudo da tomada quando começa a trovejar?",
+    "enviar": "Bahia em alerta de calor e temporal neste fim de semana. Antes da chuva, tire os aparelhos da tomada:"
+   },
+   "b": {
+    "tag": "Seu direito",
+    "big": "5 anos",
+    "sub": "para pedir à distribuidora o conserto ou o dinheiro do aparelho",
+    "h": "Aparelho queimou depois de queda ou pico de energia? Dá para pedir ressarcimento",
+    "p": "A regra da Aneel dá <b>até 5 anos</b> para pedir. A distribuidora tem <b>10 dias</b> para vistoriar (1 dia útil se for geladeira com comida ou remédio) e, se aprovar, <b>20 dias</b> para pagar, consertar ou trocar.",
+    "fonte": "Fonte: Aneel, Resolução 1.000/2021, via Idec",
+    "link": "https://idec.org.br/consultas/dicas-e-direitos/saiba-quais-so-os-seus-direitos-em-caso-de-apages-eletricos",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1599709173687-64dcfed43386?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Tomada branca na parede de casa com um plugue conectado"
+    },
+    "story_q": "Você sabia que dá para pedir de volta o aparelho que queimou?",
+    "enviar": "Aparelho queimado depois de um pico de energia: você tem até 5 anos para pedir o ressarcimento. Veja como:"
+   },
+   "cruza": "No temporal, a rede oscila: a luz cai, volta e às vezes volta com um pico. Quem queima é o aparelho que estava na tomada. E se queimar mesmo assim, a distribuidora pode ter que pagar.",
+   "dia": "Antes da chuva deste fim de semana, tire da tomada a TV, o computador e os carregadores. Se algo queimar, anote o dia e a hora e ligue no 116 da Coelba. Não mande consertar antes da vistoria.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Preciso da nota fiscal?",
+     "texto": "Se você pedir em <b>até 90 dias</b>, a distribuidora não pode exigir a nota fiscal da compra nem uma declaração de responsabilidade. Por isso, quanto antes, melhor.",
+     "nota": "Fonte: Aneel, Resolução 1.000/2021, via Idec."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Como eu peço na Coelba?",
+     "texto": "Pelo <b>116</b>, ligação grátis, no site da Neoenergia Coelba, na área de ressarcimento de danos elétricos, ou numa agência.",
+     "nota": "Fonte: Neoenergia Coelba, via A Tarde."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E se a Coelba negar?",
+     "texto": "A empresa tem que explicar o motivo e avisar que você pode recorrer à agência reguladora do estado ou à <b>Aneel</b>.",
+     "nota": "Fonte: Aneel, Resolução 1.000/2021, via Idec."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Deixar para depois. Passados 90 dias, a empresa já pode pedir a nota fiscal. E não mexa em tomada nem em fio no meio do temporal: tire os aparelhos antes de a chuva chegar.",
+     "nota": "Fontes: Idec; Inmet, via Metrópoles (26/12/2026)."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Se Feira de Santana entra no alerta de tempestade: a reportagem só cita a Bahia e Barreiras. Confira a sua cidade no site do Inmet. E a comida perdida na geladeira por falta de luz não aparece nas regras que achamos: vale perguntar na Coelba ou no Procon.",
+     "nota": "Fontes: Inmet, via Metrópoles (26/12/2026); Idec."
+    }
+   ],
+   "cta": true,
+   "perfis": [
+    "casa",
+    "luz",
+    "familia"
+   ]
+  },
+  {
+   "id": "gas-2027",
+   "rotulo": "Gás de cozinha em 2027 × Gás do Povo",
+   "quem": "tailine",
+   "data": "2026-12-26",
+   "num": 26,
+   "pergunta": "Tai, o gás vai subir em fevereiro? Vale comprar um botijão a mais agora?",
+   "enviar": "O imposto do gás de cozinha sobe em 1º de fevereiro: R$ 0,91 a mais por botijão. E tem família que não vai sentir nada. Veja quem:",
+   "a": {
+    "tag": "ICMS",
+    "big": "R$ 0,91",
+    "sub": "a mais de imposto no botijão de 13 kg, a partir de 1º/02",
+    "h": "O imposto do gás e da gasolina sobe em 1º de fevereiro",
+    "p": "Os estados aumentaram o ICMS do gás de cozinha de R$ 1,47 para <b>R$ 1,54 por quilo</b>: no botijão de 13 kg, <b>R$ 0,91</b> a mais. Na gasolina, são R$ 0,07 por litro, uns <b>R$ 3,50</b> num tanque de 50 litros.",
+    "fonte": "Fonte: Confaz, Convênios ICMS 127 e 128/2026, via Exame (28/10/2026)",
+    "link": "https://exame.com/economia/estados-aprovam-aumento-do-icms-sobre-gasolina-diesel-e-gas-de-cozinha-a-partir-de-2027/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1739598752069-6806ce5d762a?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Boca de fogão a gás acesa, com a chama azul"
+    },
+    "story_q": "Você compraria um botijão a mais para economizar R$ 0,91?",
+    "enviar": "O imposto do gás de cozinha sobe em 1º de fevereiro: R$ 0,91 a mais por botijão."
+   },
+   "b": {
+    "tag": "Gás do Povo",
+    "big": "Grátis",
+    "sub": "o botijão continua sem custo para a família do programa",
+    "h": "O governo reajustou o que paga às revendas, mas a família não paga nada",
+    "p": "Uma portaria de 22/12 atualizou os valores do Gás do Povo para os vales de <b>janeiro a março de 2027</b>, com a Bahia entre os primeiros estados. Para a família, <b>nada muda: o botijão continua gratuito</b>.",
+    "fonte": "Fonte: Ministério de Minas e Energia (22/12/2026)",
+    "link": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/gas-do-povo-governo-federal-atualiza-precos-de-referencia-para-2027",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1773332585760-8b5dc6079a74?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mulher cozinhando no fogão da cozinha de casa"
+    },
+    "story_q": "Você sabia que o botijão do Gás do Povo continua grátis em 2027?",
+    "enviar": "O botijão do Gás do Povo continua grátis em 2027. Veja quem tem direito:"
+   },
+   "cruza": "O imposto mais alto entra no preço do botijão a partir de fevereiro, e quem compra paga. Quem está no Gás do Povo não sente: o governo é que paga a revenda. Para os outros, a parte do imposto é menos de R$ 1 por botijão.",
+   "dia": "Não precisa correr para comprar botijão extra: a diferença do imposto é de R$ 0,91. Em janeiro, antes do aumento de 1º/02, vale conferir no app Meu Social se a sua família tem direito ao Gás do Povo.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "O botijão vai subir quanto na loja?",
+     "texto": "O imposto sobe <b>R$ 0,91</b> por botijão de 13 kg. O preço final é cada revenda que decide, e ele pode mudar mais ou menos que isso por outros motivos.",
+     "nota": "Fonte: Confaz, via Exame (28/10/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Quem tem direito ao Gás do Povo?",
+     "texto": "Famílias do CadÚnico com renda de até <b>meio salário mínimo por pessoa</b>; em 2027, R$ 871,50. Família de 2 ou 3 pessoas recebe um botijão a cada 3 meses; de 4 ou mais, a cada 2 meses.",
+     "nota": "Fontes: MME (22/12/2026) e A Tarde (26/11/2026). O valor de 2027 é conta da Conta Leve sobre o mínimo de R$ 1.743."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Como eu consulto e retiro?",
+     "texto": "Consulte no app <b>Meu Social – Gás do Povo</b>, no Portal Cidadão Caixa ou no <b>Disque Social 121</b>. Na revenda credenciada, a retirada é na maquininha, com o cartão do Bolsa Família e a senha, ou com o CPF e um código por SMS.",
+     "nota": "Fonte: A Tarde (26/11/2026)."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Desconfie de quem cobra para \"liberar\" o benefício. O botijão é gratuito, e a consulta é feita pelos canais oficiais: app, Caixa e 121.",
+     "nota": "Fontes: MME (22/12/2026); canais via A Tarde (26/11/2026)."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "A regra de quem entra aparece de dois jeitos: o ministério fala em CadÚnico com renda de até meio mínimo por pessoa; reportagens falam em famílias do Bolsa Família com duas pessoas ou mais. E o novo valor de referência da Bahia não foi divulgado.",
+     "nota": "Fontes: MME (22/12/2026); A Tarde (26/11/2026)."
+    }
+   ],
+   "perfis": [
+    "casa",
+    "familia",
+    "carro"
+   ]
+  },
   {
    "id": "inss-fim-de-ano",
    "rotulo": "INSS no fim de ano × Aposentadoria de 2027",
@@ -1709,7 +1866,7 @@
   }
  ],
  "destaques": {
-  "noticia": "inss-fim-de-ano",
+  "noticia": "aparelho-queimado",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",

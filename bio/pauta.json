@@ -1,35 +1,35 @@
 {
- "data": "2026-12-25",
+ "data": "2026-12-26",
  "para": "Guilt (Muse): posts prontos para agendar",
  "status": "aprovado pela Tai: este arquivo só muda quando a Tai aprova a publicação do site",
  "itens": [
   {
-   "id": "inss-fim-de-ano",
-   "num": 25,
-   "quem": "Tai",
-   "titulo": "INSS no fim de ano × Aposentadoria de 2027",
-   "gancho": "A aposentadoria de dezembro volta a cair na segunda, 28/12, e vai até 8 de janeiro. Mas o aumento de 2027 só aparece no fim de janeiro. Veja o dia certo pelo final do cartão:",
-   "link": "https://contalevewt.vercel.app/n/inss-fim-de-ano/",
-   "imagem": "https://images.unsplash.com/photo-1758686253992-62c9c69dfe61?w=1080&h=1350&q=70&auto=format&fit=crop",
+   "id": "aparelho-queimado",
+   "num": 27,
+   "quem": "Wesley",
+   "titulo": "Temporal de verão × Aparelho queimado",
+   "gancho": "Aparelho queimado no temporal: você tem até 5 anos para pedir o ressarcimento à distribuidora. Veja o passo a passo antes da chuva do fim de semana:",
+   "link": "https://contalevewt.vercel.app/n/aparelho-queimado/",
+   "imagem": "https://images.unsplash.com/photo-1642947746939-f49ca9096628?w=1080&h=1350&q=70&auto=format&fit=crop",
    "fontes": [
-    "INSS, via Agência Gov (22/12/2026)",
-    "INSS, calendário de 2027, via Agência Brasil e O Povo (08/12/2026); Decreto 13.219/2026"
+    "Inmet, via Metrópoles (26/12/2026)",
+    "Aneel, Resolução 1.000/2021, via Idec"
    ],
-   "legenda": "A aposentadoria de dezembro volta a cair na segunda, 28/12, e vai até 8 de janeiro. Mas o aumento de 2027 só aparece no fim de janeiro. Veja o dia certo pelo final do cartão:\n\nAté domingo, 27/12, descubra o final do cartão de quem você ajuda a cuidar: é o último número antes do traço. Na hora de dividir IPVA, material escolar e as contas de janeiro, conte com o valor antigo até o fim do mês.\n\nTudo explicado no link da bio.\n\nFontes: INSS, via Agência Gov (22/12/2026); INSS, calendário de 2027, via Agência Brasil e O Povo (08/12/2026); Decreto 13.219/2026\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
+   "legenda": "Aparelho queimado no temporal: você tem até 5 anos para pedir o ressarcimento à distribuidora. Veja o passo a passo antes da chuva do fim de semana:\n\nAntes da chuva deste fim de semana, tire da tomada a TV, o computador e os carregadores. Se algo queimar, anote o dia e a hora e ligue no 116 da Coelba. Não mande consertar antes da vistoria.\n\nTudo explicado no link da bio.\n\nFontes: Inmet, via Metrópoles (26/12/2026); Aneel, Resolução 1.000/2021, via Idec\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
   },
   {
-   "id": "fio-b-2027",
-   "num": 24,
-   "quem": "Wesley",
-   "titulo": "Fio B em 2027 × Placas no telhado",
-   "gancho": "Quem pediu a ligação da placa solar depois de 7 de janeiro de 2023 paga um pouco mais pela rede a partir de 1º/01. Quem pediu até essa data não muda nada. Entenda antes de fechar orçamento:",
-   "link": "https://contalevewt.vercel.app/n/fio-b-2027/",
-   "imagem": "https://images.unsplash.com/photo-1780445392792-556e5609c5ab?w=1080&h=1350&q=70&auto=format&fit=crop",
+   "id": "gas-2027",
+   "num": 26,
+   "quem": "Tai",
+   "titulo": "Gás de cozinha em 2027 × Gás do Povo",
+   "gancho": "O imposto do gás de cozinha sobe em 1º de fevereiro: R$ 0,91 a mais por botijão. E tem família que não vai sentir nada. Veja quem:",
+   "link": "https://contalevewt.vercel.app/n/gas-2027/",
+   "imagem": "https://images.unsplash.com/photo-1739598752069-6806ce5d762a?w=1080&h=1350&q=70&auto=format&fit=crop",
    "fontes": [
-    "Lei 14.300/2022, art. 27 (Planalto)",
-    "especialistas, via Correio (03/09/2026)"
+    "Confaz, Convênios ICMS 127 e 128/2026, via Exame (28/10/2026)",
+    "Ministério de Minas e Energia (22/12/2026)"
    ],
-   "legenda": "Quem pediu a ligação da placa solar depois de 7 de janeiro de 2023 paga um pouco mais pela rede a partir de 1º/01. Quem pediu até essa data não muda nada. Entenda antes de fechar orçamento:\n\nVai pedir orçamento de placa em janeiro? Peça a simulação já com o Fio B de 2027 (75%) e de 2028 (90%), e veja quanto a conta cai em cada um desses anos. Já tem placa? Confirme com a empresa que instalou a data do pedido de ligação à distribuidora: é ela que diz se a regra nova vale para você.\n\nTudo explicado no link da bio.\n\nFontes: Lei 14.300/2022, art. 27 (Planalto); especialistas, via Correio (03/09/2026)\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
+   "legenda": "O imposto do gás de cozinha sobe em 1º de fevereiro: R$ 0,91 a mais por botijão. E tem família que não vai sentir nada. Veja quem:\n\nNão precisa correr para comprar botijão extra: a diferença do imposto é de R$ 0,91. Em janeiro, antes do aumento de 1º/02, vale conferir no app Meu Social se a sua família tem direito ao Gás do Povo.\n\nTudo explicado no link da bio.\n\nFontes: Confaz, Convênios ICMS 127 e 128/2026, via Exame (28/10/2026); Ministério de Minas e Energia (22/12/2026)\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
   }
  ],
  "roteiros": ""
