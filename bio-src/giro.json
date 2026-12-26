@@ -2,17 +2,482 @@
  "semana": "20 a 26 de dezembro",
  "economia": 0.15,
  "fita": [
-  "Prévia da inflação: 2026 fecha em <b>5,08%</b>, acima do teto da meta",
-  "Baixa renda no CadÚnico: <b>100%</b> da CBS da conta de luz de volta a partir de 2027",
-  "Bancos: agência abre só das <b>9h às 11h</b> no dia 24 e fecha no dia 31",
-  "Tarifa Social: prazo para acertar o cadastro vai até <b>30/04/2027</b>",
-  "Conta de casa que vence em 25/12, 31/12 ou 1º/01: paga no <b>dia útil seguinte</b>, sem multa",
-  "Golpes de Natal: Febraban lista os <b>5</b> mais comuns",
-  "Mínimo de 2027: governo confirma <b>R$ 1.743</b>; decreto previsto antes do Natal",
+  "Aparelho queimado no temporal: até <b>5 anos</b> para pedir ressarcimento",
+  "Gás de cozinha: imposto sobe <b>R$ 0,91</b> por botijão em 1º/02",
+  "INSS: pagamento de dezembro volta em <b>28/12</b> e vai até 8 de janeiro",
+  "Placa solar nova: Fio B sobe para <b>75%</b> em 1º/01",
+  "Janeiro de 2027 com bandeira <b>verde</b>: sem taxa extra na conta de luz",
+  "Mínimo de 2027: decreto publicado, <b>R$ 1.743</b> a partir de 1º/01",
+  "Bancos: sem atendimento no dia <b>31</b>; tudo volta em 4 de janeiro",
   "Feira: IPTU com <b>20% de desconto</b> até 29/12",
   "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02"
  ],
  "conexoes": [
+  {
+   "id": "aparelho-queimado",
+   "rotulo": "Temporal de verão × Aparelho queimado",
+   "quem": "wesley",
+   "data": "2026-12-26",
+   "num": 27,
+   "pergunta": "Wesley, caiu um raio aqui perto e a TV não liga mais. A Coelba paga?",
+   "enviar": "Aparelho queimado no temporal: você tem até 5 anos para pedir o ressarcimento à distribuidora. Veja o passo a passo antes da chuva do fim de semana:",
+   "a": {
+    "tag": "Inmet",
+    "big": "Alerta",
+    "sub": "de calor e de temporal na Bahia neste fim de semana",
+    "h": "Fim de semana com calor forte e risco de temporal na Bahia",
+    "p": "O Inmet pôs a Bahia em alerta de <b>onda de calor até segunda, 28/12</b>, e a reportagem cita risco de temporal no fim de semana. Dica nossa: <b>tire os aparelhos da tomada antes da chuva</b>.",
+    "fonte": "Fonte: Inmet, via Metrópoles (26/12/2026)",
+    "link": "https://www.metropoles.com/brasil/ultimo-fim-de-semana-do-ano-sera-marcado-por-calor-extremo-e-risco-de-enchentes",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1642947746939-f49ca9096628?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Raios sobre uma cidade à noite, com nuvens de tempestade"
+    },
+    "story_q": "Na sua casa, vocês tiram tudo da tomada quando começa a trovejar?",
+    "enviar": "Bahia em alerta de calor neste fim de semana, com risco de temporal. Antes da chuva, tire os aparelhos da tomada:"
+   },
+   "b": {
+    "tag": "Seu direito",
+    "big": "5 anos",
+    "sub": "para pedir à distribuidora o conserto ou o dinheiro do aparelho",
+    "h": "Aparelho queimou depois de queda ou pico de energia? Dá para pedir ressarcimento",
+    "p": "A regra da Aneel dá <b>até 5 anos</b> para pedir. A distribuidora tem <b>10 dias</b> para vistoriar (1 dia útil se for geladeira com comida ou remédio) e, se aprovar, <b>20 dias</b> para pagar, consertar ou trocar.",
+    "fonte": "Fonte: Aneel, Resolução 1.000/2021, via Idec",
+    "link": "https://idec.org.br/consultas/dicas-e-direitos/saiba-quais-so-os-seus-direitos-em-caso-de-apages-eletricos",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1599709173687-64dcfed43386?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Tomada branca na parede de casa com um plugue conectado"
+    },
+    "story_q": "Você sabia que dá para pedir de volta o aparelho que queimou?",
+    "enviar": "Aparelho queimado depois de um pico de energia: você tem até 5 anos para pedir o ressarcimento. Veja como:"
+   },
+   "cruza": "No temporal, a rede oscila: a luz cai, volta e às vezes volta com um pico. Quem queima é o aparelho que estava na tomada. E se queimar mesmo assim, a distribuidora pode ter que pagar.",
+   "dia": "Antes da chuva deste fim de semana, tire da tomada a TV, o computador e os carregadores. Se algo queimar, anote o dia e a hora e ligue no 116 da Coelba. Não mande consertar antes da vistoria.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Preciso da nota fiscal?",
+     "texto": "Se você pedir em <b>até 90 dias</b>, a distribuidora não pode exigir a nota fiscal da compra nem uma declaração de responsabilidade. Por isso, quanto antes, melhor.",
+     "nota": "Fonte: Aneel, Resolução 1.000/2021, via Idec."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Como eu peço na Coelba?",
+     "texto": "Pelo <b>116</b>, ligação grátis, no site da Neoenergia Coelba, na área de ressarcimento de danos elétricos, ou numa agência.",
+     "nota": "Fonte: Neoenergia Coelba, via A Tarde (02/05/2025)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E se a Coelba negar?",
+     "texto": "A empresa tem que explicar o motivo e avisar que você pode recorrer à agência reguladora do estado ou à <b>Aneel</b>.",
+     "nota": "Fonte: Aneel, Resolução 1.000/2021, via Idec."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Deixar para depois. Passados 90 dias, a empresa já pode pedir a nota fiscal. E não mexa em tomada nem em fio no meio do temporal: tire os aparelhos antes de a chuva chegar.",
+     "nota": "Fonte: Aneel, Resolução 1.000/2021, via Idec. A dica da tomada é da Conta Leve."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Se Feira de Santana entra no alerta de tempestade: a reportagem só cita a Bahia e Barreiras. Confira a sua cidade no site do Inmet. E a comida perdida na geladeira por falta de luz não aparece nas regras que achamos: vale perguntar na Coelba ou no Procon.",
+     "nota": "Fontes: Inmet, via Metrópoles (26/12/2026); Idec."
+    }
+   ],
+   "cta": true,
+   "perfis": [
+    "casa",
+    "luz",
+    "familia"
+   ]
+  },
+  {
+   "id": "gas-2027",
+   "rotulo": "Gás de cozinha em 2027 × Gás do Povo",
+   "quem": "tailine",
+   "data": "2026-12-26",
+   "num": 26,
+   "pergunta": "Tai, o gás vai subir em fevereiro? Vale comprar um botijão a mais agora?",
+   "enviar": "O imposto do gás de cozinha sobe em 1º de fevereiro: R$ 0,91 a mais por botijão. E tem família que não vai sentir nada. Veja quem:",
+   "a": {
+    "tag": "ICMS",
+    "big": "R$ 0,91",
+    "sub": "a mais de imposto no botijão de 13 kg, a partir de 1º/02",
+    "h": "O imposto do gás e da gasolina sobe em 1º de fevereiro",
+    "p": "Os estados aumentaram o ICMS do gás de cozinha de R$ 1,47 para <b>R$ 1,54 por quilo</b>: no botijão de 13 kg, <b>R$ 0,91</b> a mais. Na gasolina, são R$ 0,07 por litro, uns <b>R$ 3,50</b> num tanque de 50 litros.",
+    "fonte": "Fonte: Confaz, Convênios ICMS 127 e 128/2026, via Exame (28/10/2026)",
+    "link": "https://exame.com/economia/estados-aprovam-aumento-do-icms-sobre-gasolina-diesel-e-gas-de-cozinha-a-partir-de-2027/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1739598752069-6806ce5d762a?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Boca de fogão a gás acesa, com a chama azul"
+    },
+    "story_q": "Você compraria um botijão a mais para economizar R$ 0,91?",
+    "enviar": "O imposto do gás de cozinha sobe em 1º de fevereiro: R$ 0,91 a mais por botijão."
+   },
+   "b": {
+    "tag": "Gás do Povo",
+    "big": "Grátis",
+    "sub": "o botijão continua sem custo para a família do programa",
+    "h": "O governo reajustou o que paga às revendas, mas a família não paga nada",
+    "p": "Uma portaria de 22/12 atualizou os valores do Gás do Povo para os vales de <b>janeiro a março de 2027</b>, com a Bahia entre os primeiros estados. Para a família, <b>nada muda: o botijão continua gratuito</b>.",
+    "fonte": "Fonte: Ministério de Minas e Energia (22/12/2026)",
+    "link": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/gas-do-povo-governo-federal-atualiza-precos-de-referencia-para-2027",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1773332585760-8b5dc6079a74?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mulher cozinhando no fogão da cozinha de casa"
+    },
+    "story_q": "Você sabia que o botijão do Gás do Povo continua grátis em 2027?",
+    "enviar": "O botijão do Gás do Povo continua grátis em 2027. Veja quem tem direito:"
+   },
+   "cruza": "O imposto mais alto entra no preço do botijão a partir de fevereiro, e quem compra paga. Quem está no Gás do Povo não sente: o governo é que paga a revenda. Para os outros, a parte do imposto é menos de R$ 1 por botijão.",
+   "dia": "Não precisa correr para comprar botijão extra: a diferença do imposto é de R$ 0,91. Em janeiro, antes do aumento de 1º/02, vale conferir no app Meu Social se a sua família tem direito ao Gás do Povo.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "O botijão vai subir quanto na loja?",
+     "texto": "O imposto sobe <b>R$ 0,91</b> por botijão de 13 kg. O preço final é cada revenda que decide, e ele pode mudar mais ou menos que isso por outros motivos.",
+     "nota": "Fonte: Confaz, via Exame (28/10/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Quem tem direito ao Gás do Povo?",
+     "texto": "Famílias do CadÚnico com renda de até <b>meio salário mínimo por pessoa</b>; em 2027, R$ 871,50. Segundo o A Tarde, família de 2 ou 3 pessoas recebe um botijão a cada 3 meses; de 4 ou mais, a cada 2 meses.",
+     "nota": "Fontes: MME (22/12/2026) e A Tarde (26/11/2026). O valor de 2027 é conta da Conta Leve sobre o mínimo de R$ 1.743."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Como eu consulto e retiro?",
+     "texto": "Consulte no app <b>Meu Social – Gás do Povo</b>, no Portal Cidadão Caixa ou no <b>Disque Social 121</b>. Na revenda credenciada, a retirada é na maquininha, com o cartão do Bolsa Família e a senha, ou com o CPF e um código por SMS.",
+     "nota": "Fonte: A Tarde (26/11/2026)."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Desconfie de quem cobra para \"liberar\" o benefício. O botijão é gratuito, e a consulta é feita pelos canais oficiais: app, Caixa e 121.",
+     "nota": "Fontes: MME (22/12/2026); canais via A Tarde (26/11/2026)."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "A regra de quem entra aparece de dois jeitos: o ministério fala em CadÚnico com renda de até meio mínimo por pessoa; reportagens falam em famílias do Bolsa Família com duas pessoas ou mais. E o novo valor de referência da Bahia não foi divulgado.",
+     "nota": "Fontes: MME (22/12/2026); A Tarde (26/11/2026)."
+    }
+   ],
+   "perfis": [
+    "casa",
+    "familia",
+    "carro"
+   ]
+  },
+  {
+   "id": "inss-fim-de-ano",
+   "rotulo": "INSS no fim de ano × Aposentadoria de 2027",
+   "quem": "tailine",
+   "data": "2026-12-25",
+   "num": 25,
+   "pergunta": "Tai, a aposentadoria da minha mãe ainda não caiu. E o aumento de 2027, vem quando?",
+   "enviar": "A aposentadoria de dezembro volta a cair na segunda, 28/12, e vai até 8 de janeiro. Mas o aumento de 2027 só aparece no fim de janeiro. Veja o dia certo pelo final do cartão:",
+   "a": {
+    "tag": "INSS",
+    "big": "28/12",
+    "sub": "o pagamento de dezembro volta depois do Natal",
+    "h": "Aposentadoria de dezembro: quem ainda não recebeu, recebe a partir de segunda",
+    "p": "Quem ganha até um salário mínimo com final <b>3, 4 e 5</b> recebe em <b>28, 29 e 30/12</b>; finais 6 a 0, de 4 a 8 de janeiro. Quem ganha acima do mínimo recebe tudo de <b>4 a 8 de janeiro</b>.",
+    "fonte": "Fonte: INSS, via Agência Gov (22/12/2026)",
+    "link": "https://agenciagov.ebc.com.br/noticias/202612/comeca-nesta-terca-22-o-pagamento-de-beneficios-referentes-ao-mes-de-dezembro",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1758686253992-62c9c69dfe61?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Casal de idosos no sofá olhando juntos o celular"
+    },
+    "story_q": "Você sabe o final do cartão da aposentadoria lá de casa?",
+    "enviar": "A aposentadoria de dezembro volta a cair na segunda, 28/12. Veja o dia pelo final do cartão:"
+   },
+   "b": {
+    "tag": "2027",
+    "big": "R$ 1.743",
+    "sub": "o novo piso do INSS, com o dinheiro no fim de janeiro",
+    "h": "O aumento vale a partir de 1º de janeiro, mas só cai no fim do mês",
+    "p": "Quem recebe um salário mínimo passa a <b>R$ 1.743</b>, R$ 122 a mais. O primeiro pagamento com esse valor cai de <b>25/01 a 05/02</b>. Quem ganha acima do mínimo recebe o reajuste de 1º a 5 de fevereiro.",
+    "fonte": "Fonte: INSS, calendário de 2027, via Agência Brasil e O Povo (08/12/2026); Decreto 13.219/2026",
+    "link": "https://www.opovo.com.br/noticias/economia/2026/12/08/inss-divulga-calendario-de-pagamentos-para-2027.html",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1758874960868-eebf9d36d5d5?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Senhora sentada à mesa da cozinha"
+    },
+    "story_q": "O aumento do INSS cai em janeiro ou em fevereiro? Chuta aí",
+    "enviar": "O aumento do INSS de 2027 só cai no fim de janeiro. Veja as datas:"
+   },
+   "cruza": "O dinheiro que cai de 4 a 8 de janeiro ainda é o de dezembro, com o valor antigo. O aumento de 2027 só chega na conta a partir de 25 de janeiro. Quem soma os dois na cabeça corre o risco de fazer as contas do começo do ano com um dinheiro que ainda não veio.",
+   "dia": "Até domingo, 27/12, descubra o final do cartão de quem você ajuda a cuidar: é o último número antes do traço. Na hora de dividir IPVA, material escolar e as contas de janeiro, conte com o valor antigo até o fim do mês.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Como eu sei o final do benefício?",
+     "texto": "É o último número do benefício <b>sem contar o dígito depois do traço</b>. Exemplo: 0102-4 tem final 2.",
+     "nota": "Fonte: INSS, via Agência Gov (22/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Onde eu confiro se já caiu?",
+     "texto": "No site ou no aplicativo Meu INSS, em <b>Extrato de Pagamento</b>. Também pelo telefone <b>135</b>, de segunda a sábado, das 7h às 22h.",
+     "nota": "Fonte: INSS, via Agência Gov (22/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Quanto aumenta para quem ganha o mínimo?",
+     "texto": "De R$ 1.621 para <b>R$ 1.743</b>: R$ 122 a mais por mês, uns R$ 4 por dia. Vale também para pensão e BPC de um salário mínimo.",
+     "nota": "Fonte: Decreto 13.219/2026, via VG Notícias (24/12/2026). A conta por dia é da Conta Leve."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: achar que o dinheiro de 4 a 8 de janeiro já vem com aumento. Ele ainda é o pagamento de dezembro, com o valor antigo. Planeje o começo do ano com esse número.",
+     "nota": "Fonte: calendário do INSS, via Agência Gov (22/12/2026) e Agência Brasil (08/12/2026)."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Quanto sobe quem ganha <b>acima do mínimo</b>. O reajuste segue o INPC de 2026, o índice de inflação que corrige salários e benefícios, que o IBGE divulga em <b>12 de janeiro</b>. Até lá, qualquer porcentagem que circular é só estimativa.",
+     "nota": "Fonte: Jornal do Brasil (21/12/2026)."
+    }
+   ],
+   "perfis": [
+    "salario",
+    "familia",
+    "guardar"
+   ]
+  },
+  {
+   "id": "fio-b-2027",
+   "rotulo": "Fio B em 2027 × Placas no telhado",
+   "quem": "wesley",
+   "data": "2026-12-25",
+   "num": 24,
+   "cta": true,
+   "pergunta": "Wesley, ouvi que quem tem placa solar vai pagar mais em 2027. É verdade?",
+   "enviar": "Quem pediu a ligação da placa solar depois de 7 de janeiro de 2023 paga um pouco mais pela rede a partir de 1º/01. Quem pediu até essa data não muda nada. Entenda antes de fechar orçamento:",
+   "a": {
+    "tag": "Placa solar",
+    "big": "75%",
+    "sub": "do Fio B pago por quem tem placa nova, a partir de 1º/01",
+    "h": "Em janeiro, sobe a parte da rede que a placa solar nova paga",
+    "p": "A energia que a placa joga na rede e volta como crédito paga uma parte do <b>uso dos fios</b> da distribuidora, o Fio B. Essa parte sobe de 60% para <b>75% em 1º de janeiro de 2027</b> e para 90% em 2028. Vale para quem pediu a ligação depois de 7/1/2023.",
+    "fonte": "Fonte: Lei 14.300/2022, art. 27 (Planalto)",
+    "link": "https://planalto.gov.br/ccivil_03/_Ato2019-2022/2022/Lei/L14300.htm",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1780445392792-556e5609c5ab?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Placas solares num telhado de telhas de casa"
+    },
+    "story_q": "Você tem placa solar ou está pensando em ter?",
+    "enviar": "Em 1º/01, quem tem placa solar nova passa a pagar 75% do Fio B. Veja se é o seu caso:"
+   },
+   "b": {
+    "tag": "Na conta",
+    "big": "Não zera",
+    "sub": "mesmo com placa, a conta de luz continua",
+    "h": "Com placa no telhado, a conta de luz fica menor, mas não some",
+    "p": "Mesmo gerando a própria energia, a casa continua pagando o <b>custo mínimo da ligação</b>, a contribuição da iluminação pública e os impostos. Especialistas ouvidos pelo jornal falam em queda de até 85% na fatura, nunca em conta zero.",
+    "fonte": "Fonte: especialistas, via Correio (03/09/2026)",
+    "link": "https://www.correio24horas.com.br/economia/planejando-gastar-r-15-mil-em-placas-solares-saiba-por-que-a-conta-de-luz-nao-zera-0926",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1655300283246-1ef0317a565d?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Casa com placas solares no telhado num dia de sol"
+    },
+    "story_q": "Conta de luz zerada com placa solar: mito ou verdade?",
+    "enviar": "Placa solar diminui a conta de luz, mas não zera. Veja o que continua vindo:"
+   },
+   "cruza": "O Fio B é o \"aluguel\" dos fios que levam e trazem a energia. Na energia que volta como crédito, quem tem placa nova paga hoje R$ 60 de cada R$ 100 desse aluguel. Em 2027, passa a pagar R$ 75. É mais um motivo para desconfiar de quem promete conta zero.",
+   "dia": "Vai pedir orçamento de placa em janeiro? Peça a simulação já com o Fio B de 2027 (75%) e de 2028 (90%), e veja quanto a conta cai em cada um desses anos. Já tem placa? Confirme com a empresa que instalou a data do pedido de ligação à distribuidora: é ela que diz se a regra nova vale para você.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Já tenho placa. Muda alguma coisa para mim?",
+     "texto": "Depende da data do pedido. Quem já gerava antes da lei, ou pediu a ligação à distribuidora <b>até 7 de janeiro de 2023</b>, segue a regra antiga até 31 de dezembro de 2045. Quem pediu depois entra na regra nova.",
+     "nota": "Fonte: Lei 14.300/2022, art. 26."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "O Fio B cobra toda a energia que a placa gera?",
+     "texto": "Não. Ele incide só sobre a energia que vai para a rede e <b>volta como crédito</b>. A energia usada na hora em que a placa está gerando não passa pela conta da rede.",
+     "nota": "Fonte: Lei 14.300/2022, art. 27. A explicação sobre o uso na hora é da Conta Leve."
+    },
+    {
+     "tipo": "oportunidade",
+     "pergunta": "E tem alguma oportunidade nisso?",
+     "texto": "Tem: quem tem placa nova aproveita melhor usando os aparelhos de dia, enquanto o sol gera. Máquina de lavar, ferro e bomba d'água no meio do dia aproveitam a energia antes de ela virar crédito.",
+     "nota": "Orientação da Conta Leve, com base na Lei 14.300/2022, art. 27."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: orçamento que promete <b>conta zero</b> ou retorno rápido sem mostrar o Fio B de 2027 e 2028. A conta continua, e o retorno muda com a regra nova.",
+     "nota": "Fonte: especialistas, via Correio (03/09/2026); Lei 14.300/2022."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Quanto isso dá em reais na sua conta: depende da tarifa de cada distribuidora e de quanto a casa joga na rede. E a regra a partir de 2029 ainda depende de um cálculo que a Aneel não concluiu.",
+     "nota": "Fonte: Lei 14.300/2022, art. 17 e 27; Click Petróleo e Gás (11/11/2026)."
+    }
+   ],
+   "perfis": [
+    "luz",
+    "casa",
+    "negocio"
+   ]
+  },
+  {
+   "id": "chaves-pix",
+   "rotulo": "Chaves Pix expostas × Relatório do Banco Central",
+   "quem": "tailine",
+   "data": "2026-12-24",
+   "num": 23,
+   "pergunta": "Tai, vazaram dados de chaves Pix de novo. Como eu sei se a minha está em risco?",
+   "enviar": "Dados de 471 mil chaves Pix ficaram expostos, e o aviso oficial chega só pelo app do banco. Ligação ou mensagem falando disso é golpe. E dá pra ver de graça quais chaves estão no seu CPF:",
+   "a": {
+    "tag": "Pix",
+    "big": "471 mil",
+    "sub": "chaves Pix com dados expostos",
+    "h": "Banco Central avisa: dados de 471 mil chaves Pix ficaram expostos",
+    "p": "Eram chaves de clientes da Neon Pagamentos, e os dados ficaram expostos de <b>1º de agosto a 27 de novembro</b>. Apareceram nome, CPF, agência e conta; <b>senha, saldo e extrato, não</b>. O Banco Central avisou na terça, 22/12.",
+    "fonte": "Fonte: Banco Central, via Correio do Estado e InfoMoney (22/12/2026)",
+    "link": "https://correiodoestado.com.br/economia/2026/12/23/banco-central-comunica-exposicao-de-dados-de-471-mil-chaves-pix.html",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1703863128671-76fa78f21bd8?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mulher sentada à mesa olhando o celular"
+    },
+    "story_q": "Você atende ligação da \"central do banco\"?",
+    "enviar": "Dados de 471 mil chaves Pix ficaram expostos. O aviso oficial vem só pelo app. Entenda:"
+   },
+   "b": {
+    "tag": "Meu BC",
+    "big": "Grátis",
+    "sub": "relatório das chaves Pix no seu CPF",
+    "h": "Dá para ver todas as chaves Pix que estão no seu nome",
+    "p": "No Meu BC, o site do Banco Central, você entra com a conta gov.br (prata ou ouro, com a verificação em duas etapas ligada) e tira o <b>relatório de chaves Pix</b>, de graça. Ele mostra as chaves no seu CPF e ajuda a ver se tem <b>alguma que você não criou</b>.",
+    "fonte": "Fonte: gov.br, serviço \"Emitir relatório de chaves Pix\"",
+    "link": "https://www.gov.br/pt-br/servicos/emitir-relatorio-de-chaves-pix",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1758876020343-c8c2add9d527?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Homem de óculos conferindo papéis e o notebook na mesa"
+    },
+    "story_q": "Você sabe quantas chaves Pix tem no seu nome?",
+    "enviar": "Dá pra ver de graça todas as chaves Pix que estão no seu CPF. Veja como:"
+   },
+   "cruza": "Os dados expostos não mexem no dinheiro, mas ajudam o golpista a parecer o seu banco: ele pode ligar sabendo seu nome, seu CPF e sua agência. O relatório do Banco Central é o jeito de conferir se alguém criou chave no seu nome.",
+   "dia": "Nestes dias de festa: se ligarem ou mandarem mensagem falando desse vazamento, desligue. O aviso verdadeiro vem só pelo app ou internet banking. Até domingo, 27/12, tire o relatório de chaves no Meu BC e confira se você reconhece todas.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "O meu dinheiro corre risco?",
+     "texto": "Não diretamente. O Banco Central diz que os dados são de cadastro e não permitem mexer no dinheiro. O risco é o golpe que usa esses dados para convencer você.",
+     "nota": "Fonte: Banco Central, via InfoMoney (22/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Como eu sei se sou um dos afetados?",
+     "texto": "O caso é de chaves de clientes da Neon. Se você é cliente, o aviso chega <b>só pelo aplicativo ou pelo internet banking</b>. O Banco Central e os bancos não avisam por ligação, SMS, WhatsApp ou e-mail.",
+     "nota": "Fonte: Banco Central, via InfoMoney e Correio do Estado (22/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Achei uma chave que eu não criei. E agora?",
+     "texto": "Fale com o seu banco pelo app ou pelo telefone oficial, nunca por link que chegou por mensagem. O relatório das chaves de agora sai na hora; o completo, com as que foram excluídas, sai em até 2 dias úteis.",
+     "nota": "Fonte: gov.br, serviço \"Emitir relatório de chaves Pix\"."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: com nome, CPF e agência na mão, a ligação falsa parece de verdade. Banco não liga pedindo Pix, senha ou código. Desligue e ligue você, pelo número que está atrás do cartão.",
+     "nota": "Aviso sobre ligação e mensagem: Banco Central, via Correio do Estado (22/12/2026). A dica de ligar pelo número do cartão é orientação da Conta Leve."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "O Banco Central diz que exposição não quer dizer que os dados foram copiados: eles ficaram visíveis por um tempo e <b>podem</b> ter sido capturados. Ninguém disse ainda quando cada cliente vai receber o aviso. O caso está sendo investigado e pode terminar em multa ou suspensão da instituição no Pix.",
+     "nota": "Fonte: Banco Central, via Correio do Estado (22/12/2026)."
+    }
+   ],
+   "perfis": [
+    "pix",
+    "familia",
+    "guardar"
+   ]
+  },
+  {
+   "id": "verde-janeiro",
+   "rotulo": "Bandeira verde em janeiro × Chuveiro no verão",
+   "quem": "wesley",
+   "data": "2026-12-24",
+   "num": 22,
+   "cta": true,
+   "pergunta": "Wesley, janeiro vai ter bandeira verde. A minha conta vai vir menor?",
+   "enviar": "Janeiro vai ter bandeira verde, sem taxa extra na conta de luz. Mas com calor e criança de férias em casa, quem manda na conta é o consumo. Tem um ajuste no chuveiro que gasta até 30% menos:",
+   "a": {
+    "tag": "Bandeira de janeiro",
+    "big": "Verde",
+    "sub": "sem cobrança extra em janeiro de 2027",
+    "h": "Aneel mantém a bandeira verde em janeiro",
+    "p": "A Aneel anunciou na quarta, 23/12, que a <b>bandeira verde</b> segue em janeiro de 2027, por causa da chuva e dos reservatórios das hidrelétricas em bom nível. Ela só tira o adicional: <b>quem decide o tamanho da conta é o consumo</b>.",
+    "fonte": "Fonte: Aneel, via Reuters/Terra e Metrópoles (23/12/2026)",
+    "link": "https://www.terra.com.br/economia/aneel-anuncia-bandeira-verde-para-contas-de-luz-em-janeiro,31580bd6c35cc41b14a33b7609059afc3yerhtdj.html",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1762478153928-53e0c30e1e82?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Água passando pela barragem de uma hidrelétrica num dia nublado"
+    },
+    "story_q": "Bandeira verde: você acha que sua conta de janeiro vem menor?",
+    "enviar": "Janeiro vai ter bandeira verde. Mas isso não quer dizer conta menor. Entenda:"
+   },
+   "b": {
+    "tag": "Chuveiro",
+    "big": "30%",
+    "sub": "menos energia na posição verão",
+    "h": "No calor, o chuveiro na posição verão gasta até 30% menos",
+    "p": "A Neoenergia, dona da Coelba, diz que o chuveiro elétrico na <b>posição verão</b> consome até <b>30% menos</b>. E o ar-condicionado gasta menos entre <b>23 e 24 °C</b>, com o filtro limpo a cada duas semanas.",
+    "fonte": "Fonte: Neoenergia, orientações de economia no verão",
+    "link": "https://www.neoenergia.com/w/neoenergia-orienta-consumidores-para-economia-de-energia-no-verao",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1520156353154-28a9c9d46098?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Chuveiro na parede de um banheiro claro"
+    },
+    "story_q": "Na sua casa, o chuveiro fica no inverno ou no verão?",
+    "enviar": "O chuveiro na posição verão gasta até 30% menos. Faz a conta da sua casa:"
+   },
+   "cruza": "Com a bandeira verde, cada kWh custa o preço normal, sem adicional. Em janeiro, com calor e criança de férias em casa, o consumo sobe, e é aí que a conta cresce. O chuveiro tem um ajuste de um toque que já ajuda.",
+   "dia": "Hoje: vire a chave do chuveiro para verão. Se tem ar-condicionado, deixe entre 23 e 24 °C e limpe o filtro antes da virada do ano. E lembre: a conta que chega em janeiro ainda traz boa parte do consumo das festas de dezembro.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Quanto a bandeira verde economiza?",
+     "texto": "Numa casa que gasta 200 kWh no mês, a bandeira amarela somaria uns <b>R$ 3,77</b>, e a vermelha mais alta, uns <b>R$ 15,75</b>. Em janeiro, esse adicional é zero.",
+     "nota": "Conta feita pela Conta Leve com os valores das bandeiras: R$ 1,885 (amarela) e R$ 7,877 (vermelha patamar 2) a cada 100 kWh. Fonte: Aneel, via Metrópoles (23/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Quanto o chuveiro no verão faz de diferença?",
+     "texto": "Imagina uma família de 4 pessoas, com banhos de 8 minutos num chuveiro de 5.500 W: dá uns <b>88 kWh</b> no mês. Com até 30% a menos, são uns <b>26 kWh</b> de folga. Multiplique pelo valor do kWh na sua conta da Coelba.",
+     "nota": "Conta feita pela Conta Leve: 5,5 kW × 32 minutos por dia × 30 dias. O consumo real depende do chuveiro e do tempo de banho."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Ventilador ou ar-condicionado?",
+     "texto": "Se tiver ar, a Neoenergia orienta deixar entre 23 e 24 °C e limpar o filtro a cada duas semanas. O modelo inverter chega a gastar até 60% menos que o comum, o que vale lembrar na hora de trocar de aparelho.",
+     "nota": "Fonte: Neoenergia, orientações de economia no verão."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "A bandeira de fevereiro. A Aneel decide mês a mês, olhando a chuva e o custo de gerar energia, e anuncia perto do fim do mês anterior. Verde em janeiro não garante verde no Carnaval.",
+     "nota": "Como funciona a bandeira: Aneel, via Terra Brasil Notícias (21/12/2026). Bandeira de janeiro: Aneel, via Metrópoles (23/12/2026)."
+    }
+   ],
+   "perfis": [
+    "luz",
+    "casa",
+    "familia"
+   ]
+  },
   {
    "id": "inflacao-2026",
    "rotulo": "Prévia da inflação × Dinheiro guardado",
@@ -63,8 +528,8 @@
     {
      "tipo": "duvida",
      "pergunta": "Meu salário vai subir com isso?",
-     "texto": "Quem ganha o mínimo deve passar a <b>R$ 1.743</b> em janeiro: o governo confirmou o valor, e falta o decreto, previsto para antes do Natal. Quem recebe acima do mínimo pelo INSS tem reajuste pela inflação que corrige salários (INPC) do ano todo, que só sai em janeiro. Os outros salários dependem do acordo de cada categoria.",
-     "nota": "Fonte: Governo Federal, via Bahia Notícias (18/12/2026)."
+     "texto": "Quem ganha o mínimo passa a <b>R$ 1.743</b> em janeiro: o decreto com esse valor saiu em 23/12. Quem recebe acima do mínimo pelo INSS tem reajuste pela inflação que corrige salários (INPC) do ano todo, que só sai em janeiro. Os outros salários dependem do acordo de cada categoria.",
+     "nota": "Fonte: Decreto 13.219/2026, via VG Notícias (24/12/2026)."
     },
     {
      "tipo": "oportunidade",
@@ -177,13 +642,13 @@
    "data": "2026-12-22",
    "num": 19,
    "pergunta": "Tai, preciso resolver uma coisa no banco antes do Ano Novo. Até quando dá?",
-   "enviar": "Agência abre só das 9h às 11h no dia 24 e fica fechada no dia 31. Conta de luz que vence no feriado dá pra pagar depois sem multa, mas imposto não. Olha o calendário:",
+   "enviar": "Agência fecha no dia 31 e só volta em 4 de janeiro. Conta de luz que vence no feriado dá pra pagar depois sem multa, mas imposto não. Olha o calendário:",
    "a": {
     "tag": "Bancos no fim de ano",
     "big": "30/12",
     "sub": "último dia normal nas agências",
-    "h": "Agência abre só duas horinhas na véspera de Natal e fecha no dia 31",
-    "p": "Na quinta, 24/12, as agências abrem só das <b>9h às 11h</b>. Depois do Natal, o último dia normal é <b>quarta, 30/12</b>: no dia 31 não tem atendimento, e tudo volta na segunda, 4 de janeiro.",
+    "h": "Agência abriu só duas horinhas na véspera de Natal e fecha no dia 31",
+    "p": "Na quinta, 24/12, as agências abriram só das <b>9h às 11h</b>. Depois do Natal, o último dia normal é <b>quarta, 30/12</b>: no dia 31 não tem atendimento, e tudo volta na segunda, 4 de janeiro.",
     "fonte": "Fonte: Febraban (11/12/2026)",
     "link": "https://portal.febraban.org.br/noticia/4540/pt-br/",
     "foto": {
@@ -191,7 +656,7 @@
      "alt": "Mão digitando no teclado de um caixa eletrônico"
     },
     "story_q": "Você ainda vai precisar ir ao banco este ano?",
-    "enviar": "Agência abre só das 9h às 11h no dia 24 e fecha no dia 31. Veja o calendário:"
+    "enviar": "Agência fecha no dia 31 e só volta em 4 de janeiro. Veja o calendário:"
    },
    "b": {
     "tag": "Contas de fim de ano",
@@ -209,7 +674,7 @@
     "enviar": "Conta de luz que vence no feriado pode ser paga depois, sem multa. Imposto, não. Entenda:"
    },
    "cruza": "Agência fechada não muda só o dia de ir ao banco: muda o dia de pagar. A conta de casa pode esperar o dia útil seguinte, mas o imposto não espera. E o Pix e o app do banco seguem funcionando todos os dias.",
-   "dia": "Precisa sacar ou falar com o gerente? Vá até quarta, 30/12 (no dia 24, só das 9h às 11h). Conta de luz, água ou telefone que vence em 25/12, 31/12 ou 1º/01 pode ser paga no dia útil seguinte sem multa; imposto, não: pague antes.",
+   "dia": "Precisa sacar ou falar com o gerente? Vá até quarta, 30/12. Conta de luz, água ou telefone que vence em 25/12, 31/12 ou 1º/01 pode ser paga no dia útil seguinte sem multa; imposto, não: pague antes.",
    "extras": [
     {
      "tipo": "duvida",
@@ -407,7 +872,7 @@
    "data": "2026-12-21",
    "num": 16,
    "pergunta": "Wesley, posso deixar o pisca-pisca ligado a noite toda?",
-   "enviar": "Pisca-pisca ligado a noite toda gasta mais que o dobro. E bandeira verde não garante conta menor. Olha a conta antes da ceia:",
+   "enviar": "Pisca-pisca ligado a noite toda gasta mais que o dobro. E bandeira verde não garante conta menor. Olha a conta antes da virada:",
    "cta": true,
    "a": {
     "tag": "Bandeira de dezembro",
@@ -436,11 +901,11 @@
      "src": "https://images.unsplash.com/photo-1733436134041-c0bed1cd888c?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Casa enfeitada com luzes de Natal à noite"
     },
-    "story_q": "Pisca-pisca: a noite toda ou só até a ceia?",
+    "story_q": "Pisca-pisca: a noite toda ou só até a hora de dormir?",
     "enviar": "Pisca-pisca ligado a noite toda gasta mais que o dobro. Olha a conta:"
    },
    "cruza": "Com a bandeira verde, cada kWh custa o preço normal, sem adicional. Então o que mexe na conta de dezembro é o que fica ligado. E o pisca-pisca é um dos poucos gastos que dá pra cortar sem perder a festa.",
-   "dia": "Ligue as luzes quando a família chegar e desligue na hora de dormir, ou use um timer de tomada. Na noite de 24, a noite especial, vale deixar aceso até a ceia acabar. E confira se o enfeite tem selo do Inmetro.",
+   "dia": "Ligue as luzes quando a família chegar e desligue na hora de dormir, ou use um timer de tomada. Na virada do ano, a noite especial, vale deixar aceso até a festa acabar. E confira se o enfeite tem selo do Inmetro.",
    "extras": [
     {
      "tipo": "duvida",
@@ -518,7 +983,7 @@
     "enviar": "Presente que não serviu: a loja é obrigada a trocar? Depende. Olha antes de ir:"
    },
    "cruza": "Natal é dia de abrir presente junto, e janeiro é mês de troca. Justo nessa época, o Procon da cidade segura as audiências até 20 de janeiro. Quanto mais a gente souber dos nossos direitos, menos vai precisar dele.",
-   "dia": "Vai comprar presente até o dia 24? Peça a nota e o prazo de troca por escrito, e mande o cupom junto. Ganhou e não serviu? Guarde a embalagem e a nota, e procure a loja dentro do prazo que ela prometeu.",
+   "dia": "Ainda vai dar presente na virada? Peça a nota e o prazo de troca por escrito, e mande o cupom junto. Ganhou e não serviu? Guarde a embalagem e a nota, e procure a loja dentro do prazo que ela prometeu.",
    "extras": [
     {
      "tipo": "duvida",
@@ -818,7 +1283,7 @@
     {
      "tipo": "duvida",
      "pergunta": "A conta vai ficar mais cara no verão?",
-     "texto": "O preço do kWh não muda por ser verão. O que muda é o quanto a gente usa. Por isso a conta de janeiro costuma vir mais alta, mesmo sem reajuste. A bandeira de janeiro a Aneel ainda vai anunciar.",
+     "texto": "O preço do kWh não muda por ser verão. O que muda é o quanto a gente usa. Por isso a conta de janeiro costuma vir mais alta, mesmo sem reajuste. Em janeiro, a bandeira segue verde, sem adicional (conexão nº 22).",
      "nota": "Os 35% são estimativa da Coelba para o consumo na Bahia, não aumento de tarifa."
     },
     {
@@ -862,9 +1327,9 @@
    "a": {
     "tag": "Salário mínimo",
     "big": "R$ 1.743",
-    "sub": "confirmado pelo governo",
+    "sub": "fixado por decreto em 23/12",
     "h": "Inflação de novembro fecha a conta do mínimo de 2027",
-    "p": "A inflação que corrige salários (INPC) somou <b>4,89%</b> em 12 meses até novembro. Com o ganho real de 2,5%, o mínimo vai a <b>R$ 1.743</b> em janeiro, valor confirmado pelo governo em 18/12.",
+    "p": "A inflação que corrige salários (INPC) somou <b>4,89%</b> em 12 meses até novembro. Com o ganho real de 2,5%, o mínimo vai a <b>R$ 1.743</b> em janeiro, valor fixado pelo Decreto 13.219, de 23/12.",
     "fonte": "Fonte: IBGE e Ministério do Planejamento, via Bahia Notícias",
     "link": "https://www.bahianoticias.com.br/noticia/324862-governo-confirma-salario-minimo-de-r-1743-para-janeiro-de-2027-decreto-deve-sair-antes-do-natal",
     "foto": {
@@ -903,10 +1368,10 @@
      "nota": "Fonte: INSS, via meutudo."
     },
     {
-     "tipo": "aberto",
+     "tipo": "duvida",
      "pergunta": "Esse valor já é oficial?",
-     "texto": "Quase. O Ministério do Planejamento confirmou os R$ 1.743 em 18/12, mas o valor só vale de verdade com o decreto do presidente, previsto para antes do Natal. No ano passado, ele foi assinado em <b>23 de dezembro</b>.",
-     "nota": "Fonte: Ministério do Planejamento, via Bahia Notícias (18/12/2026). O mínimo de 2026 foi fixado pelo Decreto 12.797, de 23/12/2025."
+     "texto": "Sim. O decreto saiu em 23/12/2026, numa edição extra do Diário Oficial: <b>R$ 1.743</b> por mês, R$ 58,10 por dia e R$ 8,30 por hora, a partir de 1º de janeiro.",
+     "nota": "Fonte: Decreto 13.219/2026, via VG Notícias e Atlas Público (23 e 24/12/2026)."
     },
     {
      "tipo": "oportunidade",
@@ -1401,7 +1866,7 @@
   }
  ],
  "destaques": {
-  "noticia": "cbs-luz",
+  "noticia": "aparelho-queimado",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",
@@ -1409,6 +1874,24 @@
   }
  },
  "posts": [
+  {
+   "data": "2026-12-24",
+   "formato": "Reel",
+   "link": "https://www.instagram.com/reel/DhU6zgPsFB0/",
+   "capa": "3 golpes reais <mark>com cara de série</mark>",
+   "capa_sub": "Taxa de embarque, falsa central e boleto de luz",
+   "titulo": "3 golpes reais que parecem roteiro de série",
+   "resumo": "Tem mensagem com dados reais do voo cobrando taxa por Pix, ligação da falsa central do banco e boleto falso da conta de luz. A fantasia muda, mas a pressa é a mesma: confira no app oficial e, se já pagou, conteste no banco o quanto antes."
+  },
+  {
+   "data": "2026-12-23",
+   "formato": "Reel",
+   "link": "https://www.instagram.com/reel/DhTG2Fwu0Lf/",
+   "capa": "Pisca-pisca a noite toda <mark>gasta mais que o dobro</mark>",
+   "capa_sub": "E bandeira verde não garante conta menor",
+   "titulo": "Bandeira verde e pisca-pisca: o que pesa na conta de dezembro",
+   "resumo": "A bandeira verde só tira o adicional: quem decide o tamanho da conta é o consumo. Um pisca-pisca de 100 luzinhas que puxa 50 W no total, ligado 11 horas por noite, gasta 16,5 kWh no mês; ligado 5 horas, cai para 7,5 kWh."
+  },
   {
    "data": "2026-12-22",
    "formato": "Reel",
