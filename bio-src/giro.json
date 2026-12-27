@@ -1,18 +1,163 @@
 {
- "semana": "20 a 26 de dezembro",
+ "semana": "27 de dezembro a 2 de janeiro",
  "economia": 0.15,
  "fita": [
+  "Mega da Virada: apostas até as <b>22h de 31/12</b>; sorteio em 1º/01, às 11h",
+  "Placa solar nova: encargo de 2027 leva <b>52,9%</b> do desconto",
   "Aparelho queimado no temporal: até <b>5 anos</b> para pedir ressarcimento",
-  "Gás de cozinha: imposto sobe <b>R$ 0,91</b> por botijão em 1º/02",
   "INSS: pagamento de dezembro volta em <b>28/12</b> e vai até 8 de janeiro",
-  "Placa solar nova: Fio B sobe para <b>75%</b> em 1º/01",
-  "Janeiro de 2027 com bandeira <b>verde</b>: sem taxa extra na conta de luz",
-  "Mínimo de 2027: decreto publicado, <b>R$ 1.743</b> a partir de 1º/01",
   "Bancos: sem atendimento no dia <b>31</b>; tudo volta em 4 de janeiro",
-  "Feira: IPTU com <b>20% de desconto</b> até 29/12",
+  "Mínimo de 2027: decreto publicado, <b>R$ 1.743</b> a partir de 1º/01",
+  "Placa solar nova: Fio B sobe para <b>75%</b> em 1º/01",
+  "Feira: IPTU com <b>20% de desconto</b> até terça, 29/12",
   "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02"
  ],
  "conexoes": [
+  {
+   "id": "mega-virada-bolao",
+   "rotulo": "Mega da Virada × Bolão falso",
+   "quem": "tailine",
+   "data": "2026-12-27",
+   "num": 29,
+   "pergunta": "Tai, a família tá fazendo um bolão da Mega da Virada pelo WhatsApp. Como eu sei que é de verdade?",
+   "enviar": "Mega da Virada com prêmio estimado em mais de R$ 1 bilhão: o sorteio é em 1º de janeiro, às 11h. As apostas vão até as 22h do dia 31. Antes de pagar o bolão da família, vê como saber se ele é de verdade:",
+   "a": {
+    "tag": "Mega da Virada",
+    "big": "R$ 1 bi",
+    "sub": "prêmio estimado; sorteio em 1º/01, às 11h",
+    "h": "Mega da Virada: aposta até as 22h do dia 31, sorteio no dia 1º",
+    "p": "A aposta simples custa <b>R$ 6</b> e vale até as <b>22h de quinta, 31/12</b>, na lotérica ou nos canais da Caixa. Neste ano, o sorteio ficou para <b>1º de janeiro, às 11h</b>.",
+    "fonte": "Fonte: Caixa, via InfoMoney e Diário do Pará (21/12/2026)",
+    "link": "https://infomoney.com.br/consumo/mega-da-virada-2026-12-perguntas-e-respostas-sobre-o-premio",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1518688248740-7c31f1a945c4?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Bolas numeradas girando dentro do globo de sorteio"
+    },
+    "story_q": "Você vai jogar na Mega da Virada? Sim ou não?",
+    "enviar": "Mega da Virada: apostas até as 22h do dia 31 e sorteio em 1º de janeiro, às 11h. Veja:"
+   },
+   "b": {
+    "tag": "Golpe",
+    "big": "Bolão falso",
+    "sub": "cota vendida em grupo e site que imita a Caixa",
+    "h": "A Caixa alerta para bolão falso, site clonado e prêmio que pede taxa",
+    "p": "Os golpes mais comuns são <b>cotas de bolão que não existem</b>, vendidas em grupos e redes sociais, e sites com as cores da Caixa. Pela internet, o jogo só vale no <b>portal Loterias Online</b>, no app Loterias Caixa e no internet banking da Caixa.",
+    "fonte": "Fonte: Caixa, via Fast Company Brasil (14/12/2026) e Portal N10 (22/12/2026)",
+    "link": "https://fastcompanybrasil.com/money/mega-da-virada-2026-como-evitar-golpes-digitais-apostas/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1765582870011-ff3cfdb06700?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Família reunida em volta da mesa para uma refeição"
+    },
+    "story_q": "No bolão da sua família, quem guarda o comprovante?",
+    "enviar": "Bolão da Mega da Virada pelo WhatsApp? A Caixa alerta para cotas falsas. Veja como conferir:"
+   },
+   "cruza": "Prêmio de R$ 1 bilhão deixa todo mundo com vontade de entrar num bolão, e é aí que o golpista aparece. O bolão de verdade sempre tem comprovante oficial, com código. Sem comprovante, a cota não existe.",
+   "dia": "No bolão da família, combine quem faz o jogo e peça a foto do comprovante de cada aposta antes das 22h do dia 31. Pague só na lotérica, no app ou no portal da Caixa, nunca por link que chegou no grupo. Depois do sorteio, guarde o original: o prazo para retirar o prêmio é de 90 dias.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Qual é a chance de ganhar, de verdade?",
+     "texto": "Com a aposta simples, de 6 números, é <b>1 em 50.063.860</b>. Fazendo uma aposta por dia, a gente levaria, em média, mais de <b>137 mil anos</b> para acertar uma vez. Jogue só o que cabe no bolso, como diversão.",
+     "nota": "Fonte: Caixa, via InfoMoney (21/12/2026). A conta dos anos é da Conta Leve."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Até quando dá para entrar num bolão oficial?",
+     "texto": "As apostas simples vão até as <b>22h de 31/12</b>. As cotas de bolão oficial ainda podem ser compradas no portal ou no app Loterias Caixa até as <b>9h de 1º/01</b>. A lotérica que monta o bolão pode cobrar uma tarifa de até 35% sobre a cota.",
+     "nota": "Fonte: Caixa, via InfoMoney (21/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E se ganhar? Tem prazo para pegar o prêmio?",
+     "texto": "Tem: <b>90 dias corridos</b> depois do sorteio. Passou disso, o dinheiro vai para o Fies, o financiamento estudantil. No bilhete de papel, a Caixa recomenda escrever nome e CPF no verso.",
+     "nota": "Fonte: Caixa, via InfoMoney (21/12/2026) e Portal N10 (22/12/2026)."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: mensagem dizendo que você ganhou e pedindo uma taxa ou um Pix para \"liberar\" o prêmio é golpe. Prêmio de verdade não cobra nada. Caiu? Fale com o seu banco na hora e peça o MED do Pix. É uma tentativa: o dinheiro só volta se o banco confirmar o golpe e ainda houver saldo na conta do golpista. Registre boletim de ocorrência.",
+     "nota": "Fonte: Caixa, via Portal N10 (22/12/2026)."
+    }
+   ],
+   "perfis": [
+    "familia",
+    "pix",
+    "guardar"
+   ]
+  },
+  {
+   "id": "encargo-solar",
+   "rotulo": "Encargo novo da placa solar × Quem paga na Bahia",
+   "quem": "wesley",
+   "data": "2026-12-27",
+   "num": 28,
+   "cta": true,
+   "pergunta": "Wesley, coloquei placa solar em 2024. Esse encargo novo de 2027 vai pesar na minha conta?",
+   "enviar": "Placa solar ganha um encargo novo em janeiro, e o crédito não paga. Vale para quem pediu a placa depois de 7/1/2023; na Coelba, quem tem placa mais antiga fica de fora. Entenda:",
+   "a": {
+    "tag": "Placa solar",
+    "big": "ECR",
+    "sub": "encargo novo para quem tem placa, a partir de janeiro de 2027",
+    "h": "Placa solar nova ganha um encargo que o crédito não paga",
+    "p": "Uma lei de 2025 mandou quem recebe desconto na conta de luz bancar a parte dos subsídios que passar do teto. A Aneel aprovou as regras em <b>8 de dezembro</b>, e o encargo vale <b>a partir de janeiro de 2027</b>, numa cobrança que o crédito da placa não abate.",
+    "fonte": "Fonte: Aneel, via Canal Solar (09/12/2026); Lei 15.269/2025",
+    "link": "https://canalsolar.com.br/ecr-o-que-muda-para-o-consumidor/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1780445392692-a26e723dcf89?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Placas solares sobre um telhado de telhas vermelhas"
+    },
+    "story_q": "Você sabia que a placa solar nova vai ter um encargo novo em 2027?",
+    "enviar": "Placa solar pedida depois de 7/1/2023 ganha um encargo novo em janeiro, e o crédito não paga essa parte. Entenda:"
+   },
+   "b": {
+    "tag": "Na Bahia",
+    "big": "52,9%",
+    "sub": "do desconto da placa vira encargo em 2027, em todo o país",
+    "h": "De cada R$ 100 de desconto da placa, R$ 52,90 voltam como encargo",
+    "p": "Na energia que volta como crédito, a placa tem um desconto. Em 2027, de cada <b>R$ 100 desse desconto, R$ 52,90</b> viram encargo. Na Coelba, quem pediu a ligação da placa <b>até 7/1/2023 não paga</b>.",
+    "fonte": "Fonte: Aneel, via Portal Energia Limpa (17/12/2026) e Canal Solar (09/12/2026)",
+    "link": "https://energialimpa.live/aneel-aprova-r564-bi-cde-e-reduz-subsidios-solares-em-2027/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1605688688509-2d0af3946fc5?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Medidor de energia na parede externa de uma casa"
+    },
+    "story_q": "Sua placa solar foi ligada antes ou depois de 2023?",
+    "enviar": "Na Bahia, quem pediu a placa solar até 7/1/2023 não paga o encargo novo de 2027. Veja se é o seu caso:"
+   },
+   "cruza": "Quem tem placa nova já vai pagar mais pelo uso dos fios em janeiro, o Fio B (explicamos na conexão nº 24). O encargo novo vem por cima e aparece como cobrança, sem sair do crédito. As duas mudanças mexem só na conta de quem tem placa pedida depois de 7/1/2023.",
+   "dia": "Tem placa pedida depois de 7/1/2023? Guarde a conta de dezembro e compare com as de janeiro e fevereiro. Até junho, a distribuidora pode mostrar só uma mensagem com o percentual; de julho em diante, o encargo vem numa linha separada. Vai comprar placa? Peça que o orçamento já calcule o retorno com o Fio B de 75% e com esse encargo.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Eu não tenho placa. Muda alguma coisa pra mim?",
+     "texto": "Na sua conta, não. O encargo só aparece para quem recebe esse desconto, como quem tem placa ligada depois de 7/1/2023. A sua conta segue com as regras de sempre.",
+     "nota": "Fonte: Aneel, via Canal Solar (09/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E quem tem placa mais antiga, de antes de 2023?",
+     "texto": "Em distribuidora grande, como a Coelba, que atende quase toda a Bahia, quem pediu a ligação até <b>7/1/2023</b> fica de fora. Só nas distribuidoras pequenas, com mercado abaixo de 700 GWh por ano, a placa antiga também paga.",
+     "nota": "Fonte: Aneel, via Canal Solar (09/12/2026); Lei 14.300/2022."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: orçamento de placa feito com as regras antigas. Se o vendedor promete conta zero ou um retorno rápido sem falar de Fio B e desse encargo, peça a conta de novo, com as regras de 2027.",
+     "nota": "Fonte: Lei 14.300/2022; Aneel, via Canal Solar (09/12/2026)."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Quanto isso dá em reais em cada casa: depende de quanta energia volta como crédito, e não há conta oficial para a Coelba. O percentual de 52,9% também pode mudar: a Aneel prevê revisões a cada três meses, a primeira depois do fim de março de 2027, e a mudança não vale para trás.",
+     "nota": "Fonte: Aneel, via Portal Energia Limpa (17/12/2026) e Canal Solar (09/12/2026)."
+    }
+   ],
+   "perfis": [
+    "luz",
+    "casa",
+    "negocio"
+   ]
+  },
   {
    "id": "aparelho-queimado",
    "rotulo": "Temporal de verão × Aparelho queimado",
@@ -20,13 +165,13 @@
    "data": "2026-12-26",
    "num": 27,
    "pergunta": "Wesley, caiu um raio aqui perto e a TV não liga mais. A Coelba paga?",
-   "enviar": "Aparelho queimado no temporal: você tem até 5 anos para pedir o ressarcimento à distribuidora. Veja o passo a passo antes da chuva do fim de semana:",
+   "enviar": "Aparelho queimado no temporal: você tem até 5 anos para pedir o ressarcimento à distribuidora. Veja o passo a passo antes da próxima chuva forte:",
    "a": {
     "tag": "Inmet",
     "big": "Alerta",
-    "sub": "de calor e de temporal na Bahia neste fim de semana",
-    "h": "Fim de semana com calor forte e risco de temporal na Bahia",
-    "p": "O Inmet pôs a Bahia em alerta de <b>onda de calor até segunda, 28/12</b>, e a reportagem cita risco de temporal no fim de semana. Dica nossa: <b>tire os aparelhos da tomada antes da chuva</b>.",
+    "sub": "de calor e de temporal na Bahia até segunda, 28/12",
+    "h": "Fim de ano com calor forte e risco de temporal na Bahia",
+    "p": "O Inmet pôs a Bahia em alerta de <b>onda de calor até segunda, 28/12</b>, e a reportagem cita risco de temporal no último fim de semana do ano. Dica nossa: <b>tire os aparelhos da tomada antes da chuva</b>.",
     "fonte": "Fonte: Inmet, via Metrópoles (26/12/2026)",
     "link": "https://www.metropoles.com/brasil/ultimo-fim-de-semana-do-ano-sera-marcado-por-calor-extremo-e-risco-de-enchentes",
     "foto": {
@@ -34,7 +179,7 @@
      "alt": "Raios sobre uma cidade à noite, com nuvens de tempestade"
     },
     "story_q": "Na sua casa, vocês tiram tudo da tomada quando começa a trovejar?",
-    "enviar": "Bahia em alerta de calor neste fim de semana, com risco de temporal. Antes da chuva, tire os aparelhos da tomada:"
+    "enviar": "Bahia em alerta de calor até segunda, 28/12, com risco de temporal. Antes da chuva, tire os aparelhos da tomada:"
    },
    "b": {
     "tag": "Seu direito",
@@ -52,7 +197,7 @@
     "enviar": "Aparelho queimado depois de um pico de energia: você tem até 5 anos para pedir o ressarcimento. Veja como:"
    },
    "cruza": "No temporal, a rede oscila: a luz cai, volta e às vezes volta com um pico. Quem queima é o aparelho que estava na tomada. E se queimar mesmo assim, a distribuidora pode ter que pagar.",
-   "dia": "Antes da chuva deste fim de semana, tire da tomada a TV, o computador e os carregadores. Se algo queimar, anote o dia e a hora e ligue no 116 da Coelba. Não mande consertar antes da vistoria.",
+   "dia": "Antes da próxima chuva forte, tire da tomada a TV, o computador e os carregadores. Se algo queimar, anote o dia e a hora e ligue no 116 da Coelba. Não mande consertar antes da vistoria.",
    "extras": [
     {
      "tipo": "duvida",
@@ -182,7 +327,7 @@
     "tag": "INSS",
     "big": "28/12",
     "sub": "o pagamento de dezembro volta depois do Natal",
-    "h": "Aposentadoria de dezembro: quem ainda não recebeu, recebe a partir de segunda",
+    "h": "Aposentadoria de dezembro: quem ainda não recebeu, recebe a partir de segunda, 28/12",
     "p": "Quem ganha até um salário mínimo com final <b>3, 4 e 5</b> recebe em <b>28, 29 e 30/12</b>; finais 6 a 0, de 4 a 8 de janeiro. Quem ganha acima do mínimo recebe tudo de <b>4 a 8 de janeiro</b>.",
     "fonte": "Fonte: INSS, via Agência Gov (22/12/2026)",
     "link": "https://agenciagov.ebc.com.br/noticias/202612/comeca-nesta-terca-22-o-pagamento-de-beneficios-referentes-ao-mes-de-dezembro",
@@ -209,7 +354,7 @@
     "enviar": "O aumento do INSS de 2027 só cai no fim de janeiro. Veja as datas:"
    },
    "cruza": "O dinheiro que cai de 4 a 8 de janeiro ainda é o de dezembro, com o valor antigo. O aumento de 2027 só chega na conta a partir de 25 de janeiro. Quem soma os dois na cabeça corre o risco de fazer as contas do começo do ano com um dinheiro que ainda não veio.",
-   "dia": "Até domingo, 27/12, descubra o final do cartão de quem você ajuda a cuidar: é o último número antes do traço. Na hora de dividir IPVA, material escolar e as contas de janeiro, conte com o valor antigo até o fim do mês.",
+   "dia": "Os pagamentos voltam na segunda, 28/12. Descubra o final do cartão de quem você ajuda a cuidar: é o último número antes do traço. Na hora de dividir IPVA, material escolar e as contas de janeiro, conte com o valor antigo até o fim do mês.",
    "extras": [
     {
      "tipo": "duvida",
@@ -366,7 +511,7 @@
     "enviar": "Dá pra ver de graça todas as chaves Pix que estão no seu CPF. Veja como:"
    },
    "cruza": "Os dados expostos não mexem no dinheiro, mas ajudam o golpista a parecer o seu banco: ele pode ligar sabendo seu nome, seu CPF e sua agência. O relatório do Banco Central é o jeito de conferir se alguém criou chave no seu nome.",
-   "dia": "Nestes dias de festa: se ligarem ou mandarem mensagem falando desse vazamento, desligue. O aviso verdadeiro vem só pelo app ou internet banking. Até domingo, 27/12, tire o relatório de chaves no Meu BC e confira se você reconhece todas.",
+   "dia": "Nestes dias de festa: se ligarem ou mandarem mensagem falando desse vazamento, desligue. O aviso verdadeiro vem só pelo app ou internet banking. Ainda nesta semana, antes do Ano-Novo, tire o relatório de chaves no Meu BC e confira se você reconhece todas.",
    "extras": [
     {
      "tipo": "duvida",
@@ -800,7 +945,7 @@
    "data": "2026-12-21",
    "num": 17,
    "pergunta": "Tai, vou fazer as compras de última hora. Como eu não caio em golpe?",
-   "enviar": "A Febraban listou os 5 golpes que mais aparecem no Natal. Tem um que chega como presente e cobra taxa na maquininha. Olha antes de sair pra comprar:",
+   "enviar": "A Febraban listou os 5 golpes que mais aparecem no Natal. Tem um que chega como presente e cobra taxa na maquininha. Olha antes de cair num deles nas compras de fim de ano:",
    "a": {
     "tag": "Golpes de Natal",
     "big": "5",
@@ -932,10 +1077,10 @@
      "nota": "Fonte: Neoenergia, via Sou Brasília."
     },
     {
-     "tipo": "aberto",
+     "tipo": "duvida",
      "pergunta": "E a bandeira de janeiro?",
-     "texto": "Ainda não saiu. A de dezembro foi anunciada em 27 de novembro, então a de janeiro deve vir nos próximos dias. Até lá, não dá para saber se janeiro vai ter cobrança extra.",
-     "nota": "Fonte: Aneel, via Agência Gov (27/11/2026)."
+     "texto": "Já saiu: a Aneel anunciou em 23/12 que janeiro segue na <b>bandeira verde</b>, sem adicional (explicamos na conexão nº 22). Mas isso não garante conta menor: quem manda é o consumo.",
+     "nota": "Fonte: Aneel, via Reuters/Terra e Metrópoles (23/12/2026)."
     }
    ],
    "perfis": [
@@ -1628,13 +1773,13 @@
    "rotulo": "Natal × Crédito",
    "quem": "tailine",
    "pergunta": "Tai, vale a pena parcelar os presentes?",
-   "enviar": "Quase metade das pessoas vai parcelar o Natal, logo agora que o atraso nas dívidas bateu recorde. Lê antes de passar o cartão:",
+   "enviar": "Quase metade das pessoas planejava parcelar o Natal, logo quando o atraso nas dívidas bateu recorde. Vê isso antes da fatura de janeiro chegar:",
    "a": {
     "tag": "Natal",
     "big": "43%",
-    "sub": "vão parcelar os presentes",
-    "h": "Natal deve movimentar R$ 82,9 bilhões",
-    "p": "O Pix lidera os pagamentos (51%), mas <b>43% pretendem parcelar</b>, em cerca de quatro vezes. O gasto médio é de R$ 172 por presente.",
+    "sub": "planejavam parcelar os presentes",
+    "h": "A previsão era de R$ 82,9 bilhões movimentados no Natal",
+    "p": "O Pix lidera os pagamentos (51%), mas <b>43% pretendiam parcelar</b>, em cerca de quatro vezes. O gasto médio previsto era de R$ 172 por presente.",
     "fonte": "Fonte: CNDL e SPC Brasil, via Fast Company Brasil",
     "link": "https://fastcompanybrasil.com/money/natal-76-consumidores-pretendem-comprar-presentes-2026/",
     "foto": {
@@ -1655,7 +1800,7 @@
      "alt": "Pagamento com cartão na maquininha"
     }
    },
-   "cruza": "Quase metade vai dividir o Natal em parcelas justo quando o atraso nas dívidas está no maior nível da história e o crédito está caro. A parcela de dezembro chega junto com IPVA, material escolar e as contas de janeiro.",
+   "cruza": "Quase metade planejava dividir o Natal em parcelas justo quando o atraso nas dívidas está no maior nível da história e o crédito está caro. A parcela de dezembro chega junto com IPVA, material escolar e as contas de janeiro.",
    "dia": "Antes de parcelar, some as parcelas que você já tem e veja quanto sobra em janeiro. Se der, prefira Pix ou à vista e escolha os presentes por faixa de valor. Parcelar sem juros pode ajudar, desde que caiba no mês seguinte.",
    "extras": [
     {
@@ -1797,7 +1942,7 @@
     "big": "R$ 351",
     "sub": "por pessoa, em média",
     "h": "Ceia bonita, bolso leve: trocas inteligentes",
-    "p": "É quanto cada brasileiro pretende gastar, em média, com a ceia ou o almoço de Natal em 2026. No ano passado eram R$ 338.",
+    "p": "É quanto cada brasileiro pretendia gastar, em média, com a ceia ou o almoço de Natal em 2026. No ano passado eram R$ 338.",
     "fonte": "Fonte: CNDL e SPC Brasil, via Diário do Pará",
     "link": "https://diariodopara.com.br/seu-bolso/ceia-de-natal-deve-custar-r-351-em-media-para-os-brasileiros-em-2026-aponta-pesquisa/",
     "foto": {
@@ -1820,9 +1965,9 @@
     "tag": "Salário mínimo",
     "big": "R$ 1.743",
     "sub": "em 2027",
-    "h": "Salário mínimo deve ir a R$ 1.743 em janeiro",
-    "p": "São R$ 122 a mais que os R$ 1.621 de hoje. O governo confirmou o valor em 18/12, e ele vira oficial com o decreto do presidente, previsto para antes do Natal.",
-    "fonte": "Fonte: IBGE e Ministério do Planejamento, via Bahia Notícias",
+    "h": "Salário mínimo vai a R$ 1.743 em janeiro",
+    "p": "São R$ 122 a mais que os R$ 1.621 de hoje. O governo confirmou o valor em 18/12, e o decreto que o torna oficial saiu em <b>23/12</b>.",
+    "fonte": "Fonte: IBGE e Ministério do Planejamento, via Bahia Notícias; Decreto 13.219/2026",
     "foto": {
      "src": "https://images.unsplash.com/photo-1776161560681-5f87875e04dd?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Pote de vidro com dinheiro e moedas"
@@ -1866,7 +2011,7 @@
   }
  ],
  "destaques": {
-  "noticia": "aparelho-queimado",
+  "noticia": "mega-virada-bolao",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",
