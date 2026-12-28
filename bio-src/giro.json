@@ -2,17 +2,240 @@
  "semana": "27 de dezembro a 2 de janeiro",
  "economia": 0.15,
  "fita": [
+  "Imposto novo da reforma: cobrança da CBS fica para <b>1º de março</b> de 2027",
+  "Lista de material: escola não pode pedir item de <b>uso coletivo</b>, como papel higiênico",
+  "Energia: pequeno comércio escolhe o fornecedor a partir de <b>25/11/2027</b>; casas, em 2028",
   "Mega da Virada: apostas até as <b>22h de 31/12</b>; sorteio em 1º/01, às 11h",
-  "Placa solar nova: encargo de 2027 leva <b>52,9%</b> do desconto",
-  "Aparelho queimado no temporal: até <b>5 anos</b> para pedir ressarcimento",
-  "INSS: pagamento de dezembro volta em <b>28/12</b> e vai até 8 de janeiro",
+  "INSS: pagamento de dezembro voltou em 28/12 e vai até <b>8 de janeiro</b>",
   "Bancos: sem atendimento no dia <b>31</b>; tudo volta em 4 de janeiro",
   "Mínimo de 2027: decreto publicado, <b>R$ 1.743</b> a partir de 1º/01",
-  "Placa solar nova: Fio B sobe para <b>75%</b> em 1º/01",
   "Feira: IPTU com <b>20% de desconto</b> até terça, 29/12",
   "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02"
  ],
  "conexoes": [
+  {
+   "id": "imposto-novo-marco",
+   "rotulo": "Imposto novo adiado × Preço na virada",
+   "quem": "tailine",
+   "data": "2026-12-28",
+   "num": 30,
+   "pergunta": "Tai, o imposto novo não começava agora em janeiro? Os preços vão mudar na virada?",
+   "enviar": "O imposto novo da reforma não começa mais em 1º de janeiro: a cobrança ficou para 1º de março de 2027. Em janeiro e fevereiro, valem os impostos de sempre. Entenda o que muda e o que não muda:",
+   "a": {
+    "tag": "Reforma tributária",
+    "big": "1º/03",
+    "sub": "nova data da cobrança da CBS e do IBS",
+    "h": "O imposto novo da reforma ficou para 1º de março",
+    "p": "No dia <b>21/12</b>, o ministro Dias Toffoli, do STF, aprovou um acordo do governo com as empresas: a cobrança da CBS e do IBS passou de janeiro para <b>1º de março de 2027</b>. Até <b>28 de fevereiro</b>, PIS, Cofins, ICMS e ISS seguem como hoje.",
+    "fonte": "Fonte: Receita Federal e Comitê Gestor do IBS (comunicado de dez/2026); STF, via InfoMoney (21/12/2026)",
+    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1634733988138-bf2c3a2a13fa?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Maquininha de cartão com o comprovante de papel saindo"
+    },
+    "story_q": "Você sabia que o imposto novo ficou para março?",
+    "enviar": "O imposto novo da reforma ficou para 1º de março de 2027. Em janeiro, nada muda nos impostos. Veja:"
+   },
+   "b": {
+    "tag": "Senado",
+    "big": "10,5%",
+    "sub": "alíquota de referência da CBS em 2027",
+    "h": "Quando começar, a CBS tem alíquota de referência de 10,5%",
+    "p": "O Senado fixou em <b>9 de dezembro</b> a alíquota de referência da CBS em <b>10,5%</b>, abaixo dos 11,3% calculados pelo TCU. Ela <b>entra no lugar</b> do PIS e da Cofins, que já estão no preço: não é um imposto a mais por cima.",
+    "fonte": "Fonte: Senado Federal, via Mattos Filho (10/12/2026); Receita Federal, cartilha da CBS",
+    "link": "https://www.mattosfilho.com.br/unico/aliquota-cbs-2027-aprovada-senado/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1648823161626-0e839927401b?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mão segurando um cupom fiscal com código de barras"
+    },
+    "story_q": "Você confere o imposto que vem escrito na sua nota fiscal?",
+    "enviar": "CBS de 10,5% não quer dizer preço 10,5% mais caro: ela troca impostos antigos. Entenda:"
+   },
+   "cruza": "A data mudou, a conta não. Em março, a CBS entra no lugar do PIS e da Cofins, e o preço final depende de cada loja. Por isso, a virada do ano não é motivo para subir preço \"por causa do imposto novo\".",
+   "dia": "Na virada, guarde a nota fiscal de três coisas que você paga todo mês: mercado, farmácia e um serviço, como salão ou academia. Em março, compare. Se alguém subir o preço em janeiro dizendo que é o imposto novo, pergunte qual: ele só começa em março.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Muda alguma coisa na minha conta de luz em janeiro?",
+     "texto": "Por causa do imposto novo, não. A troca do PIS e da Cofins pela CBS na conta de luz também ficou para março (explicamos na conexão nº 20).",
+     "nota": "Fonte: Receita Federal e CGIBS (comunicado de dez/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E o arroz e o feijão, vão ficar mais caros?",
+     "texto": "A cesta básica nacional tem alíquota zero de CBS e IBS. Como arroz, feijão, leite, carnes e ovos já não pagavam PIS e Cofins, tributaristas esperam efeito pequeno nesses preços.",
+     "nota": "Fonte: Eduardo Maneira, tributarista, via Correio Braziliense (03/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E a devolução para quem é do CadÚnico?",
+     "texto": "Continua prevista: família do CadÚnico com renda de até meio salário mínimo por pessoa tem de volta 100% da CBS das contas de luz, água, gás e celular. Com a cobrança em março, a data da primeira devolução ainda não foi divulgada.",
+     "nota": "Fonte: Receita Federal, cartilha da CBS; Receita Federal e CGIBS (dez/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Tenho um pequeno negócio. O que muda na virada?",
+     "texto": "Até 28/02, o imposto novo aparece na nota só como teste, sem cobrança. Quem é do Simples Nacional e não escolheu pagar CBS e IBS por fora não precisa destacar até lá. Converse com o seu contador sobre as notas de março.",
+     "nota": "Fonte: Receita Federal e CGIBS (comunicado de dez/2026); Ato Conjunto RFB/CGIBS nº 27/2026, via Jornal Contábil (24/12/2026)."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "O adiamento ainda precisa ser confirmado pelo plenário do STF: o julgamento virtual foi interrompido em 22/12 e vai para uma sessão presencial, ainda sem data. Enquanto isso, a decisão vale, e a Receita já trata 1º de março como data definitiva. Quanto cada loja vai repassar para o preço, a lei não define.",
+     "nota": "Fonte: Migalhas (22/12/2026); Receita Federal e CGIBS (dez/2026)."
+    }
+   ],
+   "perfis": [
+    "casa",
+    "negocio",
+    "familia"
+   ]
+  },
+  {
+   "id": "material-escolar",
+   "rotulo": "Lista de material × O que a escola não pode pedir",
+   "quem": "tailine",
+   "data": "2026-12-28",
+   "num": 31,
+   "pergunta": "Tai, chegou a lista de material da escola do meu filho. Tem coisa aí que eu não preciso comprar?",
+   "enviar": "Escola não pode pedir papel higiênico na lista de material: é lei desde 2013. Produto de limpeza e giz também não. Antes de ir na papelaria, vê o que dá pra riscar:",
+   "a": {
+    "tag": "Material escolar",
+    "big": "Uso coletivo",
+    "sub": "a escola particular não pode pedir",
+    "h": "Papel higiênico, giz e produto de limpeza não entram na lista",
+    "p": "Desde 2013, a lei proíbe a escola particular de pedir material de <b>uso coletivo</b>, como papel higiênico, produto de limpeza, giz e toner. Esse custo já está na mensalidade, e a escola <b>não pode cobrar taxa à parte</b> para cobri-lo.",
+    "fonte": "Fonte: Lei 12.886/2013 e Procons, via Jornal do Brasil (16/12/2026)",
+    "link": "https://www.jb.com.br/editorias/2026/12/16/material-escolar-uso-coletivo-proibido.html",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1566869112473-77c4fb94359c?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Pilha de cadernos coloridos sobre uma mesa de madeira"
+    },
+    "story_q": "Na lista da escola daí veio papel higiênico? Sim ou não?",
+    "enviar": "Escola não pode pedir papel higiênico, produto de limpeza nem giz na lista de material. É lei. Veja:"
+   },
+   "b": {
+    "tag": "Na Bahia",
+    "big": "4 anos",
+    "sub": "tempo mínimo para a escola trocar o livro",
+    "h": "Na Bahia, o livro didático só muda depois de 4 anos",
+    "p": "O Procon-BA lembra que, pela lei estadual, a escola só pode trocar o livro didático depois de <b>pelo menos 4 anos</b>, e o modelo do uniforme não pode mudar antes de <b>5 anos</b>. Marca também não: quem escolhe é a família.",
+    "fonte": "Fonte: Procon-BA, via A Tarde (07/01/2026)",
+    "link": "https://atarde.com.br/educacao/quer-economizar-na-lista-escolar-veja-o-que-o-colegio-nao-pode-cobrar-1375095",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1765516833058-c322c800fee1?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mochila com material escolar sobre a mesa"
+    },
+    "story_q": "Na sua casa, o livro passa do irmão mais velho para o mais novo?",
+    "enviar": "Na Bahia, a escola só pode trocar o livro didático depois de 4 anos, e o uniforme depois de 5. Veja:"
+   },
+   "cruza": "A lista chega junto com a rematrícula, e é aí que o gasto escondido aparece. Com a lei na mão, dá para tirar o que é da escola e reaproveitar livro e uniforme do ano passado. O que sobra fica em casa, para as contas de janeiro.",
+   "dia": "Antes de comprar, sente com a lista e uma caneta e risque o que é de uso coletivo. Para o que parecer da escola, pergunte por mensagem para que serve. E veja o que sobrou do ano passado: mochila, estojo, tesoura e régua costumam aguentar mais um ano.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "A escola pode mandar comprar numa papelaria só, ou de uma marca?",
+     "texto": "Não. A exceção é o material pedagógico próprio da escola, como apostila e sistema de ensino. Se a escola oferecer um kit, ele tem que ser opcional, com o preço de cada item.",
+     "nota": "Fonte: Lei 9.870/1999 e Código de Defesa do Consumidor, via Educa Mais Brasil (30/11/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E a resma de papel, pode pedir?",
+     "texto": "Segundo o Procon-SP, pode pedir até <b>uma resma</b> de papel ofício ou A4 branco por ano letivo. Papel colorido para uso geral, não.",
+     "nota": "Fonte: Procon-SP, via Jornal do Brasil (16/12/2026). Não achamos orientação do Procon-BA sobre a resma."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E se a escola insistir?",
+     "texto": "Converse por escrito, aponte os itens de uso coletivo e cite o parágrafo 7º do artigo 1º da Lei 9.870/1999. Guarde a lista, o contrato e as respostas. Se não resolver, registre reclamação no Procon-BA.",
+     "nota": "Fonte: Procons, via Jornal do Brasil (16/12/2026)."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Itens de higiene pessoal, como pasta de dente e sabonete, dependem do caso: o Procon-SP aceita só na educação infantil e no fundamental I em tempo integral. Para a Bahia, não achamos orientação de 2027 sobre esses itens. Na dúvida, pergunte à escola por escrito para que serve cada um.",
+     "nota": "Fonte: Procon-SP, via Jornal do Brasil (16/12/2026)."
+    }
+   ],
+   "perfis": [
+    "familia",
+    "casa",
+    "guardar"
+   ]
+  },
+  {
+   "id": "escolher-energia",
+   "rotulo": "Escolher a energia × Quando chega a sua vez",
+   "quem": "wesley",
+   "data": "2026-12-28",
+   "num": 32,
+   "cta": true,
+   "pergunta": "Wesley, ouvi dizer que vou poder escolher de quem compro energia, igual faço com o chip do celular. Já posso?",
+   "enviar": "Pequeno comércio vai poder escolher de quem compra energia a partir de 25/11/2027; as casas, a partir de 25/11/2028. Os fios continuam com a Coelba. Entenda como vai ser:",
+   "a": {
+    "tag": "Mercado livre",
+    "big": "25/11/2027",
+    "sub": "comércio e indústria em baixa tensão podem escolher",
+    "h": "Padaria, oficina e loja vão poder escolher de quem compram energia",
+    "p": "Um decreto de agosto marcou a data: a partir de <b>25 de novembro de 2027</b>, comércios e indústrias ligados em baixa tensão escolhem o fornecedor de energia. Os postes, os fios e o conserto continuam com a Coelba.",
+    "fonte": "Fonte: Decreto 13.097/2026, Planalto",
+    "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13097.htm",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1778510134837-12fe94a828f1?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Balcão de uma padaria pequena com doces na vitrine"
+    },
+    "story_q": "Se você pudesse escolher de quem compra energia, trocaria?",
+    "enviar": "A partir de 25/11/2027, padaria, oficina e loja vão poder escolher de quem compram energia. Veja:"
+   },
+   "b": {
+    "tag": "Em casa",
+    "big": "25/11/2028",
+    "sub": "a vez das residências",
+    "h": "Para as casas, a escolha chega em novembro de 2028",
+    "p": "As residências podem escolher a partir de <b>25 de novembro de 2028</b>. Para mudar, <b>não vai precisar trocar o medidor</b>, e quem quiser voltar para a Coelba avisa com <b>um ano</b> de antecedência.",
+    "fonte": "Fonte: Decreto 13.097/2026, via Cenário Energia (25/11/2026)",
+    "link": "https://cenarioenergia.com.br/2026/11/25/mercado-livre-de-energia-entra-em-nova-fase-em-2027-com-abertura-da-baixa-tensao-e-open-energy/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1638411244368-07b4a239d917?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Rua com casas e fios de energia nos postes"
+    },
+    "story_q": "Em 2028, você trocaria de fornecedor de energia? Sim ou não?",
+    "enviar": "Em 25/11/2028, as casas vão poder escolher de quem compram energia, sem trocar o medidor. Veja:"
+   },
+   "cruza": "Funciona como a portabilidade do celular: o fio é o mesmo, muda quem vende a energia. Primeiro entram os pequenos negócios, um ano depois as casas. Até lá, a conta de ninguém muda por causa disso.",
+   "dia": "Hoje, não tem nada para fazer na conta. Quem tem comércio pode guardar as contas de luz de 2027: é com o consumo de cada mês que dá para comparar ofertas pelo custo total, e não só pelo preço da energia. Ouviu falar em mercado livre para casa antes de 25/11/2028? Pergunte o que está sendo vendido.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Já existe desconto na conta de casa hoje?",
+     "texto": "Existe, por outro caminho: a energia compartilhada, em que a casa recebe créditos de uma usina e a conta continua vindo da Coelba (explicamos na conexão nº 7). Isso não é o mercado livre: o fornecedor continua o mesmo.",
+     "nota": "Fonte: Aneel, via Canal Solar; Decreto 13.097/2026."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E se a empresa que eu escolher quebrar?",
+     "texto": "Quem está em dia não fica sem luz. Até 31/12/2030, a própria distribuidora, aqui a Coelba, atende de forma temporária, nas regras da Aneel.",
+     "nota": "Fonte: Decreto 13.097/2026, arts. 6º e 7º."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: olhar só o preço da energia. A conta também tem o uso dos fios e os encargos, e uma mudança nos descontos da rede pode mexer na economia prometida. Compare sempre o custo total, com a conta na mão.",
+     "nota": "Fonte: Cenário Energia (25/11/2026)."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Quanto vai custar e quanto dá para economizar. A Aneel ainda vai definir um produto padrão, com preço de referência, para facilitar a comparação entre as ofertas. Os percentuais de economia que circulam hoje são estimativas, não regra.",
+     "nota": "Fonte: Decreto 13.097/2026, arts. 1º e 2º; Cenário Energia (25/11/2026)."
+    }
+   ],
+   "perfis": [
+    "luz",
+    "negocio",
+    "casa"
+   ]
+  },
   {
    "id": "mega-virada-bolao",
    "rotulo": "Mega da Virada × Bolão falso",
@@ -169,9 +392,9 @@
    "a": {
     "tag": "Inmet",
     "big": "Alerta",
-    "sub": "de calor e de temporal na Bahia até segunda, 28/12",
+    "sub": "de calor e de temporal na Bahia no fim de dezembro",
     "h": "Fim de ano com calor forte e risco de temporal na Bahia",
-    "p": "O Inmet pôs a Bahia em alerta de <b>onda de calor até segunda, 28/12</b>, e a reportagem cita risco de temporal no último fim de semana do ano. Dica nossa: <b>tire os aparelhos da tomada antes da chuva</b>.",
+    "p": "O Inmet pôs a Bahia em alerta de <b>onda de calor até 28/12</b>, e a reportagem citou risco de temporal no último fim de semana do ano. Dica nossa: <b>tire os aparelhos da tomada antes da chuva</b>.",
     "fonte": "Fonte: Inmet, via Metrópoles (26/12/2026)",
     "link": "https://www.metropoles.com/brasil/ultimo-fim-de-semana-do-ano-sera-marcado-por-calor-extremo-e-risco-de-enchentes",
     "foto": {
@@ -179,7 +402,7 @@
      "alt": "Raios sobre uma cidade à noite, com nuvens de tempestade"
     },
     "story_q": "Na sua casa, vocês tiram tudo da tomada quando começa a trovejar?",
-    "enviar": "Bahia em alerta de calor até segunda, 28/12, com risco de temporal. Antes da chuva, tire os aparelhos da tomada:"
+    "enviar": "Verão na Bahia é tempo de calor forte e temporal. Antes da chuva, tire os aparelhos da tomada:"
    },
    "b": {
     "tag": "Seu direito",
@@ -322,12 +545,12 @@
    "data": "2026-12-25",
    "num": 25,
    "pergunta": "Tai, a aposentadoria da minha mãe ainda não caiu. E o aumento de 2027, vem quando?",
-   "enviar": "A aposentadoria de dezembro volta a cair na segunda, 28/12, e vai até 8 de janeiro. Mas o aumento de 2027 só aparece no fim de janeiro. Veja o dia certo pelo final do cartão:",
+   "enviar": "A aposentadoria de dezembro voltou a cair em 28/12 e vai até 8 de janeiro. Mas o aumento de 2027 só aparece no fim de janeiro. Veja o dia certo pelo final do cartão:",
    "a": {
     "tag": "INSS",
     "big": "28/12",
     "sub": "o pagamento de dezembro volta depois do Natal",
-    "h": "Aposentadoria de dezembro: quem ainda não recebeu, recebe a partir de segunda, 28/12",
+    "h": "Aposentadoria de dezembro: os pagamentos voltaram em 28/12 e vão até 8/01",
     "p": "Quem ganha até um salário mínimo com final <b>3, 4 e 5</b> recebe em <b>28, 29 e 30/12</b>; finais 6 a 0, de 4 a 8 de janeiro. Quem ganha acima do mínimo recebe tudo de <b>4 a 8 de janeiro</b>.",
     "fonte": "Fonte: INSS, via Agência Gov (22/12/2026)",
     "link": "https://agenciagov.ebc.com.br/noticias/202612/comeca-nesta-terca-22-o-pagamento-de-beneficios-referentes-ao-mes-de-dezembro",
@@ -336,7 +559,7 @@
      "alt": "Casal de idosos no sofá olhando juntos o celular"
     },
     "story_q": "Você sabe o final do cartão da aposentadoria lá de casa?",
-    "enviar": "A aposentadoria de dezembro volta a cair na segunda, 28/12. Veja o dia pelo final do cartão:"
+    "enviar": "A aposentadoria de dezembro voltou a cair em 28/12 e vai até 8 de janeiro. Veja o dia pelo final do cartão:"
    },
    "b": {
     "tag": "2027",
@@ -354,7 +577,7 @@
     "enviar": "O aumento do INSS de 2027 só cai no fim de janeiro. Veja as datas:"
    },
    "cruza": "O dinheiro que cai de 4 a 8 de janeiro ainda é o de dezembro, com o valor antigo. O aumento de 2027 só chega na conta a partir de 25 de janeiro. Quem soma os dois na cabeça corre o risco de fazer as contas do começo do ano com um dinheiro que ainda não veio.",
-   "dia": "Os pagamentos voltam na segunda, 28/12. Descubra o final do cartão de quem você ajuda a cuidar: é o último número antes do traço. Na hora de dividir IPVA, material escolar e as contas de janeiro, conte com o valor antigo até o fim do mês.",
+   "dia": "Os pagamentos voltaram em 28/12 e vão até 8 de janeiro. Descubra o final do cartão de quem você ajuda a cuidar: é o último número antes do traço. Na hora de dividir IPVA, material escolar e as contas de janeiro, conte com o valor antigo até o fim do mês.",
    "extras": [
     {
      "tipo": "duvida",
@@ -708,29 +931,29 @@
    "data": "2026-12-23",
    "num": 20,
    "cta": true,
-   "pergunta": "Wesley, vi que vem imposto novo na conta de luz em janeiro. Vai ficar mais cara?",
-   "enviar": "Em janeiro, a conta de luz troca de imposto. E família de baixa renda do CadÚnico vai ter esse imposto de volta, sem cadastro. Vê se é o caso de alguém da sua família:",
+   "pergunta": "Wesley, vi que vem imposto novo na conta de luz em 2027. Vai ficar mais cara?",
+   "enviar": "Em março, a conta de luz troca de imposto (a data era janeiro e foi adiada). E família de baixa renda do CadÚnico vai ter esse imposto de volta, sem cadastro. Vê se é o caso de alguém da sua família:",
    "a": {
     "tag": "Reforma tributária",
     "big": "1º/01",
     "sub": "a conta de luz troca de imposto",
-    "h": "Em janeiro, PIS e Cofins saem da conta de luz e entra a CBS",
-    "p": "A partir de <b>1º de janeiro de 2027</b>, a CBS, o novo imposto federal sobre o consumo, entra no lugar do PIS e da Cofins, também na conta de luz. A Receita diz que é falso que tudo vai ficar 10,5% mais caro: a CBS <b>troca</b> impostos antigos, não se soma a eles.",
-    "fonte": "Fonte: Receita Federal, cartilha da CBS, via Ministério da Fazenda (dez/2026)",
+    "h": "Em março, PIS e Cofins saem da conta de luz e entra a CBS",
+    "p": "A partir de <b>1º de março de 2027</b>, a CBS, o novo imposto federal sobre o consumo, entra no lugar do PIS e da Cofins, também na conta de luz. A data era janeiro e foi adiada em <b>21/12</b>. A Receita diz que é falso que tudo vai ficar 10,5% mais caro: a CBS <b>troca</b> impostos antigos, não se soma a eles.",
+    "fonte": "Fonte: Receita Federal, cartilha da CBS, via Ministério da Fazenda (dez/2026); adiamento: Receita Federal e CGIBS (dez/2026)",
     "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/",
     "foto": {
      "src": "https://images.unsplash.com/photo-1758523418784-efd368723c42?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Homem lendo uma conta na mesa da cozinha, com uma xícara de café"
     },
     "story_q": "Você já olhou os impostos que vêm na sua conta de luz?",
-    "enviar": "Em janeiro, a conta de luz troca de imposto. Não é tudo 10,5% mais caro. Entenda:"
+    "enviar": "Em março, a conta de luz troca de imposto. Não é tudo 10,5% mais caro. Entenda:"
    },
    "b": {
     "tag": "Cashback",
     "big": "100%",
     "sub": "da CBS da conta de luz de volta, para quem tem direito",
     "h": "Família de baixa renda do CadÚnico vai ter o imposto da conta de volta",
-    "p": "Famílias do CadÚnico (o cadastro dos programas sociais) com renda de até <b>meio salário mínimo por pessoa</b> vão ter de volta 100% da CBS das contas de luz, água, gás e celular. É automático, sem cadastro, vale para as contas a partir de <b>janeiro de 2027</b>, e a data da primeira devolução ainda não está fechada.",
+    "p": "Famílias do CadÚnico (o cadastro dos programas sociais) com renda de até <b>meio salário mínimo por pessoa</b> vão ter de volta 100% da CBS das contas de luz, água, gás e celular. É automático, sem cadastro, vale para a CBS cobrada a partir de <b>1º de março de 2027</b>, e a data da primeira devolução ainda não está fechada.",
     "fonte": "Fonte: Ministério da Fazenda e Receita Federal (dez/2026)",
     "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
     "foto": {
@@ -740,12 +963,12 @@
     "story_q": "Você conhece alguém do CadÚnico que paga conta de luz?",
     "enviar": "Família de baixa renda do CadÚnico vai ter o imposto da conta de luz de volta, sem cadastro. Repassa pra quem precisa:"
    },
-   "cruza": "É a mesma conta de luz: em janeiro saem o PIS e a Cofins e entra a CBS, e para as famílias de baixa renda esse imposto volta para o bolso. É o mesmo CadÚnico da Tarifa Social (conexão nº 18): cadastro em dia agora vale duas vezes.",
-   "dia": "Confira no CRAS se o CadÚnico da sua família está atualizado, e veja se o CPF do responsável está regular na Receita. Em janeiro, olhe a fatura e guarde as contas de janeiro a março. Para receber a devolução, ninguém precisa pagar nem preencher nada.",
+   "cruza": "É a mesma conta de luz: em março saem o PIS e a Cofins e entra a CBS, e para as famílias de baixa renda esse imposto volta para o bolso. É o mesmo CadÚnico da Tarifa Social (conexão nº 18): cadastro em dia agora vale duas vezes.",
+   "dia": "Confira no CRAS se o CadÚnico da sua família está atualizado, e veja se o CPF do responsável está regular na Receita. A partir de março, olhe a fatura e guarde as contas de março a maio. Para receber a devolução, ninguém precisa pagar nem preencher nada.",
    "extras": [
     {
      "tipo": "duvida",
-     "pergunta": "Então a minha conta vai ficar mais cara em janeiro?",
+     "pergunta": "Então a minha conta vai ficar mais cara em março?",
      "texto": "Não dá para cravar um número para cada casa. A CBS entra no lugar do PIS e da Cofins, e a Aneel aprovou em dezembro regras para tirar da tarifa os impostos que deixam de existir. O ICMS, que é o imposto do estado, continua na conta.",
      "nota": "Fonte: Receita Federal; Aneel, Resoluções 1.181 e 1.182, publicadas em 02/12/2026, via eixos; Lei Complementar 214/2025."
     },
@@ -770,8 +993,8 @@
     {
      "tipo": "aberto",
      "pergunta": "O que ainda não está claro?",
-     "texto": "Os textos oficiais ainda não batem. A cartilha da Receita fala em desconto já nas faturas de janeiro, com limite de R$ 37 por conta; a notícia do Ministério da Fazenda de 18/12 fala na primeira devolução em abril. E ninguém disse ainda quanto a conta de cada casa vai mudar.",
-     "nota": "Fonte: Receita Federal, cartilha da CBS (atualizada em 16/12/2026); Ministério da Fazenda (18/12/2026)."
+     "texto": "Os textos oficiais ainda não batem, e o adiamento para março mexe nas datas. A cartilha da Receita falava em desconto já nas faturas de janeiro, com limite de R$ 37 por conta; a notícia do Ministério da Fazenda de 18/12 fala na primeira devolução em abril. Com a cobrança em março, a data nova ainda não foi divulgada, e ninguém disse quanto a conta de cada casa vai mudar.",
+     "nota": "Fonte: Receita Federal, cartilha da CBS (atualizada em 16/12/2026); Ministério da Fazenda (18/12/2026); Receita Federal e CGIBS (dez/2026)."
     }
    ],
    "perfis": [
@@ -2011,7 +2234,7 @@
   }
  ],
  "destaques": {
-  "noticia": "mega-virada-bolao",
+  "noticia": "imposto-novo-marco",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",

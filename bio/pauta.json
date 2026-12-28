@@ -1,36 +1,50 @@
 {
- "data": "2026-12-27",
+ "data": "2026-12-28",
  "para": "Guilt (Muse): posts prontos para agendar",
  "status": "aprovado pela Tai: este arquivo só muda quando a Tai aprova a publicação do site",
  "itens": [
   {
-   "id": "mega-virada-bolao",
-   "num": 29,
-   "quem": "Tai",
-   "titulo": "Mega da Virada × Bolão falso",
-   "gancho": "Mega da Virada com prêmio estimado em mais de R$ 1 bilhão: o sorteio é em 1º de janeiro, às 11h. As apostas vão até as 22h do dia 31. Antes de pagar o bolão da família, vê como saber se ele é de verdade:",
-   "link": "https://contalevewt.vercel.app/n/mega-virada-bolao/",
-   "imagem": "https://images.unsplash.com/photo-1518688248740-7c31f1a945c4?w=1080&h=1350&q=70&auto=format&fit=crop",
+   "id": "escolher-energia",
+   "num": 32,
+   "quem": "Wesley",
+   "titulo": "Escolher a energia × Quando chega a sua vez",
+   "gancho": "Pequeno comércio vai poder escolher de quem compra energia a partir de 25/11/2027; as casas, a partir de 25/11/2028. Os fios continuam com a Coelba. Entenda como vai ser:",
+   "link": "https://contalevewt.vercel.app/n/escolher-energia/",
+   "imagem": "https://images.unsplash.com/photo-1778510134837-12fe94a828f1?w=1080&h=1350&q=70&auto=format&fit=crop",
    "fontes": [
-    "Caixa, via InfoMoney e Diário do Pará (21/12/2026)",
-    "Caixa, via Fast Company Brasil (14/12/2026) e Portal N10 (22/12/2026)"
+    "Decreto 13.097/2026, Planalto",
+    "Decreto 13.097/2026, via Cenário Energia (25/11/2026)"
    ],
-   "legenda": "Mega da Virada com prêmio estimado em mais de R$ 1 bilhão: o sorteio é em 1º de janeiro, às 11h. As apostas vão até as 22h do dia 31. Antes de pagar o bolão da família, vê como saber se ele é de verdade:\n\nNo bolão da família, combine quem faz o jogo e peça a foto do comprovante de cada aposta antes das 22h do dia 31. Pague só na lotérica, no app ou no portal da Caixa, nunca por link que chegou no grupo. Depois do sorteio, guarde o original: o prazo para retirar o prêmio é de 90 dias.\n\nTudo explicado no link da bio.\n\nFontes: Caixa, via InfoMoney e Diário do Pará (21/12/2026); Caixa, via Fast Company Brasil (14/12/2026) e Portal N10 (22/12/2026)\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
+   "legenda": "Pequeno comércio vai poder escolher de quem compra energia a partir de 25/11/2027; as casas, a partir de 25/11/2028. Os fios continuam com a Coelba. Entenda como vai ser:\n\nHoje, não tem nada para fazer na conta. Quem tem comércio pode guardar as contas de luz de 2027: é com o consumo de cada mês que dá para comparar ofertas pelo custo total, e não só pelo preço da energia. Ouviu falar em mercado livre para casa antes de 25/11/2028? Pergunte o que está sendo vendido.\n\nTudo explicado no link da bio.\n\nFontes: Decreto 13.097/2026, Planalto; Decreto 13.097/2026, via Cenário Energia (25/11/2026)\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
   },
   {
-   "id": "encargo-solar",
-   "num": 28,
-   "quem": "Wesley",
-   "titulo": "Encargo novo da placa solar × Quem paga na Bahia",
-   "gancho": "Placa solar ganha um encargo novo em janeiro, e o crédito não paga. Vale para quem pediu a placa depois de 7/1/2023; na Coelba, quem tem placa mais antiga fica de fora. Entenda:",
-   "link": "https://contalevewt.vercel.app/n/encargo-solar/",
-   "imagem": "https://images.unsplash.com/photo-1780445392692-a26e723dcf89?w=1080&h=1350&q=70&auto=format&fit=crop",
+   "id": "material-escolar",
+   "num": 31,
+   "quem": "Tai",
+   "titulo": "Lista de material × O que a escola não pode pedir",
+   "gancho": "Escola não pode pedir papel higiênico na lista de material: é lei desde 2013. Produto de limpeza e giz também não. Antes de ir na papelaria, vê o que dá pra riscar:",
+   "link": "https://contalevewt.vercel.app/n/material-escolar/",
+   "imagem": "https://images.unsplash.com/photo-1566869112473-77c4fb94359c?w=1080&h=1350&q=70&auto=format&fit=crop",
    "fontes": [
-    "Aneel, via Canal Solar (09/12/2026); Lei 15.269/2025",
-    "Aneel, via Portal Energia Limpa (17/12/2026) e Canal Solar (09/12/2026)"
+    "Lei 12.886/2013 e Procons, via Jornal do Brasil (16/12/2026)",
+    "Procon-BA, via A Tarde (07/01/2026)"
    ],
-   "legenda": "Placa solar ganha um encargo novo em janeiro, e o crédito não paga. Vale para quem pediu a placa depois de 7/1/2023; na Coelba, quem tem placa mais antiga fica de fora. Entenda:\n\nTem placa pedida depois de 7/1/2023? Guarde a conta de dezembro e compare com as de janeiro e fevereiro. Até junho, a distribuidora pode mostrar só uma mensagem com o percentual; de julho em diante, o encargo vem numa linha separada. Vai comprar placa? Peça que o orçamento já calcule o retorno com o Fio B de 75% e com esse encargo.\n\nTudo explicado no link da bio.\n\nFontes: Aneel, via Canal Solar (09/12/2026); Lei 15.269/2025; Aneel, via Portal Energia Limpa (17/12/2026) e Canal Solar (09/12/2026)\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
+   "legenda": "Escola não pode pedir papel higiênico na lista de material: é lei desde 2013. Produto de limpeza e giz também não. Antes de ir na papelaria, vê o que dá pra riscar:\n\nAntes de comprar, sente com a lista e uma caneta e risque o que é de uso coletivo. Para o que parecer da escola, pergunte por mensagem para que serve. E veja o que sobrou do ano passado: mochila, estojo, tesoura e régua costumam aguentar mais um ano.\n\nTudo explicado no link da bio.\n\nFontes: Lei 12.886/2013 e Procons, via Jornal do Brasil (16/12/2026); Procon-BA, via A Tarde (07/01/2026)\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
+  },
+  {
+   "id": "imposto-novo-marco",
+   "num": 30,
+   "quem": "Tai",
+   "titulo": "Imposto novo adiado × Preço na virada",
+   "gancho": "O imposto novo da reforma não começa mais em 1º de janeiro: a cobrança ficou para 1º de março de 2027. Em janeiro e fevereiro, valem os impostos de sempre. Entenda o que muda e o que não muda:",
+   "link": "https://contalevewt.vercel.app/n/imposto-novo-marco/",
+   "imagem": "https://images.unsplash.com/photo-1634733988138-bf2c3a2a13fa?w=1080&h=1350&q=70&auto=format&fit=crop",
+   "fontes": [
+    "Receita Federal e Comitê Gestor do IBS (comunicado de dez/2026); STF, via InfoMoney (21/12/2026)",
+    "Senado Federal, via Mattos Filho (10/12/2026); Receita Federal, cartilha da CBS"
+   ],
+   "legenda": "O imposto novo da reforma não começa mais em 1º de janeiro: a cobrança ficou para 1º de março de 2027. Em janeiro e fevereiro, valem os impostos de sempre. Entenda o que muda e o que não muda:\n\nNa virada, guarde a nota fiscal de três coisas que você paga todo mês: mercado, farmácia e um serviço, como salão ou academia. Em março, compare. Se alguém subir o preço em janeiro dizendo que é o imposto novo, pergunte qual: ele só começa em março.\n\nTudo explicado no link da bio.\n\nFontes: Receita Federal e Comitê Gestor do IBS (comunicado de dez/2026); STF, via InfoMoney (21/12/2026); Senado Federal, via Mattos Filho (10/12/2026); Receita Federal, cartilha da CBS\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
   }
  ],
- "roteiros": "# Roteiros de Reels · domingo, 27/12/2026\n\nDois roteiros de cerca de 30 segundos, um por pessoa. Uma ideia por vídeo, contada como história: uma pessoa, o aperto, a virada com o número, o que a gente faria e uma pergunta fácil. Começa no rosto; o portal entra uma vez, por poucos segundos e rolando, nunca parado. No máximo 5 elementos na tela, um por vez, entrando e saindo com calma (cerca de meio segundo), trilha baixa e sem efeito sonoro nos cortes. O roteiro é um guia: falem do jeito de vocês.\n\n---\n\n## Tai · \"Bolão da família: é de verdade?\"\n\nSentimento: identificação (todo mundo tem um grupo da família com bolão da Mega da Virada).\nOnde gravar: na sala ou na cozinha, com o celular na mão; roupa de casa.\nTítulo na tela desde o 1º segundo: **Bolão da família: é de verdade?**\n\n| Tempo | O que mostrar | Fala | Texto de tela |\n|---|---|---|---|\n| 0–4s | Rosto da Tai, de perto, celular na mão. | \"Imagina a Lúcia: chegou no grupo da família um bolão da Mega da Virada. Cinquenta reais a cota, pago por um link.\" | Bolão da família: é de verdade? |\n| 4–9s | Rosto da Tai, cara de quem já ia clicar. | \"Ela já ia pagar. Um bilhão de prêmio, né?\" | (sem texto) |\n| 9–16s | Rosto da Tai, mostrando o celular para a câmera, sem tela legível. | \"Só que a Caixa alertou: tem cota de bolão que nem existe, vendida em grupo, e site com a cara da Caixa.\" | Cota falsa em grupo |\n| 16–20s | Tela do portal rolando devagar até o card \"Bolão falso\" da conexão nº 29; a rolagem desacelera no card e já volta para a Tai. | \"Bolão de verdade tem comprovante oficial, com código.\" | (o próprio card) |\n| 20–26s | Rosto da Tai, contando nos dedos. | \"Eu pedia a foto do comprovante antes das dez da noite do dia 31. Sem comprovante, eu não pagava.\" | Comprovante até 22h do dia 31 |\n| 26–30s | Rosto da Tai, sorriso. | \"E no bolão da sua família, quem guarda o comprovante?\" | Quem guarda o comprovante? |\n\nFala total: cerca de 80 palavras. Elementos na tela: 4 textos e o portal.\n\n**Legenda (Tai)**\n\nBolão da Mega da Virada no grupo da família? Antes de pagar, peça o comprovante. 🍀\n\nA Caixa alerta para cotas de bolão que não existem e sites com a cara dela. Pela internet, só vale o portal Loterias Online, o app Loterias Caixa e o internet banking da Caixa.\n\nApostas até as 22h de 31/12. Sorteio em 1º/01, às 11h.\n\nFontes: Caixa, via InfoMoney (21/12/2026), Fast Company Brasil (14/12/2026) e Portal N10 (22/12/2026).\n\n#FeiradeSantana #ContaLeve #MegaDaVirada #Golpe #Bolao\n\nLink da notícia: https://contalevewt.vercel.app/n/mega-virada-bolao/\n\n---\n\n## Wesley · \"Placa solar: cobrança nova em janeiro?\"\n\nSentimento: curiosidade (quem tem placa acha que a conta nunca mais muda).\nOnde gravar: no quintal ou na laje, com um telhado ao fundo; roupa do dia a dia.\nTítulo na tela desde o 1º segundo: **Placa solar: cobrança nova em janeiro?**\n\n| Tempo | O que mostrar | Fala | Texto de tela |\n|---|---|---|---|\n| 0–4s | Rosto do Wesley, de perto, telhado ao fundo. | \"Imagina o Jorge: botou placa solar em 2024 e acha que a conta vai ficar igual pra sempre.\" | Placa solar: cobrança nova em janeiro? |\n| 4–9s | Rosto do Wesley, com uma conta de luz na mão. | \"Só que em janeiro aparece uma cobrança nova. E o crédito da placa não paga ela.\" | (sem texto) |\n| 9–16s | Rosto do Wesley, mostrando a mão aberta. | \"É o encargo novo da Aneel. De cada cem reais de desconto que a placa dá, cinquenta e dois e noventa voltam como encargo.\" | R$ 52,90 de cada R$ 100 |\n| 16–20s | Tela do portal rolando devagar até o card \"52,9%\" da conexão nº 28; desacelera no número e volta para o Wesley. | \"Na Coelba, quem pediu a placa até sete de janeiro de 2023 fica de fora.\" | (o próprio card) |\n| 20–26s | Rosto do Wesley. | \"Eu guardava a conta de dezembro e comparava com a de fevereiro. E, se fosse comprar placa agora, pedia o orçamento já com essa conta.\" | Compare dezembro e fevereiro |\n| 26–30s | Rosto do Wesley, sorriso. | \"A sua placa foi ligada antes ou depois de 2023?\" | Antes ou depois de 2023? |\n\nFala total: cerca de 90 palavras (falar sem pressa; se passar de 30 s, cortar a segunda frase dos 20–26s). Elementos na tela: 4 textos e o portal.\n\n**Legenda (Wesley)**\n\nTem placa solar? Em janeiro chega um encargo novo na conta. ☀️\n\nQuem pediu a ligação depois de 7/1/2023 passa a devolver R$ 52,90 de cada R$ 100 do desconto da placa, e o crédito não paga essa parte. Na Coelba, placa pedida até essa data fica de fora. O percentual pode ser revisto ao longo de 2027.\n\nFontes: Aneel, via Canal Solar (09/12/2026) e Portal Energia Limpa (17/12/2026).\n\n#FeiradeSantana #ContaLeve #EnergiaSolar #ContaDeLuz #Coelba\n\nLink da notícia: https://contalevewt.vercel.app/n/encargo-solar/\n\n---\n\n## O que ainda não está claro\n- Quanto o encargo novo da placa solar (ECR) dá em reais numa conta da Coelba: depende da energia compensada, e não há cálculo oficial para a Bahia. O percentual de 52,9% pode ser revisto em 2027, com os dados do primeiro trimestre.\n- Nas reportagens, a data em que a Aneel fixou o percentual de 2027 varia entre 15 e 16 de dezembro; as regras do encargo foram aprovadas em 8/12.\n"
+ "roteiros": ""
 }
