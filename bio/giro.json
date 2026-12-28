@@ -20,13 +20,13 @@
    "data": "2026-12-28",
    "num": 30,
    "pergunta": "Tai, o imposto novo não começava agora em janeiro? Os preços vão mudar na virada?",
-   "enviar": "O imposto novo da reforma não começa mais em 1º de janeiro: a cobrança ficou para 1º de março de 2027. Em janeiro e fevereiro, valem os impostos de sempre. Entenda o que muda e o que não muda:",
+   "enviar": "O imposto novo da reforma não começa mais em 1º de janeiro: a cobrança ficou para 1º de março de 2027. Em janeiro e fevereiro, PIS e Cofins seguem como sempre. Entenda o que muda e o que não muda:",
    "a": {
     "tag": "Reforma tributária",
     "big": "1º/03",
     "sub": "nova data da cobrança da CBS e do IBS",
     "h": "O imposto novo da reforma ficou para 1º de março",
-    "p": "No dia <b>21/12</b>, o ministro Dias Toffoli, do STF, aprovou um acordo do governo com as empresas: a cobrança da CBS e do IBS passou de janeiro para <b>1º de março de 2027</b>. Até <b>28 de fevereiro</b>, PIS, Cofins, ICMS e ISS seguem como hoje.",
+    "p": "No dia <b>21/12</b>, o ministro Dias Toffoli, do STF, aprovou um acordo do governo com as empresas: a cobrança da CBS e do IBS passou de janeiro para <b>1º de março de 2027</b>. Até <b>28 de fevereiro</b>, PIS e Cofins seguem como hoje; ICMS e ISS não mudam com essa data.",
     "fonte": "Fonte: Receita Federal e Comitê Gestor do IBS (comunicado de dez/2026); STF, via InfoMoney (21/12/2026)",
     "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
     "foto": {
@@ -34,13 +34,13 @@
      "alt": "Maquininha de cartão com o comprovante de papel saindo"
     },
     "story_q": "Você sabia que o imposto novo ficou para março?",
-    "enviar": "O imposto novo da reforma ficou para 1º de março de 2027. Em janeiro, nada muda nos impostos. Veja:"
+    "enviar": "O imposto novo da reforma ficou para 1º de março de 2027. Em janeiro, o imposto sobre o que você compra segue o mesmo. Veja:"
    },
    "b": {
     "tag": "Senado",
     "big": "10,5%",
     "sub": "alíquota de referência da CBS em 2027",
-    "h": "Quando começar, a CBS tem alíquota de referência de 10,5%",
+    "h": "Quando começar, a CBS terá alíquota de referência de 10,5%",
     "p": "O Senado fixou em <b>9 de dezembro</b> a alíquota de referência da CBS em <b>10,5%</b>, abaixo dos 11,3% calculados pelo TCU. Ela <b>entra no lugar</b> do PIS e da Cofins, que já estão no preço: não é um imposto a mais por cima.",
     "fonte": "Fonte: Senado Federal, via Mattos Filho (10/12/2026); Receita Federal, cartilha da CBS",
     "link": "https://www.mattosfilho.com.br/unico/aliquota-cbs-2027-aprovada-senado/",
@@ -51,7 +51,7 @@
     "story_q": "Você confere o imposto que vem escrito na sua nota fiscal?",
     "enviar": "CBS de 10,5% não quer dizer preço 10,5% mais caro: ela troca impostos antigos. Entenda:"
    },
-   "cruza": "A data mudou, a conta não. Em março, a CBS entra no lugar do PIS e da Cofins, e o preço final depende de cada loja. Por isso, a virada do ano não é motivo para subir preço \"por causa do imposto novo\".",
+   "cruza": "A data mudou, a lógica não. Em março, a CBS entra no lugar do PIS e da Cofins, e o preço final depende de cada loja. Por isso, a virada do ano não é motivo para subir preço \"por causa do imposto novo\".",
    "dia": "Na virada, guarde a nota fiscal de três coisas que você paga todo mês: mercado, farmácia e um serviço, como salão ou academia. Em março, compare. Se alguém subir o preço em janeiro dizendo que é o imposto novo, pergunte qual: ele só começa em março.",
    "extras": [
     {
@@ -74,6 +74,12 @@
     },
     {
      "tipo": "duvida",
+     "pergunta": "Por que na nota vai aparecer 10,4%?",
+     "texto": "Em 2027, a CBS vem com 0,1 ponto a menos, porque o IBS entra em teste com 0,1%. Somados, dão os mesmos 10,5%.",
+     "nota": "Fonte: Receita Federal e CGIBS (comunicado de dez/2026)."
+    },
+    {
+     "tipo": "duvida",
      "pergunta": "Tenho um pequeno negócio. O que muda na virada?",
      "texto": "Até 28/02, o imposto novo aparece na nota só como teste, sem cobrança. Quem é do Simples Nacional e não escolheu pagar CBS e IBS por fora não precisa destacar até lá. Converse com o seu contador sobre as notas de março.",
      "nota": "Fonte: Receita Federal e CGIBS (comunicado de dez/2026); Ato Conjunto RFB/CGIBS nº 27/2026, via Jornal Contábil (24/12/2026)."
@@ -81,8 +87,8 @@
     {
      "tipo": "aberto",
      "pergunta": "O que ainda não está claro?",
-     "texto": "O adiamento ainda precisa ser confirmado pelo plenário do STF: o julgamento virtual foi interrompido em 22/12 e vai para uma sessão presencial, ainda sem data. Enquanto isso, a decisão vale, e a Receita já trata 1º de março como data definitiva. Quanto cada loja vai repassar para o preço, a lei não define.",
-     "nota": "Fonte: Migalhas (22/12/2026); Receita Federal e CGIBS (dez/2026)."
+     "texto": "O adiamento ainda precisa ser confirmado pelo plenário do STF: o julgamento virtual foi interrompido em 21/12, no mesmo dia em que começou, e vai para uma sessão presencial, ainda sem data. Enquanto isso, a decisão vale, e a Receita já trata 1º de março como data definitiva. Quanto cada loja vai repassar para o preço, a lei não define.",
+     "nota": "Fonte: Migalhas (21/12/2026); Receita Federal e CGIBS (dez/2026)."
     }
    ],
    "perfis": [
@@ -119,7 +125,7 @@
     "big": "4 anos",
     "sub": "tempo mínimo para a escola trocar o livro",
     "h": "Na Bahia, o livro didático só muda depois de 4 anos",
-    "p": "O Procon-BA lembra que, pela lei estadual, a escola só pode trocar o livro didático depois de <b>pelo menos 4 anos</b>, e o modelo do uniforme não pode mudar antes de <b>5 anos</b>. Marca também não: quem escolhe é a família.",
+    "p": "Em janeiro, o Procon-BA explicou que, pela lei estadual 6.586/1994, a escola só pode trocar o livro didático depois de <b>pelo menos 4 anos</b>, e o modelo do uniforme não pode mudar antes de <b>5 anos</b>. A escola também não pode exigir marca.",
     "fonte": "Fonte: Procon-BA, via A Tarde (07/01/2026)",
     "link": "https://atarde.com.br/educacao/quer-economizar-na-lista-escolar-veja-o-que-o-colegio-nao-pode-cobrar-1375095",
     "foto": {
@@ -141,8 +147,8 @@
     {
      "tipo": "duvida",
      "pergunta": "E a resma de papel, pode pedir?",
-     "texto": "Segundo o Procon-SP, pode pedir até <b>uma resma</b> de papel ofício ou A4 branco por ano letivo. Papel colorido para uso geral, não.",
-     "nota": "Fonte: Procon-SP, via Jornal do Brasil (16/12/2026). Não achamos orientação do Procon-BA sobre a resma."
+     "texto": "Uma nota técnica do Procon de Pato Branco (PR) aceita até <b>uma resma</b> de papel ofício ou A4 branco por ano letivo. Papel colorido para uso geral, não.",
+     "nota": "Fonte: Procon de Pato Branco (PR), via Jornal do Brasil (16/12/2026). Não achamos orientação do Procon-BA sobre a resma."
     },
     {
      "tipo": "duvida",
@@ -153,8 +159,8 @@
     {
      "tipo": "aberto",
      "pergunta": "O que ainda não está claro?",
-     "texto": "Itens de higiene pessoal, como pasta de dente e sabonete, dependem do caso: o Procon-SP aceita só na educação infantil e no fundamental I em tempo integral. Para a Bahia, não achamos orientação de 2027 sobre esses itens. Na dúvida, pergunte à escola por escrito para que serve cada um.",
-     "nota": "Fonte: Procon-SP, via Jornal do Brasil (16/12/2026)."
+     "texto": "Itens de higiene pessoal, como pasta de dente e sabonete, dependem do caso: o Procon de Pato Branco (PR) aceita só na educação infantil e no fundamental I em tempo integral. Para a Bahia, não achamos orientação de 2027 sobre esses itens. Na dúvida, pergunte à escola por escrito para que serve cada um.",
+     "nota": "Fonte: Procon de Pato Branco (PR), via Jornal do Brasil (16/12/2026)."
     }
    ],
    "perfis": [
@@ -203,12 +209,12 @@
     "enviar": "Em 25/11/2028, as casas vão poder escolher de quem compram energia, sem trocar o medidor. Veja:"
    },
    "cruza": "Funciona como a portabilidade do celular: o fio é o mesmo, muda quem vende a energia. Primeiro entram os pequenos negócios, um ano depois as casas. Até lá, a conta de ninguém muda por causa disso.",
-   "dia": "Hoje, não tem nada para fazer na conta. Quem tem comércio pode guardar as contas de luz de 2027: é com o consumo de cada mês que dá para comparar ofertas pelo custo total, e não só pelo preço da energia. Ouviu falar em mercado livre para casa antes de 25/11/2028? Pergunte o que está sendo vendido.",
+   "dia": "Hoje, não tem nada para fazer na conta. Quem tem comércio pode guardar as contas de luz de 2027 para comparar ofertas pelo custo total, e não só pelo preço da energia. Ouviu falar em mercado livre para casa antes de 25/11/2028? Pergunte o que está sendo vendido.",
    "extras": [
     {
      "tipo": "duvida",
-     "pergunta": "Já existe desconto na conta de casa hoje?",
-     "texto": "Existe, por outro caminho: a energia compartilhada, em que a casa recebe créditos de uma usina e a conta continua vindo da Coelba (explicamos na conexão nº 7). Isso não é o mercado livre: o fornecedor continua o mesmo.",
+     "pergunta": "E hoje, tem outro caminho para a conta de casa?",
+     "texto": "Tem um que já existe: a energia compartilhada, em que a casa recebe créditos de uma usina e a conta continua vindo da Coelba. Não é o mercado livre, e a economia depende do contrato: leia as regras de permanência e de saída (conexão nº 7).",
      "nota": "Fonte: Aneel, via Canal Solar; Decreto 13.097/2026."
     },
     {
@@ -391,8 +397,8 @@
    "enviar": "Aparelho queimado no temporal: você tem até 5 anos para pedir o ressarcimento à distribuidora. Veja o passo a passo antes da próxima chuva forte:",
    "a": {
     "tag": "Inmet",
-    "big": "Alerta",
-    "sub": "de calor e de temporal na Bahia no fim de dezembro",
+    "big": "Verão",
+    "sub": "tempo de calor forte e temporal na Bahia",
     "h": "Fim de ano com calor forte e risco de temporal na Bahia",
     "p": "O Inmet pôs a Bahia em alerta de <b>onda de calor até 28/12</b>, e a reportagem citou risco de temporal no último fim de semana do ano. Dica nossa: <b>tire os aparelhos da tomada antes da chuva</b>.",
     "fonte": "Fonte: Inmet, via Metrópoles (26/12/2026)",
@@ -449,7 +455,7 @@
     {
      "tipo": "aberto",
      "pergunta": "O que ainda não está claro?",
-     "texto": "Se Feira de Santana entra no alerta de tempestade: a reportagem só cita a Bahia e Barreiras. Confira a sua cidade no site do Inmet. E a comida perdida na geladeira por falta de luz não aparece nas regras que achamos: vale perguntar na Coelba ou no Procon.",
+     "texto": "A reportagem de 26/12 só citou a Bahia e Barreiras, sem falar de Feira. Os alertas mudam a cada semana: confira a sua cidade no site do Inmet antes da próxima chuva forte. E a comida perdida na geladeira por falta de luz não aparece nas regras que achamos: vale perguntar na Coelba ou no Procon.",
      "nota": "Fontes: Inmet, via Metrópoles (26/12/2026); Idec."
     }
    ],
@@ -549,7 +555,7 @@
    "a": {
     "tag": "INSS",
     "big": "28/12",
-    "sub": "o pagamento de dezembro volta depois do Natal",
+    "sub": "o pagamento de dezembro voltou em 28/12",
     "h": "Aposentadoria de dezembro: os pagamentos voltaram em 28/12 e vão até 8/01",
     "p": "Quem ganha até um salário mínimo com final <b>3, 4 e 5</b> recebe em <b>28, 29 e 30/12</b>; finais 6 a 0, de 4 a 8 de janeiro. Quem ganha acima do mínimo recebe tudo de <b>4 a 8 de janeiro</b>.",
     "fonte": "Fonte: INSS, via Agência Gov (22/12/2026)",
@@ -935,10 +941,10 @@
    "enviar": "Em março, a conta de luz troca de imposto (a data era janeiro e foi adiada). E família de baixa renda do CadÚnico vai ter esse imposto de volta, sem cadastro. Vê se é o caso de alguém da sua família:",
    "a": {
     "tag": "Reforma tributária",
-    "big": "1º/01",
+    "big": "1º/03",
     "sub": "a conta de luz troca de imposto",
     "h": "Em março, PIS e Cofins saem da conta de luz e entra a CBS",
-    "p": "A partir de <b>1º de março de 2027</b>, a CBS, o novo imposto federal sobre o consumo, entra no lugar do PIS e da Cofins, também na conta de luz. A data era janeiro e foi adiada em <b>21/12</b>. A Receita diz que é falso que tudo vai ficar 10,5% mais caro: a CBS <b>troca</b> impostos antigos, não se soma a eles.",
+    "p": "A partir de <b>1º de março de 2027</b> (a data era janeiro e foi adiada em 21/12), a CBS entra no lugar do PIS e da Cofins, também na conta de luz. A Receita diz que é falso que tudo vai ficar 10,5% mais caro: a CBS <b>troca</b> impostos antigos, não se soma a eles.",
     "fonte": "Fonte: Receita Federal, cartilha da CBS, via Ministério da Fazenda (dez/2026); adiamento: Receita Federal e CGIBS (dez/2026)",
     "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/",
     "foto": {
