@@ -2,17 +2,168 @@
  "semana": "27 de dezembro a 2 de janeiro",
  "economia": 0.15,
  "fita": [
+  "Aluguel: IGP-M fecha 2026 em <b>6,73%</b>; a inflação oficial está em 4,82% em 12 meses até novembro",
+  "Mudou de casa? A dívida de luz do morador antigo <b>não é sua</b>",
   "Imposto novo da reforma: cobrança da CBS fica para <b>1º de março</b> de 2027",
   "Lista de material: escola não pode pedir item de <b>uso coletivo</b>, como papel higiênico",
-  "Energia: pequeno comércio escolhe o fornecedor a partir de <b>25/11/2027</b>; casas, em 2028",
   "Mega da Virada: apostas até as <b>22h de 31/12</b>; sorteio em 1º/01, às 11h",
   "INSS: pagamento de dezembro voltou em 28/12 e vai até <b>8 de janeiro</b>",
-  "Bancos: sem atendimento no dia <b>31</b>; tudo volta em 4 de janeiro",
+  "Feira: IPTU com <b>20% de desconto</b> vence hoje, terça, 29/12",
   "Mínimo de 2027: decreto publicado, <b>R$ 1.743</b> a partir de 1º/01",
-  "Feira: IPTU com <b>20% de desconto</b> até terça, 29/12",
   "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02"
  ],
  "conexoes": [
+  {
+   "id": "aluguel-igpm",
+   "rotulo": "Aluguel de janeiro × Índice do contrato",
+   "quem": "tailine",
+   "data": "2026-12-29",
+   "num": 33,
+   "pergunta": "Tai, meu aluguel faz aniversário em janeiro. Vai subir quanto?",
+   "enviar": "Aluguel que faz aniversário em janeiro pode subir 6,73%. É quanto fechou o IGP-M, o índice de muitos contratos, enquanto a inflação oficial está em 4,82% em 12 meses até novembro. A lei deixa negociar: veja como conversar com o dono da casa.",
+   "a": {
+    "tag": "Inflação do aluguel",
+    "big": "6,73%",
+    "sub": "IGP-M acumulado em 2026",
+    "h": "O índice de muitos aluguéis fechou 2026 em 6,73%",
+    "p": "A FGV divulgou nesta terça, <b>29/12</b>, o IGP-M de dezembro: o índice fechou o ano em <b>6,73%</b>. Se o seu contrato usa o IGP-M e faz aniversário em janeiro, um aluguel de <b>R$ 1.000</b> pode ir a <b>R$ 1.067,30</b>.",
+    "fonte": "Fonte: FGV Ibre, via IstoÉ Dinheiro (29/12/2026)",
+    "link": "https://istoedinheiro.com.br/igp-m-dezembro-2026-acumulado",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1741156386380-0236c72eb6f9?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mão segurando as chaves de casa em frente à porta de entrada"
+    },
+    "story_q": "Seu aluguel faz aniversário em janeiro?",
+    "enviar": "O IGP-M, índice de muitos contratos de aluguel, fechou 2026 em 6,73%. Seu aluguel faz aniversário em janeiro? Veja:"
+   },
+   "b": {
+    "tag": "Lei do Inquilinato",
+    "big": "4,82%",
+    "sub": "inflação oficial (IPCA) em 12 meses até novembro",
+    "h": "A inflação oficial subiu menos, e a lei deixa negociar",
+    "p": "O IPCA, a inflação oficial, somou <b>4,82%</b> em 12 meses até novembro. A Lei do Inquilinato permite que inquilino e dono combinem <b>um novo valor ou outro índice</b>. Sem acordo, vale o índice do contrato; com acordo, dá para pagar menos.",
+    "fonte": "Fonte: IBGE, via Jovem Pan (11/12/2026); Lei 8.245/1991, art. 18 (Planalto)",
+    "link": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1664463760781-f159dfe3af30?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Casal assinando um documento sentado à mesa"
+    },
+    "story_q": "Você já negociou o reajuste do aluguel? Sim ou não?",
+    "enviar": "A inflação oficial está em 4,82% em 12 meses até novembro, abaixo dos 6,73% do IGP-M. E a lei deixa inquilino e dono combinarem outro reajuste. Veja:"
+   },
+   "cruza": "O IGP-M pesa muito o preço no atacado; o IPCA mede o que a família paga no dia a dia. Num aluguel de R$ 1.000, a diferença dá <b>R$ 19,10 por mês</b>, uns <b>R$ 229 no ano</b>, com o IPCA até novembro. Como a prévia de dezembro veio mais alta (conexão nº 21), a diferença final deve ficar um pouco menor.",
+   "dia": "Pegue o contrato e procure três coisas: o índice, o mês do aniversário e se tem índice substituto. Se for IGP-M, mande uma mensagem gentil ao dono antes do boleto chegar, propondo o IPCA. Quem paga em dia e quer ficar tem bom argumento: trocar de inquilino também custa.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Como eu calculo o meu aumento?",
+     "texto": "Multiplique o aluguel por <b>1,0673</b>. R$ 800 vão a R$ 853,84; R$ 1.200, a R$ 1.280,76. Isso se o contrato usa o IGP-M acumulado até dezembro.",
+     "nota": "Conta nossa com o IGP-M da FGV (29/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E se o meu contrato não usa o IGP-M?",
+     "texto": "Vale o índice escrito no contrato. Muitos contratos recentes já trocaram o IGP-M pelo IPCA. O IPCA de dezembro só sai em janeiro, então o número final de quem usa IPCA ainda vai mudar um pouco.",
+     "nota": "Fonte: SpaceMoney, com dados da FGV (29/12/2026); IBGE."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "O dono pode aumentar o quanto quiser?",
+     "texto": "Não. Durante o contrato, vale o reajuste combinado, uma vez por ano. Um valor diferente só por acordo dos dois. Sem acordo, a revisão para o preço de mercado só pode ser pedida na Justiça depois de <b>3 anos</b> de contrato.",
+     "nota": "Fonte: Lei 8.245/1991, arts. 18 e 19; Lei 10.192/2001, art. 2º (Planalto)."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: aceitar o aumento só de boca e depois discutir. Combine tudo por escrito, nem que seja por mensagem, com o valor novo e o índice. E não deixe de pagar enquanto negocia: atraso dá multa e enfraquece a sua conversa.",
+     "nota": "Conteúdo informativo, não substitui orientação jurídica. Em caso de dúvida, procure o Procon ou um advogado."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Quanto o aluguel vai subir de fato em Feira. O índice do contrato é o máximo que o dono pode cobrar; o valor final pode ser menor se os dois combinarem. Não achamos um índice oficial de aluguel só de Feira.",
+     "nota": "Fonte: SpaceMoney, com dados da FGV (29/12/2026)."
+    }
+   ],
+   "perfis": [
+    "casa",
+    "familia",
+    "salario"
+   ]
+  },
+  {
+   "id": "casa-nova-luz",
+   "rotulo": "Casa nova × Conta de luz no seu nome",
+   "quem": "wesley",
+   "data": "2026-12-29",
+   "num": 34,
+   "cta": true,
+   "pergunta": "Wesley, vou me mudar em janeiro e a casa tem conta de luz atrasada do morador antigo. Eu vou ter que pagar?",
+   "enviar": "Mudou de casa e a conta de luz veio com dívida do morador antigo? Pela regra da Aneel, a Coelba não pode cobrar de você para ligar a luz ou trocar o nome. E quem tem Tarifa Social tem até 30 de abril para deixar a conta no nome certo. Veja:",
+   "a": {
+    "tag": "Regra da Aneel",
+    "big": "Não é sua",
+    "sub": "a dívida de luz do morador anterior",
+    "h": "A dívida de luz do morador antigo não passa para você",
+    "p": "Pela regra da Aneel, a distribuidora <b>não pode exigir</b> que você pague dívida de outra pessoa para ligar a luz, religar ou trocar a conta para o seu nome. Se você pagar uma cobrança dessas, ela tem que <b>devolver em dobro</b>.",
+    "fonte": "Fonte: Aneel, Resolução Normativa 1.000/2021, art. 346 (texto via LegisWeb)",
+    "link": "https://www.legisweb.com.br/legislacao/?id=490988",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1714647211902-bb711d643a17?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mulher carregando caixas de mudança numa sala"
+    },
+    "story_q": "Você sabia que a dívida de luz do morador antigo não é sua?",
+    "enviar": "Pela regra da Aneel, a Coelba não pode cobrar a dívida de luz do morador antigo para ligar a luz no seu nome. Veja:"
+   },
+   "b": {
+    "tag": "Tarifa Social",
+    "big": "30/04",
+    "sub": "prazo para a conta ficar no nome certo na Tarifa Social",
+    "h": "Com Tarifa Social, a conta tem que estar no nome certo até 30 de abril",
+    "p": "Quem tem Tarifa Social precisa da conta no nome de alguém da família do CadÚnico, na <b>mesma cidade do cadastro</b>. A Aneel deu até <b>30 de abril de 2027</b> para acertar (conexão nº 18). Sem isso, quem não pagava nada pode passar a pagar cerca de <b>R$ 80</b> por mês.",
+    "fonte": "Fonte: Aneel, via SBT News (dez/2026); Abradee, via A Tarde (10/11/2026); Neoenergia Coelba, via Correio (05/03/2026)",
+    "link": "https://sbtnews.sbt.com.br/noticia/economia/conta-de-luz-2-7-milhoes-ganham-prazo-para-desconto",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1768388597948-ba4e4dd13300?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Medidor de energia antigo numa parede de casa"
+    },
+    "story_q": "A conta de luz da sua casa está no nome de quem mora nela?",
+    "enviar": "Quem tem Tarifa Social precisa da conta de luz no nome da família do CadÚnico, na mesma cidade do cadastro. O prazo vai até 30 de abril. Veja:"
+   },
+   "cruza": "Janeiro é mês de reajuste de aluguel, e muita gente aproveita para mudar. Na mudança, a conta de luz no seu nome protege duas vezes: você não herda dívida de ninguém e não perde o desconto a que tem direito.",
+   "dia": "No dia em que pegar a chave, tire foto do medidor e peça a troca de nome pelo app ou site da Coelba. Se tem Tarifa Social, atualize o endereço no CRAS na mesma semana. Se cobrarem a dívida antiga, peça o protocolo e recuse por escrito.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "O que eu preciso para trocar a conta de nome?",
+     "texto": "Documento de identificação e o número da unidade consumidora, que vem na conta. Dá para pedir pelo site, pelo aplicativo ou numa loja da Coelba.",
+     "nota": "Fonte: Neoenergia Coelba, via Correio (05/03/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E se a luz já estiver cortada quando eu chegar?",
+     "texto": "A religação também não pode depender da dívida de outra pessoa. Peça a religação no seu nome e guarde o protocolo. Se negarem, reclame na ouvidoria da Coelba e depois na Aneel, pelo 167.",
+     "nota": "Fonte: Aneel, REN 1.000/2021, art. 346; Aneel, canais de atendimento."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: assinar um papel assumindo a dívida antiga \"só para resolver logo\". A regra proíbe a distribuidora de pedir isso. A exceção é empresa: quem compra um negócio já funcionando e continua a mesma atividade pode herdar a dívida.",
+     "nota": "Fonte: Aneel, REN 1.000/2021, art. 346, inciso II e § 1º. Conteúdo informativo, não substitui orientação jurídica."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Quanto tempo a Coelba leva para trocar o nome no seu caso: não achamos o prazo no site oficial. Pergunte na hora do pedido e anote o protocolo. Na Tarifa Social, o que acontece com quem não acertar até 30/04 ainda é proposta: a Aneel ouve a sociedade até 29/01.",
+     "nota": "Fonte: Aneel, via SBT News (dez/2026); Neoenergia Coelba, via Correio (05/03/2026)."
+    }
+   ],
+   "perfis": [
+    "luz",
+    "casa",
+    "familia"
+   ]
+  },
   {
    "id": "imposto-novo-marco",
    "rotulo": "Imposto novo adiado × Preço na virada",
@@ -400,7 +551,7 @@
     "big": "Verão",
     "sub": "tempo de calor forte e temporal na Bahia",
     "h": "Fim de ano com calor forte e risco de temporal na Bahia",
-    "p": "O Inmet pôs a Bahia em alerta de <b>onda de calor até 28/12</b>, e a reportagem citou risco de temporal no último fim de semana do ano. Dica nossa: <b>tire os aparelhos da tomada antes da chuva</b>.",
+    "p": "O Inmet deixou a Bahia em alerta de <b>onda de calor até 28/12</b>, com risco de temporal. Os alertas mudam toda semana: <b>tire os aparelhos da tomada antes da chuva</b>.",
     "fonte": "Fonte: Inmet, via Metrópoles (26/12/2026)",
     "link": "https://www.metropoles.com/brasil/ultimo-fim-de-semana-do-ano-sera-marcado-por-calor-extremo-e-risco-de-enchentes",
     "foto": {
@@ -557,7 +708,7 @@
     "big": "28/12",
     "sub": "o pagamento de dezembro voltou em 28/12",
     "h": "Aposentadoria de dezembro: os pagamentos voltaram em 28/12 e vão até 8/01",
-    "p": "Quem ganha até um salário mínimo com final <b>3, 4 e 5</b> recebe em <b>28, 29 e 30/12</b>; finais 6 a 0, de 4 a 8 de janeiro. Quem ganha acima do mínimo recebe tudo de <b>4 a 8 de janeiro</b>.",
+    "p": "Quem ganha até um salário mínimo com final <b>3</b> recebeu em 28/12; final <b>4</b> recebe hoje, 29/12, e final <b>5</b>, amanhã, 30/12. Finais 6 a 0, de 4 a 8 de janeiro. Quem ganha acima do mínimo recebe tudo de <b>4 a 8 de janeiro</b>.",
     "fonte": "Fonte: INSS, via Agência Gov (22/12/2026)",
     "link": "https://agenciagov.ebc.com.br/noticias/202612/comeca-nesta-terca-22-o-pagamento-de-beneficios-referentes-ao-mes-de-dezembro",
     "foto": {
@@ -1059,7 +1210,7 @@
     {
      "tipo": "duvida",
      "pergunta": "E imposto que vence no feriado?",
-     "texto": "Esse não espera: se vencer em dia sem expediente bancário, <b>pague antes</b> para não ter juros e multa. O IPTU de Feira com 20% de desconto, por exemplo, vai até terça, 29/12, que é dia útil.",
+     "texto": "Esse não espera: se vencer em dia sem expediente bancário, <b>pague antes</b> para não ter juros e multa. O IPTU de Feira com 20% de desconto, por exemplo, vence hoje, terça, 29/12, que é dia útil.",
      "nota": "Fonte: Febraban (11/12/2026); Prefeitura de Feira de Santana."
     },
     {
@@ -1173,7 +1324,7 @@
    "quem": "tailine",
    "data": "2026-12-21",
    "num": 17,
-   "pergunta": "Tai, vou fazer as compras de última hora. Como eu não caio em golpe?",
+   "pergunta": "Tai, ainda vou fazer compras para o Ano-Novo. Como eu não caio em golpe?",
    "enviar": "A Febraban listou os 5 golpes que mais aparecem no Natal. Tem um que chega como presente e cobra taxa na maquininha. Olha antes de cair num deles nas compras de fim de ano:",
    "a": {
     "tag": "Golpes de Natal",
@@ -1205,7 +1356,7 @@
     "story_q": "Você confere o Pix no app ou só no comprovante?",
     "enviar": "Comprovante de Pix com link? A partir de março, nem pode mais. Entenda:"
    },
-   "cruza": "As duas notícias falam do mesmo truque: golpe que se disfarça de coisa normal. Um link no comprovante, uma taxa no presente, uma promoção boa demais. O Banco Central está fechando uma porta, mas neste Natal a atenção ainda é nossa.",
+   "cruza": "As duas notícias falam do mesmo truque: golpe que se disfarça de coisa normal. Um link no comprovante, uma taxa no presente, uma promoção boa demais. O Banco Central está fechando uma porta, mas nestas festas a atenção ainda é nossa.",
    "dia": "Antes de mandar o Pix, confira o nome de quem vai receber. Na maquininha, olhe o valor na tela e não solte o cartão. Chegou um presente que você não pediu, cobrando taxa? Não pague.",
    "extras": [
     {
@@ -1839,8 +1990,8 @@
    "rotulo": "Ceia × IPTU",
    "quem": "tailine",
    "data": "2026-12-18",
-   "pergunta": "Tai, dá pra ter a ceia com a família toda e ainda pagar o IPTU com desconto?",
-   "enviar": "Quem é de Feira: o IPTU com 20% de desconto vai até o dia 29. E a ceia tá mais cara, mas tem troca que salva. Olha isso:",
+   "pergunta": "Tai, dá pra fazer a ceia do Ano-Novo com a família toda e ainda pagar o IPTU com desconto?",
+   "enviar": "Quem é de Feira: o IPTU com 20% de desconto vence hoje, terça, 29/12. E a ceia tá mais cara, mas tem troca que salva. Olha isso:",
    "a": {
     "tag": "Ceia de Natal",
     "big": "R$ 591",
@@ -1859,8 +2010,8 @@
     "tag": "Feira de Santana",
     "big": "20%",
     "sub": "de desconto no IPTU",
-    "h": "Feira: IPTU com 20% de desconto até terça, dia 29",
-    "p": "A Prefeitura deu mais um tempinho: quem pagar o IPTU 2026 à vista até 29/12 ganha <b>20% de desconto</b>. Empresa paga a TFF com 10%.",
+    "h": "Feira: IPTU com 20% de desconto vence hoje, 29/12",
+    "p": "A Prefeitura deu mais um tempinho: quem pagar o IPTU 2026 à vista até hoje, terça, 29/12 ganha <b>20% de desconto</b>. Empresa paga a TFF com 10%.",
     "fonte": "Fonte: Prefeitura de Feira de Santana, via Jornal Grande Bahia",
     "link": "https://jornalgrandebahia.com.br/?p=1417277",
     "foto": {
@@ -1870,7 +2021,7 @@
     "story_q": "Já pagou o seu IPTU?"
    },
    "cruza": "Natal é pra estar junto, não pra começar janeiro apertado. E dezembro junta tudo na mesma semana: a ceia, o IPTU com desconto e, logo depois, o IPVA.",
-   "dia": "O que deixa a noite especial é quem está na mesa, não o prato mais caro. Um pernil ou um frango bem feito, cada um levando um prato, e a ceia fica farta e leve no bolso. Se o 13º deixou uma folga, quitar o IPTU com 20% até o dia 29 é desconto garantido.",
+   "dia": "O que deixa a noite especial é quem está na mesa, não o prato mais caro. Um pernil ou um frango bem feito, cada um levando um prato, e a ceia fica farta e leve no bolso. Se o 13º deixou uma folga, quitar o IPTU com 20% até hoje, 29/12, é desconto garantido.",
    "extras": [
     {
      "tipo": "duvida",
@@ -1881,7 +2032,7 @@
     {
      "tipo": "oportunidade",
      "pergunta": "E tem alguma oportunidade nisso?",
-     "texto": "Ainda deve o IPTU de 2026, mesmo que tenha começado a parcelar? Dá pra quitar tudo até 29/12 com os 20% de desconto, e a guia tem Pix no site da Secretaria da Fazenda.",
+     "texto": "Ainda deve o IPTU de 2026, mesmo que tenha começado a parcelar? Dá pra quitar tudo até hoje, terça, 29/12 com os 20% de desconto, e a guia tem Pix no site da Secretaria da Fazenda.",
      "nota": "Fonte: Prefeitura de Feira de Santana, via Jornal Grande Bahia."
     }
    ],
@@ -2240,7 +2391,7 @@
   }
  ],
  "destaques": {
-  "noticia": "imposto-novo-marco",
+  "noticia": "aluguel-igpm",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",
