@@ -4,6 +4,34 @@
  "status": "aprovado pela Tai: este arquivo só muda quando a Tai aprova a publicação do site",
  "itens": [
   {
+   "id": "bolsa-familia-gasolina",
+   "num": 36,
+   "quem": "Tai",
+   "titulo": "Bolsa Família em 4 dias × Gasolina sem data",
+   "gancho": "O Bolsa Família de janeiro cai de 18 a 21/01, num calendário novo de 4 dias. Já a notícia da Petrobras não muda o preço da gasolina agora. Entenda a diferença:",
+   "link": "https://contalevewt.vercel.app/n/bolsa-familia-gasolina/",
+   "imagem": "https://images.unsplash.com/photo-1752652013282-2e007020cba6?w=1080&h=1350&q=70&auto=format&fit=crop",
+   "fontes": [
+    "Portaria MDS nº 1.243/2026, via Plural (28/12/2026) e Folhapress/Jornal de Brasília (25/12/2026)",
+    "Petrobras (fato relevante de 22/12/2026), via Reuters/InfoMoney (23/12/2026)"
+   ],
+   "legenda": "O Bolsa Família de janeiro cai de 18 a 21/01, num calendário novo de 4 dias. Já a notícia da Petrobras não muda o preço da gasolina agora. Entenda a diferença:\n\nQuem recebe o Bolsa Família com final 4 a 0: o dinheiro chega no mesmo dia, 21/01, e não precisa correr para o caixa. No carro, conte com uns R$ 0,07 a mais por litro a partir de 1º de fevereiro, por causa do imposto, e não da Petrobras.\n\nTudo explicado no link da bio.\n\nFontes: Portaria MDS nº 1.243/2026, via Plural (28/12/2026) e Folhapress/Jornal de Brasília (25/12/2026); Petrobras (fato relevante de 22/12/2026), via Reuters/InfoMoney (23/12/2026)\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
+  },
+  {
+   "id": "itaipu-bahia",
+   "num": 35,
+   "quem": "Wesley",
+   "titulo": "Itaipu mais barata × Conta da Bahia",
+   "gancho": "Itaipu vai ficar 27,7% mais barata em 2027, mas essa queda não chega na conta da Bahia. Aqui, o que pesa é outra coisa. Entenda as diferenças:",
+   "link": "https://contalevewt.vercel.app/n/itaipu-bahia/",
+   "imagem": "https://images.unsplash.com/photo-1705747894609-6a7d17a8cfb7?w=1080&h=1350&q=70&auto=format&fit=crop",
+   "fontes": [
+    "Aneel, via Cenário Energia (17/12/2026)",
+    "Aneel (15/12/2026); Aneel, via Reuters/Terra (23/12/2026)"
+   ],
+   "legenda": "Itaipu vai ficar 27,7% mais barata em 2027, mas essa queda não chega na conta da Bahia. Aqui, o que pesa é outra coisa. Entenda as diferenças:\n\nViu \"conta de luz vai baixar\"? Procure de qual região a notícia fala. Para a conta de janeiro, vale o de sempre: chuveiro na posição verão e ar entre 23 e 24 °C. Tem conta atrasada? A negociação da Coelba está na conexão nº 11.\n\nTudo explicado no link da bio.\n\nFontes: Aneel, via Cenário Energia (17/12/2026); Aneel (15/12/2026); Aneel, via Reuters/Terra (23/12/2026)\n\n#FeiradeSantana #ContaLeve #EducacaoFinanceira"
+  },
+  {
    "id": "casa-nova-luz",
    "num": 34,
    "quem": "Wesley",

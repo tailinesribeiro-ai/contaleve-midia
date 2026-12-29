@@ -5,11 +5,11 @@
   "Aluguel: IGP-M fecha 2026 em <b>6,73%</b>; a inflação oficial está em 4,82% em 12 meses até novembro",
   "Mudou de casa? A dívida de luz do morador antigo <b>não é sua</b>",
   "Imposto novo da reforma: cobrança da CBS fica para <b>1º de março</b> de 2027",
-  "Lista de material: escola não pode pedir item de <b>uso coletivo</b>, como papel higiênico",
+  "Bolsa Família de janeiro: de <b>18 a 21/01</b>, em calendário de 4 dias",
   "Mega da Virada: apostas até as <b>22h de 31/12</b>; sorteio em 1º/01, às 11h",
   "INSS: pagamento de dezembro voltou em 28/12 e vai até <b>8 de janeiro</b>",
   "Feira: IPTU com <b>20% de desconto</b> vence hoje, terça, 29/12",
-  "Mínimo de 2027: decreto publicado, <b>R$ 1.743</b> a partir de 1º/01",
+  "Itaipu 27,7% mais barata: a queda <b>não</b> chega na conta da Bahia",
   "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02"
  ],
  "conexoes": [
@@ -162,6 +162,144 @@
     "luz",
     "casa",
     "familia"
+   ]
+  },
+  {
+   "id": "itaipu-bahia",
+   "rotulo": "Itaipu mais barata × Conta da Bahia",
+   "quem": "wesley",
+   "data": "2026-12-29",
+   "num": 35,
+   "cta": true,
+   "pergunta": "Wesley, li que a energia de Itaipu vai ficar 27,7% mais barata. A minha conta vai baixar?",
+   "enviar": "Itaipu vai ficar 27,7% mais barata em 2027, mas essa queda não chega na conta da Bahia. Aqui, o que pesa é outra coisa. Entenda as diferenças:",
+   "a": {
+    "tag": "Itaipu",
+    "big": "27,7%",
+    "sub": "queda na tarifa de Itaipu em 2027",
+    "h": "Itaipu fica 27,7% mais barata, mas para o Sul, o Sudeste e o Centro-Oeste",
+    "p": "A Aneel aprovou em dezembro, de forma provisória, uma tarifa de Itaipu <b>27,7% menor</b> a partir de <b>1º de janeiro</b>. Ela vale para as distribuidoras do <b>Sul, Sudeste e Centro-Oeste</b>, que compram essa energia: a Coelba não está entre elas.",
+    "fonte": "Fonte: Aneel, via Cenário Energia (17/12/2026)",
+    "link": "https://cenarioenergia.com.br/2026/12/17/aneel-aprova-tarifa-de-repasse-de-itaipu-277-menor-para-2027/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1705747894609-6a7d17a8cfb7?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Barragem de hidrelétrica com a água descendo pelo vertedouro"
+    },
+    "story_q": "Você achou que a queda de Itaipu ia chegar na sua conta?",
+    "enviar": "Itaipu vai ficar 27,7% mais barata em 2027, mas só para as distribuidoras do Sul, Sudeste e Centro-Oeste. Veja:"
+   },
+   "b": {
+    "tag": "Na Bahia",
+    "big": "+0,67%",
+    "sub": "efeito do encargo de 2027 na conta do Nordeste",
+    "h": "Na Bahia, a conta sente outras coisas",
+    "p": "Em janeiro, a bandeira é <b>verde</b>: sem cobrança extra (conexão nº 22). Já o encargo que banca os descontos do setor deve somar <b>0,67%</b> na conta do Nordeste em 2027, provavelmente no reajuste da Coelba de abril (conexão nº 14).",
+    "fonte": "Fonte: Aneel (15/12/2026); Aneel, via Reuters/Terra (23/12/2026)",
+    "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/orcamento-da-cde-2027-de-r-56-4-bilhoes-e-aprovado-pela-aneel",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1638411244368-07b4a239d917?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Rua com casas e fios de energia nos postes"
+    },
+    "story_q": "Na sua casa, a conta de luz pesa mais no verão?",
+    "enviar": "Na Bahia, janeiro tem bandeira verde, e o encargo de 2027 deve somar 0,67% na conta. Itaipu não entra nessa conta. Veja:"
+   },
+   "cruza": "Nem toda notícia nacional de energia é sobre a sua conta. A queda de Itaipu vai para quem compra a energia dela. Aqui, em janeiro, quem decide o tamanho da conta é o consumo, e o reajuste da Coelba vem em abril.",
+   "dia": "Viu \"conta de luz vai baixar\"? Procure de qual região a notícia fala. Para a conta de janeiro, vale o de sempre: chuveiro na posição verão e ar entre 23 e 24 °C. Tem conta atrasada? A negociação da Coelba está na conexão nº 11.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Bandeira verde quer dizer conta menor?",
+     "texto": "Não necessariamente. Ela só tira o adicional por kWh. Se o consumo sobe no calor, a conta sobe junto.",
+     "nota": "Fonte: Aneel, via Reuters/Terra (23/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E a conta por horário, a Hora Certa, chega em janeiro?",
+     "texto": "Não. Ela começa em <b>abril de 2028</b>, e só para quem gasta <b>1.800 kWh</b> ou mais por mês. Em 2031, chega a quem gasta 500 kWh. A maioria das casas gasta bem menos (conexão nº 7).",
+     "nota": "Fonte: Aneel, via Surgiu (27/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Por que a queda de Itaipu não chega aqui?",
+     "texto": "Porque quem paga a energia de Itaipu são os clientes das distribuidoras do Sul, Sudeste e Centro-Oeste. A tarifa mais barata vai para a conta deles, não para a nossa.",
+     "nota": "Fonte: Aneel, via Cenário Energia (17/12/2026)."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "A tarifa de Itaipu ainda é provisória: depende de um acordo entre Brasil e Paraguai. E o percentual do reajuste da Coelba em 2027 só sai perto de abril.",
+     "nota": "Fonte: Aneel, via Cenário Energia (17/12/2026); Aneel (15/12/2026)."
+    }
+   ],
+   "perfis": [
+    "luz",
+    "casa"
+   ]
+  },
+  {
+   "id": "bolsa-familia-gasolina",
+   "rotulo": "Bolsa Família em 4 dias × Gasolina sem data",
+   "quem": "tailine",
+   "data": "2026-12-29",
+   "num": 36,
+   "pergunta": "Tai, vi duas notícias: Bolsa Família com calendário novo e Petrobras mexendo no preço. O que muda pra mim?",
+   "enviar": "O Bolsa Família de janeiro cai de 18 a 21/01, num calendário novo de 4 dias. Já a notícia da Petrobras não muda o preço da gasolina agora. Entenda a diferença:",
+   "a": {
+    "tag": "Bolsa Família",
+    "big": "18 a 21/01",
+    "sub": "pagamento de janeiro, pelo final do NIS",
+    "h": "O Bolsa Família agora cai em 4 dias, não mais em 10",
+    "p": "Uma portaria do MDS publicada em <b>23/12</b> encurtou o calendário. Em janeiro: final <b>1</b> no dia 18, final <b>2</b> no 19, final <b>3</b> no 20 e finais <b>4 a 0</b> no dia <b>21</b>.",
+    "fonte": "Fonte: Portaria MDS nº 1.243/2026, via Plural (28/12/2026) e Folhapress/Jornal de Brasília (25/12/2026)",
+    "link": "https://www.plural.jor.br/calendario-bolsa-familia-2027-datas-pagamento-nis/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1752652013282-2e007020cba6?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mãe servindo o café da manhã para a filha na mesa da cozinha"
+    },
+    "story_q": "Você sabia que o Bolsa Família agora cai em 4 dias?",
+    "enviar": "O Bolsa Família de janeiro cai de 18 a 21/01, pelo final do NIS. Veja o seu dia:"
+   },
+   "b": {
+    "tag": "Combustível",
+    "big": "30/06/2027",
+    "sub": "novo prazo da Petrobras para conferir a política de preços",
+    "h": "A Petrobras ganhou tempo para conferir preços, mas não mexeu na bomba",
+    "p": "A Petrobras estendeu até <b>30 de junho de 2027</b> a conta que confere se os preços da gasolina e do diesel seguiram a política da empresa. Ela <b>não anunciou aumento nem redução</b> para quem abastece.",
+    "fonte": "Fonte: Petrobras (fato relevante de 22/12/2026), via Reuters/InfoMoney (23/12/2026)",
+    "link": "https://www.infomoney.com.br/mercados/petrobras-amplia-prazo-para-cumprir-politica-de-precos-de-combustiveis/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1629241290025-6bb716261f5f?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Pessoa abastecendo o carro no posto"
+    },
+    "story_q": "Você abastece sempre no mesmo posto?",
+    "enviar": "A Petrobras não mexeu no preço da gasolina: só ganhou tempo para conferir a política de preços. Veja o que tem data:"
+   },
+   "cruza": "As duas viraram manchete na mesma semana, mas só uma mexe no seu mês. O Bolsa Família muda o dia em que o dinheiro cai. A da Petrobras é uma conta interna da empresa: o que já tem data na gasolina é o imposto estadual, em 1º de fevereiro (conexão nº 26).",
+   "dia": "Quem recebe o Bolsa Família com final 4 a 0: o dinheiro chega no mesmo dia, 21/01, e não precisa correr para o caixa. No carro, conte com uns <b>R$ 0,07</b> a mais por litro a partir de 1º de fevereiro, por causa do imposto, e não da Petrobras.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "E em fevereiro?",
+     "texto": "Mesma lógica: final 1 em <b>15/02</b>, final 2 em 16/02, final 3 em 17/02 e finais 4 a 0 em <b>18/02</b>. A partir de março, os finais vão em grupos, também em 4 dias seguidos.",
+     "nota": "Fonte: Portaria MDS nº 1.243/2026, via Plural (28/12/2026)."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: mensagem falando em \"calendário novo\" e pedindo cadastro, taxa ou link para liberar o benefício. A mudança é só de data. Confira o dia no aplicativo oficial do Bolsa Família ou no Caixa Tem.",
+     "nota": "Dica nossa: não clique em link recebido por mensagem."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Quanto a gasolina vai custar em 2027. A Petrobras não disse se a medida muda os próximos reajustes, e o preço na bomba também depende de cada posto. O que já tem data é o imposto de fevereiro.",
+     "nota": "Fonte: Reuters/InfoMoney (23/12/2026); Confaz, via Exame (28/10/2026)."
+    }
+   ],
+   "perfis": [
+    "familia",
+    "carro",
+    "salario"
    ]
   },
   {
