@@ -2,17 +2,166 @@
  "semana": "27 de dezembro a 2 de janeiro",
  "economia": 0.15,
  "fita": [
+  "Abono 2026: hoje, <b>30/12</b>, é o último dia para sacar até R$ 1.621",
+  "Calor: a Bahia pediu <b>26%</b> mais energia em dezembro do que em junho",
   "Aluguel: IGP-M fecha 2026 em <b>6,73%</b>; a inflação oficial está em 4,82% em 12 meses até novembro",
-  "Mudou de casa? A dívida de luz do morador antigo <b>não é sua</b>",
+  "Mega da Virada: apostas até as <b>22h de 31/12</b>; sorteio em 1º/01, às 11h",
+  "Banco: hoje é o último dia de agência aberta; volta em <b>4 de janeiro</b>",
+  "INSS: pagamento de dezembro vai até <b>8 de janeiro</b>",
   "Imposto novo da reforma: cobrança da CBS fica para <b>1º de março</b> de 2027",
   "Bolsa Família de janeiro: de <b>18 a 21/01</b>, em calendário de 4 dias",
-  "Mega da Virada: apostas até as <b>22h de 31/12</b>; sorteio em 1º/01, às 11h",
-  "INSS: pagamento de dezembro voltou em 28/12 e vai até <b>8 de janeiro</b>",
-  "Feira: IPTU com <b>20% de desconto</b> vence hoje, terça, 29/12",
-  "Itaipu 27,7% mais barata: a queda <b>não</b> chega na conta da Bahia",
   "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02"
  ],
  "conexoes": [
+  {
+   "id": "abono-ultimo-dia",
+   "rotulo": "Último dia do abono × Quem perdeu o prazo",
+   "quem": "tailine",
+   "data": "2026-12-30",
+   "num": 37,
+   "pergunta": "Tai, trabalhei de carteira em 2024 e acho que não saquei o abono. Ainda dá tempo?",
+   "enviar": "Hoje, 30/12, é o último dia para sacar o abono de até R$ 1.621. Ainda tem R$ 263 milhões parados, e quem perder o prazo não perde tudo. Veja como conferir:",
+   "a": {
+    "tag": "Abono 2026",
+    "big": "30/12",
+    "sub": "último dia para sacar",
+    "h": "Hoje é o último dia para sacar o abono de 2026",
+    "p": "Tem direito quem trabalhou de carteira em 2024 e ganhou, em média, até <b>R$ 2.766</b> por mês. O valor vai de <b>R$ 136 a R$ 1.621</b>, e ainda havia <b>R$ 263,3 milhões</b> parados no último balanço do governo, de 21/12.",
+    "fonte": "Fonte: Ministério do Trabalho, via Secom (23/12/2026)",
+    "link": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/mais-de-r-263-milhoes-do-abono-salarial-2026-ainda-estao-disponiveis-para-saque",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1710149459994-480e2b5c3b16?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Pessoa usando um caixa eletrônico para sacar dinheiro"
+    },
+    "story_q": "Você já conferiu se tem abono pra sacar?",
+    "enviar": "Hoje, 30/12, é o último dia para sacar o abono de 2026, de até R$ 1.621. Confira se é o seu caso:"
+   },
+   "b": {
+    "tag": "Perdeu o prazo?",
+    "big": "5 anos",
+    "sub": "para pedir o abono que ficou para trás",
+    "h": "Quem perder o prazo ainda tem 5 anos para pedir",
+    "p": "Pela regra do conselho que cuida do abono, o direito vale por <b>5 anos</b>, contados de quando o dinheiro foi liberado. Para pedir, ligue <b>158</b> ou procure uma Superintendência do Trabalho; no app <b>Carteira de Trabalho Digital</b>, dá para conferir se tem valor.",
+    "fonte": "Fonte: Resolução Codefat nº 1.032/2025; Ministério do Trabalho, via Secom (23/12/2026)",
+    "link": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/mais-de-r-263-milhoes-do-abono-salarial-2026-ainda-estao-disponiveis-para-saque",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1551260627-fd1b6daa6224?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mãos abrindo uma carteira de couro com notas de dinheiro"
+    },
+    "story_q": "Você conhece alguém que trabalhou de carteira em 2024?",
+    "enviar": "Perdeu o prazo do abono? O direito vale por 5 anos. Veja onde pedir:"
+   },
+   "cruza": "O abono é um salário extra para quem trabalhou de carteira e ganhou pouco. O calendário de 2026 fecha hoje, mas o direito não some: depois, só dá mais trabalho para pedir. E o abono de 2027 já tem data.",
+   "dia": "Hoje, abra o app Carteira de Trabalho Digital, toque em Benefícios e depois em Abono Salarial. Se aparecer valor liberado, saque ainda hoje. Confira também para o pai, a mãe ou a tia que trabalhou de carteira em 2024 e não usa o app.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Como eu sei se tenho direito?",
+     "texto": "São quatro coisas: PIS há pelo menos <b>5 anos</b>, pelo menos <b>30 dias</b> de carteira assinada em 2024, média de até <b>R$ 2.766</b> por mês e a empresa ter mandado seus dados certos para o governo.",
+     "nota": "Fonte: Ministério do Trabalho, via Secom (23/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Quanto eu recebo?",
+     "texto": "Depende dos meses trabalhados em 2024. Um mês dá <b>R$ 136</b>. O ano inteiro dá <b>R$ 1.621</b>, o salário mínimo de 2026.",
+     "nota": "Fonte: Ministério do Trabalho, via Secom (23/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E o abono de 2027, quando vem?",
+     "texto": "Começa em <b>15 de fevereiro</b>, pelo mês de nascimento, para quem trabalhou em 2025 e ganhou, em média, até <b>R$ 2.874</b>. A consulta abre em <b>5 de fevereiro</b>. O valor pode chegar a um salário mínimo, que em 2027 é de <b>R$ 1.743</b> (conexão nº 6).",
+     "nota": "Fonte: Ministério do Trabalho (09/12/2026); Decreto 13.219/2026."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: mensagem de \"abono esquecido\" com link. Desconfie de quem pede taxa ou senha para liberar dinheiro. Consulte só no app Carteira de Trabalho Digital, no gov.br ou no 158.",
+     "nota": "Canais oficiais de consulta: Ministério do Trabalho, via Secom (23/12/2026)."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "O governo não disse quanto tempo leva para pagar quem pedir depois do prazo. E não há número da Bahia: a lista oficial só cita São Paulo, Minas Gerais e Rio de Janeiro como os estados com mais gente sem sacar.",
+     "nota": "Fonte: Ministério do Trabalho, via Secom (23/12/2026)."
+    }
+   ],
+   "perfis": [
+    "salario",
+    "familia"
+   ]
+  },
+  {
+   "id": "calor-leitura",
+   "rotulo": "Calor de dezembro × Dias da leitura",
+   "quem": "wesley",
+   "data": "2026-12-30",
+   "num": 38,
+   "cta": true,
+   "pergunta": "Wesley, com esse calor, a minha conta de janeiro vai vir mais alta?",
+   "enviar": "Com o calor, a Bahia pediu 26% mais energia em dezembro do que em junho. Antes de levar susto com a conta de janeiro, olha um número que quase ninguém confere:",
+   "a": {
+    "tag": "Calor na Bahia",
+    "big": "+26%",
+    "sub": "de demanda por energia em dezembro, comparado a junho",
+    "h": "Com o calor, a Bahia pediu 26% mais energia em dezembro",
+    "p": "Segundo a Coelba, a demanda por energia em dezembro ficou <b>26% acima</b> da de junho, o mês mais frio do ano. Dezembro foi <b>2,4 °C</b> mais quente que a média, e ar-condicionado, geladeira e ventilador trabalharam mais.",
+    "fonte": "Fonte: Neoenergia Coelba, via Correio (29/12/2026)",
+    "link": "https://www.correio24horas.com.br/minha-bahia/calor-aumenta-consumo-de-energia-em-26-na-bahia-veja-como-economizar-na-conta-de-luz-1226",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1761330440311-16e160cad236?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Sala de estar com um ar-condicionado na parede"
+    },
+    "story_q": "Na sua casa, o ar ou o ventilador ficou mais tempo ligado em dezembro?",
+    "enviar": "O calor fez a Bahia pedir 26% mais energia em dezembro. Veja o que isso pode fazer na sua conta:"
+   },
+   "b": {
+    "tag": "Dias da leitura",
+    "big": "27 a 33",
+    "sub": "dias entre uma leitura e outra",
+    "h": "A conta pode vir maior só porque teve mais dias",
+    "p": "Pela regra da Aneel, a leitura do medidor acontece a cada <b>27 a 33 dias</b>. Uma conta de 33 dias pode vir até <b>22% maior</b> que uma de 27, mesmo gastando igual todo dia.",
+    "fonte": "Fonte: Aneel, REN 1.000/2021, art. 260, via LegisWeb; Neoenergia Coelba, via Correio (29/12/2026)",
+    "link": "https://www.legisweb.com.br/legislacao/?id=490988",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1527332756452-1ebef4a55fb1?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Medidor de energia elétrica de perto, com o visor dos números"
+    },
+    "story_q": "Você já olhou quantos dias tem a sua conta de luz?",
+    "enviar": "A conta de luz pode vir até 22% maior só porque teve mais dias de leitura. Veja como conferir:"
+   },
+   "cruza": "O calor faz a casa gastar mais, e isso aparece na conta que chega em janeiro. Mas parte do susto pode ser só o calendário: uma conta com mais dias soma mais consumo. Para saber se você gastou mais de verdade, compare o gasto por dia.",
+   "dia": "Quando a conta de janeiro chegar, procure os dias de consumo e o total em kWh. Divida o kWh pelos dias e compare com a conta anterior. Se o gasto por dia subiu, o calor pesou: ar sem temperatura baixa demais, chuveiro na posição verão e geladeira longe do fogão.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Como eu faço a conta por dia?",
+     "texto": "Imagina uma casa que gasta <b>5 kWh por dia</b>. Numa conta de 27 dias, são 135 kWh. Numa de 33 dias, 165 kWh: a conta cresce sem a família ter gastado mais.",
+     "nota": "Conta nossa, com o intervalo de 27 a 33 dias da Aneel (REN 1.000/2021, art. 260)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Bandeira verde não segura a conta?",
+     "texto": "Não sozinha. Janeiro tem bandeira <b>verde</b>, sem cobrança extra. Mas ela não mexe no quanto você gasta: se o consumo sobe no calor, a conta sobe junto (conexão nº 22).",
+     "nota": "Fonte: Aneel, via Reuters/Terra (23/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "O que mais gasta no calor?",
+     "texto": "A Coelba aponta a refrigeração: ar-condicionado e geladeira. No ar, use o timer e limpe o filtro. Na geladeira, deixe espaço atrás para o ar circular e não guarde comida quente.",
+     "nota": "Fonte: Neoenergia Coelba, via Correio (29/12/2026)."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Os 26% são de <b>demanda</b>, a energia pedida à rede ao mesmo tempo. Demanda e consumo não são a mesma medida: não quer dizer que cada casa gastou 26% a mais. Quanto a sua conta vai subir, só a sua leitura mostra.",
+     "nota": "Fonte: Neoenergia Coelba, via Correio (29/12/2026); diferença entre demanda e consumo, via Jornal Grande Bahia (23/12/2026)."
+    }
+   ],
+   "perfis": [
+    "luz",
+    "casa"
+   ]
+  },
   {
    "id": "aluguel-igpm",
    "rotulo": "Aluguel de janeiro × Índice do contrato",
@@ -846,7 +995,7 @@
     "big": "28/12",
     "sub": "o pagamento de dezembro voltou em 28/12",
     "h": "Aposentadoria de dezembro: os pagamentos voltaram em 28/12 e vão até 8/01",
-    "p": "Quem ganha até um salário mínimo com final <b>3</b> recebeu em 28/12; final <b>4</b> recebe hoje, 29/12, e final <b>5</b>, amanhã, 30/12. Finais 6 a 0, de 4 a 8 de janeiro. Quem ganha acima do mínimo recebe tudo de <b>4 a 8 de janeiro</b>.",
+    "p": "Quem ganha até um salário mínimo com final <b>3</b> recebeu em 28/12; final <b>4</b>, em 29/12, e final <b>5</b> recebe hoje, quarta, 30/12. Finais 6 a 0, de 4 a 8 de janeiro. Quem ganha acima do mínimo recebe tudo de <b>4 a 8 de janeiro</b>.",
     "fonte": "Fonte: INSS, via Agência Gov (22/12/2026)",
     "link": "https://agenciagov.ebc.com.br/noticias/202612/comeca-nesta-terca-22-o-pagamento-de-beneficios-referentes-ao-mes-de-dezembro",
     "foto": {
@@ -1311,7 +1460,7 @@
     "big": "30/12",
     "sub": "último dia normal nas agências",
     "h": "Agência abriu só duas horinhas na véspera de Natal e fecha no dia 31",
-    "p": "Na quinta, 24/12, as agências abriram só das <b>9h às 11h</b>. Depois do Natal, o último dia normal é <b>quarta, 30/12</b>: no dia 31 não tem atendimento, e tudo volta na segunda, 4 de janeiro.",
+    "p": "Na quinta, 24/12, as agências abriram só das <b>9h às 11h</b>. Depois do Natal, o último dia normal é <b>hoje, quarta, 30/12</b>: no dia 31 não tem atendimento, e tudo volta na segunda, 4 de janeiro.",
     "fonte": "Fonte: Febraban (11/12/2026)",
     "link": "https://portal.febraban.org.br/noticia/4540/pt-br/",
     "foto": {
@@ -1337,7 +1486,7 @@
     "enviar": "Conta de luz que vence no feriado pode ser paga depois, sem multa. Imposto, não. Entenda:"
    },
    "cruza": "Agência fechada não muda só o dia de ir ao banco: muda o dia de pagar. A conta de casa pode esperar o dia útil seguinte, mas o imposto não espera. E o Pix e o app do banco seguem funcionando todos os dias.",
-   "dia": "Precisa sacar ou falar com o gerente? Vá até quarta, 30/12. Conta de luz, água ou telefone que vence em 25/12, 31/12 ou 1º/01 pode ser paga no dia útil seguinte sem multa; imposto, não: pague antes.",
+   "dia": "Precisa sacar ou falar com o gerente? Hoje, quarta, 30/12, é o último dia. Conta de luz, água ou telefone que vence em 25/12, 31/12 ou 1º/01 pode ser paga no dia útil seguinte sem multa; imposto, não: pague antes.",
    "extras": [
     {
      "tipo": "duvida",
@@ -1348,7 +1497,7 @@
     {
      "tipo": "duvida",
      "pergunta": "E imposto que vence no feriado?",
-     "texto": "Esse não espera: se vencer em dia sem expediente bancário, <b>pague antes</b> para não ter juros e multa. O IPTU de Feira com 20% de desconto, por exemplo, vence hoje, terça, 29/12, que é dia útil.",
+     "texto": "Esse não espera: se vencer em dia sem expediente bancário, <b>pague antes</b> para não ter juros e multa. O IPTU de Feira com 20% de desconto, por exemplo, venceu na terça, 29/12, que era dia útil.",
      "nota": "Fonte: Febraban (11/12/2026); Prefeitura de Feira de Santana."
     },
     {
@@ -2128,10 +2277,10 @@
    "rotulo": "Ceia × IPTU",
    "quem": "tailine",
    "data": "2026-12-18",
-   "pergunta": "Tai, dá pra fazer a ceia do Ano-Novo com a família toda e ainda pagar o IPTU com desconto?",
-   "enviar": "Quem é de Feira: o IPTU com 20% de desconto vence hoje, terça, 29/12. E a ceia tá mais cara, mas tem troca que salva. Olha isso:",
+   "pergunta": "Tai, dá pra fazer a ceia do Ano-Novo com a família toda sem começar janeiro apertado?",
+   "enviar": "A ceia de Ano-Novo tá mais cara, mas tem troca que salva e deixa a mesa cheia. Olha isso:",
    "a": {
-    "tag": "Ceia de Natal",
+    "tag": "Ceia de fim de ano",
     "big": "R$ 591",
     "sub": "ceia para 8 pessoas",
     "h": "A ceia ficou mais cara, mas a mesa cheia continua possível",
@@ -2147,9 +2296,9 @@
    "b": {
     "tag": "Feira de Santana",
     "big": "20%",
-    "sub": "de desconto no IPTU",
-    "h": "Feira: IPTU com 20% de desconto vence hoje, 29/12",
-    "p": "A Prefeitura deu mais um tempinho: quem pagar o IPTU 2026 à vista até hoje, terça, 29/12 ganha <b>20% de desconto</b>. Empresa paga a TFF com 10%.",
+    "sub": "de desconto, até 29/12",
+    "h": "Feira: o desconto de 20% no IPTU acabou em 29/12",
+    "p": "O prazo para pagar o IPTU 2026 à vista com <b>20% de desconto</b> terminou na terça, <b>29/12</b>. Empresa pagava a TFF com 10%.",
     "fonte": "Fonte: Prefeitura de Feira de Santana, via Jornal Grande Bahia",
     "link": "https://jornalgrandebahia.com.br/?p=1417277",
     "foto": {
@@ -2158,19 +2307,19 @@
     },
     "story_q": "Já pagou o seu IPTU?"
    },
-   "cruza": "Natal é pra estar junto, não pra começar janeiro apertado. E dezembro junta tudo na mesma semana: a ceia, o IPTU com desconto e, logo depois, o IPVA.",
-   "dia": "O que deixa a noite especial é quem está na mesa, não o prato mais caro. Um pernil ou um frango bem feito, cada um levando um prato, e a ceia fica farta e leve no bolso. Se o 13º deixou uma folga, quitar o IPTU com 20% até hoje, 29/12, é desconto garantido.",
+   "cruza": "Natal é pra estar junto, não pra começar janeiro apertado. E dezembro junta tudo na mesma semana: a ceia, o fim do desconto do IPTU (29/12) e, logo depois, o IPVA.",
+   "dia": "O que deixa a noite especial é quem está na mesa, não o prato mais caro. Um pernil ou um frango bem feito, cada um levando um prato, e a ceia fica farta e leve no bolso. Se o 13º deixou uma folga, guarde uma parte para o IPVA de janeiro, que tem 15% de desconto de 04/01 a 12/02.",
    "extras": [
     {
      "tipo": "duvida",
-     "pergunta": "Vale usar a reserva pra quitar o IPTU?",
-     "texto": "Se esse dinheiro não vai fazer falta numa emergência até o salário de janeiro, vale: 20% de desconto em poucos dias é muito mais do que a reserva rende nesse tempo. Mas se pagar o IPTU deixar a família sem colchão, melhor pagar em dia sem desconto do que cair no cheque especial.",
+     "pergunta": "Vale guardar uma parte para o IPVA?",
+     "texto": "Se o dinheiro não vai fazer falta numa emergência até o salário de janeiro, vale: o IPVA tem <b>15% de desconto</b> de 04/01 a 12/02, muito mais do que a reserva rende nesse tempo. Mas não deixe a família sem colchão: melhor pagar sem desconto do que cair no cheque especial.",
      "nota": "Conteúdo educativo, não é recomendação de investimento."
     },
     {
-     "tipo": "oportunidade",
-     "pergunta": "E tem alguma oportunidade nisso?",
-     "texto": "Ainda deve o IPTU de 2026, mesmo que tenha começado a parcelar? Dá pra quitar tudo até hoje, terça, 29/12 com os 20% de desconto, e a guia tem Pix no site da Secretaria da Fazenda.",
+     "tipo": "duvida",
+     "pergunta": "E quem ainda deve o IPTU de 2026?",
+     "texto": "O prazo com 20% de desconto acabou na terça, 29/12. A guia continua no site da Secretaria da Fazenda, com Pix.",
      "nota": "Fonte: Prefeitura de Feira de Santana, via Jornal Grande Bahia."
     }
    ],
@@ -2529,7 +2678,7 @@
   }
  ],
  "destaques": {
-  "noticia": "aluguel-igpm",
+  "noticia": "abono-ultimo-dia",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",
