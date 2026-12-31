@@ -2,7 +2,7 @@
  "semana": "27 de dezembro a 2 de janeiro",
  "economia": 0.15,
  "fita": [
-  "Feira: IPTU, taxas e iluminação pública sobem <b>4,82%</b> a partir de 1º/01",
+  "Feira: tabela do IPTU, taxas e iluminação pública corrigidas em <b>4,82%</b> a partir de amanhã, 1º/01",
   "Pix: empréstimo na hora só com autorização e <b>24h</b> de espera, a partir de julho de 2027",
   "Mega da Virada: apostas até as <b>22h de hoje</b>; sorteio amanhã, 1º/01, às 11h",
   "Bancos fechados hoje, 31/12: as agências voltam em <b>4 de janeiro</b>",
@@ -25,7 +25,7 @@
     "tag": "Crédito no Pix",
     "big": "24 horas",
     "sub": "de espera depois que você autoriza",
-    "h": "Empréstimo na hora do Pix só com a sua autorização, e não na hora",
+    "h": "Empréstimo no Pix: só com a sua autorização e 24 horas depois",
     "p": "O Banco Central anunciou em <b>28/12</b>: a partir de <b>1º de julho de 2027</b>, o app só pode oferecer crédito durante um Pix se você ligar essa opção antes. E a <b>primeira oferta só aparece 24 horas depois</b>, para ninguém contratar no impulso.",
     "fonte": "Fonte: Banco Central (Resolução BCB nº 603/2026), via O Povo e Exame (28/12/2026)",
     "link": "https://exame.com/invest/minhas-financas/banco-central-anuncia-mudancas-no-pix-para-2027-veja-as-novas-regras/",
@@ -41,9 +41,9 @@
     "big": "1º/07/2027",
     "sub": "Pix Automático liberado, só se você autorizar",
     "h": "O Pix Automático vai poder sair da conta-salário, se você deixar",
-    "p": "Pela Resolução BCB nº 587, a conta-salário passa a aceitar o <b>Pix Automático</b>, o pagamento que sai sozinho todo mês, como mensalidade ou assinatura. Só com <b>autorização sua antes</b>, e você acompanha limites e pagamentos no app.",
-    "fonte": "Fonte: Banco Central (Resolução BCB nº 587/2026), via Exame e O Povo (28/12/2026)",
-    "link": "https://www.opovo.com.br/noticias/economia/2026/12/28/amp/bc-estabelece-requisitos-minimos-para-oferta-de-credito-em-transacoes-pix.html",
+    "p": "A partir de <b>1º de julho de 2027</b>, a conta-salário, aquela que a empresa abre só para pagar o salário, passa a aceitar o <b>Pix Automático</b>: o pagamento que sai sozinho na data combinada, como uma mensalidade. Só com <b>autorização sua antes</b>, e você acompanha tudo no app.",
+    "fonte": "Fonte: Banco Central (Resolução BCB nº 587/2026), via Agência Gov (out/2026) e Exame (28/12/2026)",
+    "link": "https://agenciagov.ebc.com.br/noticias/202610/pix-amplia-funcionalidades-e-reforca-seguranca-com-nova-rodada-de-aperfeicoamentos-regulatorios",
     "foto": {
      "src": "https://images.unsplash.com/photo-1758526213756-9aecbea6bcfc?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Mulher em casa olhando o celular, com um cartão na outra mão"
@@ -51,14 +51,14 @@
     "story_q": "Você deixaria uma conta do mês sair sozinha do seu salário?",
     "enviar": "A conta-salário vai poder ter Pix Automático a partir de julho de 2027, mas só com a sua autorização. Veja:"
    },
-   "cruza": "As duas regras têm a mesma ideia: nada sai do seu dinheiro pelo Pix sem você ter dito sim antes. O crédito na hora parece socorro, mas é empréstimo, com juros e parcela.",
-   "dia": "Hoje, na virada, se faltar saldo para um Pix, não aceite o crédito no impulso. Imagina pegar R$ 300 para fechar a ceia: a parcela cai em fevereiro, junto com IPVA e material escolar. Antes de aceitar, olhe o <b>custo total em reais</b>, não só a parcela.",
+   "cruza": "As duas regras têm a mesma ideia: no Pix, crédito e pagamento automático só com o seu sim antes. O crédito na hora parece socorro, mas é empréstimo, com juros e parcela.",
+   "dia": "Hoje, na virada, se faltar saldo para um Pix, não aceite o crédito no impulso. Imagina pegar R$ 300 para fechar a ceia: a parcela pode cair em fevereiro, junto com IPVA e material escolar. Antes de aceitar, olhe o <b>custo total em reais</b>, não só a parcela.",
    "extras": [
     {
      "tipo": "duvida",
      "pergunta": "Quando começa?",
-     "texto": "Em <b>1º de julho de 2027</b>. Até lá, cada banco segue como está: alguns já oferecem crédito no Pix, sem a espera de 24 horas.",
-     "nota": "Fonte: Banco Central, via O Povo (28/12/2026)."
+     "texto": "Em <b>1º de julho de 2027</b>. Até lá, valem as regras de cada banco: alguns já oferecem crédito durante o Pix.",
+     "nota": "Fonte: Banco Central, via Exame e CNN Brasil (28/12/2026)."
     },
     {
      "tipo": "duvida",
@@ -92,29 +92,29 @@
    "data": "2026-12-31",
    "num": 40,
    "pergunta": "Wesley, ouvi que a Prefeitura de Feira reajustou as taxas. Isso vem na minha conta de luz?",
-   "enviar": "Em Feira, o IPTU, as taxas e a iluminação pública que vem na conta de luz sobem 4,82% a partir de 1º de janeiro. Veja onde isso aparece no seu bolso:",
+   "enviar": "Em Feira, a base do IPTU, as taxas e a iluminação pública que vem na conta de luz são corrigidas em 4,82% a partir de 1º de janeiro. Veja onde isso aparece no seu bolso:",
    "a": {
     "tag": "Feira de Santana",
     "big": "4,82%",
     "sub": "correção de IPTU e taxas em 2027",
     "h": "A Prefeitura de Feira corrigiu o IPTU e as taxas pela inflação",
-    "p": "O Decreto 15.009, publicado no Diário Oficial do Município em <b>24/12</b>, corrige em <b>4,82%</b> o valor do metro quadrado usado no IPTU, o ISS fixo e taxas como a de funcionamento. Vale a partir de <b>1º de janeiro de 2027</b>.",
-    "fonte": "Fonte: Prefeitura de Feira de Santana (Decreto 15.009/2026, DOM de 24/12), via Relata Bahia (24/12/2026) e Folha do Estado (30/12/2026)",
+    "p": "O Decreto 15.009 saiu no Diário Oficial do Município em <b>24/12</b>. Ele corrige em <b>4,82%</b> o valor do metro quadrado usado no IPTU, o ISS fixo (o imposto de quem presta serviço e paga um valor por ano) e taxas como a de funcionamento. Vale a partir de <b>1º de janeiro de 2027</b>.",
+    "fonte": "Fonte: Prefeitura de Feira de Santana (Decreto 15.009/2026, DOM de 24/12), via Relata Bahia (24/12/2026) e Folha do Estado da Bahia (30/12/2026)",
     "link": "https://www.relatabahia.com.br/noticias/feira-de-santana-tributos-taxas-correcao-482-2027",
     "foto": {
      "src": "https://images.unsplash.com/photo-1607029257863-8b2e746453f7?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Rua de casas baixas e coloridas num dia de sol"
     },
     "story_q": "Você já sabe quanto vai pagar de IPTU em 2027?",
-    "enviar": "Feira corrigiu o IPTU e as taxas em 4,82% para 2027. Veja o que muda:"
+    "enviar": "Feira corrigiu a tabela do IPTU e as taxas em 4,82% para 2027. Veja o que muda:"
    },
    "b": {
     "tag": "Conta de luz",
     "big": "CIP",
     "sub": "a iluminação pública cobrada na fatura",
-    "h": "A taxa da iluminação pública, que vem na conta de luz, também sobe",
+    "h": "A cobrança da iluminação pública, que vem na conta de luz, também sobe",
     "p": "A contribuição que paga os postes acesos da cidade, a <b>CIP</b>, entra na mesma correção de <b>4,82%</b>. Ela não é da Coelba: é da Prefeitura, e a Constituição permite cobrar <b>na fatura de energia</b>.",
-    "fonte": "Fonte: Decreto 15.009/2026, via Relata Bahia (24/12/2026) e Política ao Vivo (dez/2026); Constituição Federal, art. 149-A",
+    "fonte": "Fonte: Decreto 15.009/2026, via Relata Bahia (24/12/2026) e Política ao Vivo (28/12/2026); Constituição Federal, art. 149-A",
     "link": "https://politicaaovivo.com/pacote-de-perversidades-jose-ronaldo-reajusta-iptu-iluminacao-publica-e-serie-de-taxas-em-feira-de-santana/",
     "foto": {
      "src": "https://images.unsplash.com/photo-1706215974198-537b21ae0b14?w=1200&h=675&q=70&auto=format&fit=crop",
@@ -123,14 +123,14 @@
     "story_q": "Você já achou a iluminação pública na sua conta de luz?",
     "enviar": "A iluminação pública que vem na conta de luz de Feira sobe 4,82% em 2027. Veja onde ela aparece:"
    },
-   "cruza": "É o mesmo decreto chegando por dois caminhos: o carnê do IPTU e a conta de luz. A Prefeitura diz que é só a inflação de 12 meses até novembro, sem aumento real. Na prática, a cada R$ 100 de taxa, você passa a pagar R$ 104,82.",
+   "cruza": "É o mesmo decreto chegando por dois caminhos: o carnê do IPTU e a conta de luz. A Prefeitura diz que é só a inflação oficial (IPCA) de dezembro de 2025 a novembro de 2026, sem aumento real. Na prática, a cada R$ 100 de taxa, você passa a pagar R$ 104,82.",
    "dia": "Pegue a última conta de luz e procure a linha da iluminação pública (algo como \"Contrib. Ilum. Pública\"). Anote o valor e compare com as próximas contas. E se o seu IPTU de 2026 foi R$ 500, conte com algo perto de <b>R$ 524</b> em 2027, antes de qualquer desconto.",
    "extras": [
     {
      "tipo": "duvida",
      "pergunta": "Vai mudar o preço da energia?",
-     "texto": "A energia em si, não. A tarifa da Coelba é definida pela Aneel e muda no reajuste anual, em abril. O que sobe em janeiro é a parte da Prefeitura, a CIP, que vem na mesma fatura.",
-     "nota": "Fonte: Decreto 15.009/2026, via Relata Bahia (24/12/2026); Aneel."
+     "texto": "A energia em si, não. A tarifa da Coelba é definida pela Aneel e muda no reajuste anual, em abril (fora a bandeira de cada mês). O que sobe em janeiro é a parte da Prefeitura, a CIP, que vem na mesma fatura.",
+     "nota": "Fonte: Decreto 15.009/2026, via Relata Bahia (24/12/2026); Aneel (último reajuste da Coelba: 22/04/2026)."
     },
     {
      "tipo": "duvida",
@@ -141,7 +141,7 @@
     {
      "tipo": "duvida",
      "pergunta": "E quem tem comércio?",
-     "texto": "Sobem também a taxa de funcionamento (TFF), a de licença (TLL) e o ISS fixo de quem paga valor anual. Separe uns 5% a mais para essas guias no planejamento de 2027.",
+     "texto": "Sobem também a taxa de funcionamento (TFF), a de licença (TLL) e o ISS fixo de quem paga um valor por ano. Separe uns 5% a mais para essas guias no planejamento de 2027.",
      "nota": "Fonte: Decreto 15.009/2026, via Relata Bahia (24/12/2026)."
     },
     {
@@ -153,7 +153,7 @@
     {
      "tipo": "aberto",
      "pergunta": "O que ainda não está claro?",
-     "texto": "As datas do IPTU 2027 e se vai ter desconto à vista, como os 20% de 2026: o decreto não traz calendário. E a passagem de ônibus: um economista projeta até R$ 6,30, mas a Prefeitura ainda não anunciou nada.",
+     "texto": "As datas do IPTU 2027 e se vai ter desconto à vista, como os 20% de 2026: o decreto não traz calendário. E a passagem de ônibus: um economista prevê R$ 6,30 para quem paga em dinheiro e R$ 5,77 no cartão Via Feira, mas a Prefeitura ainda não anunciou nada.",
      "nota": "Fonte: Relata Bahia (24/12/2026); economista Antonio Rosevaldo Ferreira, via BNews (25/12/2026)."
     }
    ],
@@ -174,7 +174,7 @@
    "a": {
     "tag": "Abono 2026",
     "big": "30/12",
-    "sub": "último dia para sacar",
+    "sub": "foi o último dia para sacar",
     "h": "O prazo do abono de 2026 acabou na quarta, 30/12",
     "p": "Tem direito quem trabalhou de carteira em 2024 e ganhou, em média, até <b>R$ 2.766</b> por mês. O valor vai de <b>R$ 136 a R$ 1.621</b>, e havia <b>R$ 263,3 milhões</b> parados no último balanço do governo, de 21/12.",
     "fonte": "Fonte: Ministério do Trabalho, via Secom (23/12/2026)",
@@ -190,7 +190,7 @@
     "tag": "Perdeu o prazo?",
     "big": "5 anos",
     "sub": "para pedir o abono que ficou para trás",
-    "h": "Quem perder o prazo ainda tem 5 anos para pedir",
+    "h": "Quem perdeu o prazo ainda tem 5 anos para pedir",
     "p": "Pela regra do conselho que cuida do abono, o direito vale por <b>5 anos</b>, contados de quando o dinheiro foi liberado. Para pedir, ligue <b>158</b> ou procure uma Superintendência do Trabalho; no app <b>Carteira de Trabalho Digital</b>, dá para conferir se tem valor.",
     "fonte": "Fonte: Resolução Codefat nº 1.032/2025; Ministério do Trabalho, via Secom (23/12/2026)",
     "link": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/mais-de-r-263-milhoes-do-abono-salarial-2026-ainda-estao-disponiveis-para-saque",
@@ -202,7 +202,7 @@
     "enviar": "Perdeu o prazo do abono? O direito vale por 5 anos. Veja onde pedir:"
    },
    "cruza": "O abono é um salário extra para quem trabalhou de carteira e ganhou pouco. O calendário de 2026 fechou em 30/12, mas o direito não some: agora só dá mais trabalho para pedir. E o abono de 2027 já tem data.",
-   "dia": "Perdeu o prazo? Abra o app Carteira de Trabalho Digital, toque em Benefícios e depois em Abono Salarial para ver se tinha valor. Se tinha, ligue <b>158</b> e peça. Confira também para o pai, a mãe ou a tia que trabalhou de carteira em 2024 e não usa o app.",
+   "dia": "Perdeu o prazo? Abra o app Carteira de Trabalho Digital, em Benefícios e Abono Salarial, e veja se tinha valor; se tinha, ligue <b>158</b> e peça. Confira também para o pai, a mãe ou a tia que trabalhou de carteira em 2024 e não usa o app.",
    "extras": [
     {
      "tipo": "duvida",
@@ -1496,7 +1496,7 @@
     {
      "tipo": "oportunidade",
      "pergunta": "E tem alguma oportunidade nisso?",
-     "texto": "Tinha um prazo: LCI e LCA emitidas e pagas até <b>31 de dezembro</b> continuam sem imposto de renda até o vencimento (explicamos na conexão nº 6). Como hoje não tem expediente bancário, na prática a janela fechou na quarta, 30/12. Aplicou nesta semana? Confira no app a data de emissão.",
+     "texto": "Tinha um prazo: LCI e LCA emitidas e pagas até <b>31 de dezembro</b> seguem sem imposto de renda até o vencimento (conexão nº 6). Como hoje não tem expediente bancário, o último dia útil para aplicar foi quarta, 30/12. Se aplicou nesta semana, confira no app a data de emissão.",
      "nota": "Conteúdo educativo, não é recomendação de investimento. Fonte: Lei 15.588/2026; Febraban."
     },
     {
@@ -1604,12 +1604,12 @@
    "data": "2026-12-22",
    "num": 19,
    "pergunta": "Tai, preciso resolver uma coisa no banco antes do Ano Novo. Até quando dá?",
-   "enviar": "Agência fecha no dia 31 e só volta em 4 de janeiro. Conta de luz que vence no feriado dá pra pagar depois sem multa, mas imposto não. Olha o calendário:",
+   "enviar": "Hoje, 31, a agência está fechada e só volta em 4 de janeiro. Conta de luz que vence no feriado dá pra pagar depois sem multa, mas imposto não. Olha o calendário:",
    "a": {
     "tag": "Bancos no fim de ano",
     "big": "4/01",
     "sub": "quando as agências voltam",
-    "h": "Agência abriu só duas horinhas na véspera de Natal e fecha no dia 31",
+    "h": "Agência abriu só duas horinhas na véspera de Natal e está fechada hoje, 31",
     "p": "Na quinta, 24/12, as agências abriram só das <b>9h às 11h</b>. O último dia normal foi <b>quarta, 30/12</b>: hoje, 31, não tem atendimento, e tudo volta na segunda, <b>4 de janeiro</b>.",
     "fonte": "Fonte: Febraban (11/12/2026)",
     "link": "https://portal.febraban.org.br/noticia/4540/pt-br/",
@@ -1618,7 +1618,7 @@
      "alt": "Mão digitando no teclado de um caixa eletrônico"
     },
     "story_q": "Você deixou alguma coisa do banco para janeiro?",
-    "enviar": "Agência fecha no dia 31 e só volta em 4 de janeiro. Veja o calendário:"
+    "enviar": "Hoje, 31, a agência está fechada e só volta em 4 de janeiro. Veja o calendário:"
    },
    "b": {
     "tag": "Contas de fim de ano",
@@ -1636,7 +1636,7 @@
     "enviar": "Conta de luz que vence no feriado pode ser paga depois, sem multa. Imposto, não. Entenda:"
    },
    "cruza": "Agência fechada não muda só o dia de ir ao banco: muda o dia de pagar. A conta de casa pode esperar o dia útil seguinte, mas o imposto não espera. E o Pix e o app do banco seguem funcionando todos os dias.",
-   "dia": "Agência só na segunda, 4/01. Conta de luz, água ou telefone que vence hoje, 31/12, ou em 1º/01 pode ser paga no dia útil seguinte sem multa; imposto, não: pague antes, pelo app. O Pix funciona normalmente.",
+   "dia": "Agência só na segunda, 4/01. Conta de luz, água ou telefone que vence hoje, 31/12, ou em 1º/01 pode ser paga no dia útil seguinte sem multa. Imposto não: o prazo era até ontem, 30/12; se ficou para trás, confira no site do órgão como pagar.",
    "extras": [
     {
      "tipo": "duvida",
@@ -1647,7 +1647,7 @@
     {
      "tipo": "duvida",
      "pergunta": "E imposto que vence no feriado?",
-     "texto": "Esse não espera: se vencer em dia sem expediente bancário, <b>pague antes</b> para não ter juros e multa. O IPTU de Feira com 20% de desconto, por exemplo, venceu na terça, 29/12, que era dia útil.",
+     "texto": "Esse não espera: imposto que vence em dia sem expediente bancário <b>tinha que ser pago antes</b>, até 30/12. O IPTU de Feira com 20% de desconto, por exemplo, venceu na terça, 29/12, que era dia útil.",
      "nota": "Fonte: Febraban (11/12/2026); Prefeitura de Feira de Santana."
     },
     {
@@ -2568,7 +2568,7 @@
     {
      "tipo": "duvida",
      "pergunta": "E a LCI que eu já tenho?",
-     "texto": "Continua isenta até vencer. A regra nova só vale para títulos emitidos a partir de 1º de janeiro de 2027. Quem quiser garantir a isenção precisa aplicar em título emitido e pago até 31 de dezembro.",
+     "texto": "Continua isenta até vencer. A regra nova só vale para títulos emitidos a partir de 1º de janeiro de 2027. Quem quis garantir a isenção tinha que aplicar em título emitido e pago até 31 de dezembro de 2026.",
      "nota": "Conteúdo educativo, não é recomendação de investimento. Fonte: Lei 15.588/2026."
     },
     {
