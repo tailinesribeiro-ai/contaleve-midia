@@ -2,6 +2,7 @@
  "semana": "27 de dezembro a 2 de janeiro",
  "economia": 0.15,
  "fita": [
+  "IPVA 2027 na Bahia: <b>15% de desconto</b> à vista até 12/02; depois, 8% até a 1ª parcela da placa",
   "Licença-paternidade: <b>10 dias</b> com o bebê desde 1º/01; autônomo e MEI também recebem",
   "MEI: limite subiu para <b>R$ 110 mil</b> por ano, com até 2 funcionários",
   "MEI: dívida antiga do INSS perdoada, com <b>6 guias</b> em dia de janeiro a junho",
@@ -9,10 +10,87 @@
   "Feira: IPTU, taxas e iluminação pública corrigidos em <b>4,82%</b> desde 1º/01",
   "Bancos: as agências voltam na segunda, <b>4 de janeiro</b>",
   "INSS: pagamento de dezembro vai até <b>8 de janeiro</b>",
-  "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02",
   "Pix: empréstimo na hora só com autorização e <b>24h</b> de espera, a partir de julho de 2027"
  ],
  "conexoes": [
+  {
+   "id": "ipva-2027-prazo",
+   "rotulo": "IPVA com 15% × Perdeu o prazo",
+   "quem": "tailine",
+   "data": "2027-01-02",
+   "num": 43,
+   "pergunta": "Tai, o IPVA chegou. Pago à vista ou parcelo?",
+   "enviar": "O IPVA da Bahia tem 15% de desconto à vista até 12 de fevereiro. Em cada R$ 1.000 de imposto, você paga R$ 850. Veja as datas da sua placa e o que fazer se não der:",
+   "a": {
+    "tag": "IPVA 2027",
+    "big": "15%",
+    "sub": "de desconto à vista, até 12/02",
+    "h": "IPVA à vista tem 15% de desconto até 12 de fevereiro",
+    "p": "Na Bahia, quem paga o IPVA 2027 de uma vez, até <b>12 de fevereiro</b>, tem <b>15% de desconto</b>, qualquer que seja o final da placa. Em cada <b>R$ 1.000</b> de imposto, você paga <b>R$ 850</b>.",
+    "fonte": "Fonte: Sefaz-BA (21/12/2026) e calendário oficial do IPVA 2027",
+    "link": "https://www.sefaz.ba.gov.br/noticias/tabela-do-ipva-para-2027-mantem-super-desconto-de-15-para-quem-antecipar-a-quitacao/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1642789663978-bd9fb6c1dc62?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Homem dirigindo o carro com a mão no volante"
+    },
+    "story_q": "Você vai pagar o IPVA à vista ou parcelado?",
+    "enviar": "IPVA da Bahia com 15% de desconto à vista até 12/02. Veja as datas:"
+   },
+   "b": {
+    "tag": "Sem os 15%",
+    "big": "8%",
+    "sub": "até a 1ª parcela da sua placa",
+    "h": "Não deu até 12/02? Ainda tem 8% ou 5 parcelas",
+    "p": "Depois de 12/02, pagando tudo até a data da 1ª parcela, o desconto cai para <b>8%</b>: placa final 1 até <b>8 de março</b>, final 0 até <b>9 de julho</b>. Ou dá para dividir em <b>5 vezes</b>, sem desconto, se o imposto for de pelo menos R$ 120.",
+    "fonte": "Fonte: Sefaz-BA, calendário do IPVA 2027; Metro1 (15/12/2026)",
+    "link": "https://www.sefaz.ba.gov.br/docs/inspetoria-eletronica/ipva/calendario_ipva_2027.pdf",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1653565217811-85b41bcd1edb?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mão segurando a chave do carro"
+    },
+    "story_q": "Você sabe quando vence a 1ª parcela da sua placa?",
+    "enviar": "Perdeu os 15% do IPVA? Ainda tem 8% até a 1ª parcela da sua placa. Veja a data:"
+   },
+   "cruza": "É o mesmo imposto com três preços. Em cada R$ 1.000: <b>R$ 850</b> até 12/02, <b>R$ 920</b> até a 1ª parcela da sua placa e R$ 1.000 em 5 vezes. E atenção: quem perde a data da 1ª parcela perde também o direito de parcelar.",
+   "dia": "Consulte o valor do seu IPVA no ba.gov.br, pela placa. Se der para juntar até <b>12 de fevereiro</b>, pague à vista. Se não der, marque no celular a data da 1ª parcela da sua placa: é até ela que vale o desconto de 8%.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Como eu sei quanto vou pagar?",
+     "texto": "O valor sai da tabela Fipe, que mostra o preço médio dos carros usados, com os preços de outubro de 2026. Você consulta pela placa no ba.gov.br, onde dá para pagar IPVA, licenciamento e multas de uma vez. Também dá para pagar nos bancos parceiros da Sefaz.",
+     "nota": "Fonte: Sefaz-BA (21/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Vale a pena tirar do dinheiro guardado?",
+     "texto": "Na maioria dos casos, sim. Com a Selic (a taxa básica de juros) em 13,75%, R$ 10 mil na renda fixa rendem uns R$ 1.126 em um ano, já com imposto; parcelando, o dinheiro fica aplicado poucos meses e rende bem menos que os 15% do desconto. Só não zere a reserva de emergência: deixe o suficiente para um imprevisto.",
+     "nota": "Conteúdo educativo, não é recomendação de investimento. Conta com a Selic de 9/12/2026 (conexão nº 1)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E o licenciamento e o documento do carro?",
+     "texto": "A taxa de licenciamento e as multas vencem até a data da 5ª parcela da sua placa. O documento do carro (CRLV digital) não vem mais pelo correio: depois de pagar tudo, você baixa ou imprime.",
+     "nota": "Fonte: Sefaz-BA e Detran-BA (21/12/2026)."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: boleto e site falso de IPVA, que aparecem todo começo de ano. Entre no ba.gov.br digitando o endereço, ou pague pelo app do seu banco, e confira os dados antes de confirmar. Link que chega por mensagem, não clique.",
+     "nota": "Dica nossa."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "A Sefaz não diz a partir de que dia o pagamento com 15% abre: uma reportagem fala em segunda, 4 de janeiro. O comunicado oficial também não cita o Pix. Se o sistema ainda não mostrar o valor, tente de novo nos próximos dias: o prazo vai até 12/02.",
+     "nota": "Fonte: Sefaz-BA (21/12/2026); Metro1 (15/12/2026)."
+    }
+   ],
+   "perfis": [
+    "carro",
+    "guardar",
+    "familia"
+   ]
+  },
   {
    "id": "licenca-paternidade-2027",
    "rotulo": "Licença-paternidade de 10 dias × Salário-paternidade",
@@ -2810,7 +2888,7 @@
     "sub": "de desconto",
     "h": "IPVA 2027 com desconto para pagamento à vista",
     "p": "Na Bahia, pagando à vista entre <b>04/01 e 12/02/2027</b>, o desconto é de 15%.",
-    "fonte": "Fonte oficial: Sefaz-BA, Portaria 150/2026",
+    "fonte": "Fonte oficial: Sefaz-BA, Portaria 150/2026; início em 4/01 segundo o Metro1 (15/12/2026)",
     "link": "https://www.sefaz.ba.gov.br",
     "foto": {
      "src": "https://images.unsplash.com/photo-1653565217811-85b41bcd1edb?w=1200&h=675&q=70&auto=format&fit=crop",
@@ -2983,7 +3061,7 @@
   }
  ],
  "destaques": {
-  "noticia": "licenca-paternidade-2027",
+  "noticia": "ipva-2027-prazo",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",
