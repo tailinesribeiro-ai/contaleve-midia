@@ -2,17 +2,250 @@
  "semana": "27 de dezembro a 2 de janeiro",
  "economia": 0.15,
  "fita": [
-  "Feira: tabela do IPTU, taxas e iluminação pública corrigidas em <b>4,82%</b> a partir de amanhã, 1º/01",
-  "Pix: empréstimo na hora só com autorização e <b>24h</b> de espera, a partir de julho de 2027",
-  "Mega da Virada: apostas até as <b>22h de hoje</b>; sorteio amanhã, 1º/01, às 11h",
-  "Bancos fechados hoje, 31/12: as agências voltam em <b>4 de janeiro</b>",
-  "Calor: a Bahia pediu <b>26%</b> mais energia em dezembro do que em junho",
-  "Abono 2026: o prazo acabou em 30/12, mas dá para pedir em até <b>5 anos</b>",
+  "IPVA 2027 na Bahia: <b>15% de desconto</b> à vista até 12/02; depois, 8% até a 1ª parcela da placa",
+  "Licença-paternidade: <b>10 dias</b> com o bebê desde 1º/01; autônomo e MEI também recebem",
+  "MEI: limite subiu para <b>R$ 110 mil</b> por ano, com até 2 funcionários",
+  "MEI: dívida antiga do INSS perdoada, com <b>6 guias</b> em dia de janeiro a junho",
+  "Salário mínimo de <b>R$ 1.743</b> vale desde 1º/01",
+  "Feira: IPTU, taxas e iluminação pública corrigidos em <b>4,82%</b> desde 1º/01",
+  "Bancos: as agências voltam na segunda, <b>4 de janeiro</b>",
   "INSS: pagamento de dezembro vai até <b>8 de janeiro</b>",
-  "Bolsa Família de janeiro: de <b>18 a 21/01</b>, em calendário de 4 dias",
-  "IPVA 2027 na Bahia: <b>15% de desconto</b> de 04/01 a 12/02"
+  "Pix: empréstimo na hora só com autorização e <b>24h</b> de espera, a partir de julho de 2027"
  ],
  "conexoes": [
+  {
+   "id": "ipva-2027-prazo",
+   "rotulo": "IPVA com 15% × Perdeu o prazo",
+   "quem": "tailine",
+   "data": "2027-01-02",
+   "num": 43,
+   "pergunta": "Tai, o IPVA chegou. Pago à vista ou parcelo?",
+   "enviar": "O IPVA da Bahia tem 15% de desconto à vista até 12 de fevereiro. Em cada R$ 1.000 de imposto, você paga R$ 850. Veja as datas da sua placa e o que fazer se não der:",
+   "a": {
+    "tag": "IPVA 2027",
+    "big": "15%",
+    "sub": "de desconto à vista, até 12/02",
+    "h": "IPVA à vista tem 15% de desconto até 12 de fevereiro",
+    "p": "Na Bahia, quem paga o IPVA 2027 de uma vez, até <b>12 de fevereiro</b>, tem <b>15% de desconto</b>, qualquer que seja o final da placa. Em cada <b>R$ 1.000</b> de imposto, você paga <b>R$ 850</b>.",
+    "fonte": "Fonte: Sefaz-BA (21/12/2026) e calendário oficial do IPVA 2027",
+    "link": "https://www.sefaz.ba.gov.br/noticias/tabela-do-ipva-para-2027-mantem-super-desconto-de-15-para-quem-antecipar-a-quitacao/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1642789663978-bd9fb6c1dc62?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Homem dirigindo o carro com a mão no volante"
+    },
+    "story_q": "Você vai pagar o IPVA à vista ou parcelado?",
+    "enviar": "IPVA da Bahia com 15% de desconto à vista até 12/02. Veja as datas:"
+   },
+   "b": {
+    "tag": "Sem os 15%",
+    "big": "8%",
+    "sub": "até a 1ª parcela da sua placa",
+    "h": "Não deu até 12/02? Ainda tem 8% ou 5 parcelas",
+    "p": "Depois de 12/02, pagando tudo até a data da 1ª parcela, o desconto cai para <b>8%</b>: placa final 1 até <b>8 de março</b>, final 0 até <b>9 de julho</b>. Ou dá para dividir em <b>5 vezes</b>, sem desconto, se o imposto for de pelo menos R$ 120.",
+    "fonte": "Fonte: Sefaz-BA, calendário do IPVA 2027; Metro1 (15/12/2026)",
+    "link": "https://www.sefaz.ba.gov.br/docs/inspetoria-eletronica/ipva/calendario_ipva_2027.pdf",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1653565217811-85b41bcd1edb?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mão segurando a chave do carro"
+    },
+    "story_q": "Você sabe quando vence a 1ª parcela da sua placa?",
+    "enviar": "Perdeu os 15% do IPVA? Ainda tem 8% até a 1ª parcela da sua placa. Veja a data:"
+   },
+   "cruza": "É o mesmo imposto com três preços. Em cada R$ 1.000: <b>R$ 850</b> até 12/02, <b>R$ 920</b> até a 1ª parcela da sua placa e R$ 1.000 em 5 vezes. E atenção: quem perde a data da 1ª parcela perde também o direito de parcelar.",
+   "dia": "Consulte o valor do seu IPVA no ba.gov.br, pela placa. Se der para juntar até <b>12 de fevereiro</b>, pague à vista. Se não der, marque no celular a data da 1ª parcela da sua placa: é até ela que vale o desconto de 8%.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Como eu sei quanto vou pagar?",
+     "texto": "O valor sai da tabela Fipe, que mostra o preço médio dos carros usados, com os preços de outubro de 2026. Você consulta pela placa no ba.gov.br, onde dá para pagar IPVA, licenciamento e multas de uma vez. Também dá para pagar nos bancos parceiros da Sefaz.",
+     "nota": "Fonte: Sefaz-BA (21/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Vale a pena tirar do dinheiro guardado?",
+     "texto": "Na maioria dos casos, sim. Com a Selic (a taxa básica de juros) em 13,75%, R$ 10 mil na renda fixa rendem uns R$ 1.126 em um ano, já com imposto; parcelando, o dinheiro fica aplicado poucos meses e rende bem menos que os 15% do desconto. Só não zere a reserva de emergência: deixe o suficiente para um imprevisto.",
+     "nota": "Conteúdo educativo, não é recomendação de investimento. Conta com a Selic de 9/12/2026 (conexão nº 1)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E o licenciamento e o documento do carro?",
+     "texto": "A taxa de licenciamento e as multas vencem até a data da 5ª parcela da sua placa. O documento do carro (CRLV digital) não vem mais pelo correio: depois de pagar tudo, você baixa ou imprime.",
+     "nota": "Fonte: Sefaz-BA e Detran-BA (21/12/2026)."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem: boleto e site falso de IPVA, que aparecem todo começo de ano. Entre no ba.gov.br digitando o endereço, ou pague pelo app do seu banco, e confira os dados antes de confirmar. Link que chega por mensagem, não clique.",
+     "nota": "Dica nossa."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "A Sefaz não diz a partir de que dia o pagamento com 15% abre: uma reportagem fala em segunda, 4 de janeiro. O comunicado oficial também não cita o Pix. Se o sistema ainda não mostrar o valor, tente de novo nos próximos dias: o prazo vai até 12/02.",
+     "nota": "Fonte: Sefaz-BA (21/12/2026); Metro1 (15/12/2026)."
+    }
+   ],
+   "perfis": [
+    "carro",
+    "guardar",
+    "familia"
+   ]
+  },
+  {
+   "id": "licenca-paternidade-2027",
+   "rotulo": "Licença-paternidade de 10 dias × Salário-paternidade",
+   "quem": "tailine",
+   "data": "2027-01-01",
+   "num": 41,
+   "pergunta": "Tai, meu filho nasce em fevereiro. Quantos dias eu vou poder ficar em casa com ele?",
+   "enviar": "A licença-paternidade dobrou: desde 1º de janeiro, são 10 dias com o bebê. E autônomo e MEI também passam a receber nesses dias, pelo INSS. Veja quem tem direito e como pedir:",
+   "a": {
+    "tag": "Licença-paternidade",
+    "big": "10 dias",
+    "sub": "com o bebê, desde 1º/01/2027",
+    "h": "A licença-paternidade dobrou: agora são 10 dias",
+    "p": "Desde <b>1º de janeiro de 2027</b>, o pai fica <b>10 dias</b> em casa quando o bebê nasce ou quando adota, no lugar de 5. Sobe para <b>15 dias em 2028</b> e, se o governo cumprir a meta das contas, para 20 em 2029.",
+    "fonte": "Fonte: Lei 15.371/2026, via CNN Brasil (01/01/2027) e Agência Gov (01/01/2027)",
+    "link": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/salario-minimo-aposentadoria-mei-e-investimentos-o-que-muda-a-partir-de-1o-de-janeiro-de-2027/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1766871871727-77c69709c6ba?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Bebê recém-nascido dormindo no colo do pai"
+    },
+    "story_q": "10 dias com o bebê: é pouco ou é muito?",
+    "enviar": "A licença-paternidade dobrou: agora são 10 dias com o bebê. Veja:"
+   },
+   "b": {
+    "tag": "Salário-paternidade",
+    "big": "INSS",
+    "sub": "agora também para autônomo e MEI",
+    "h": "Autônomo e MEI também passam a receber nos dias com o bebê",
+    "p": "Quem tem carteira assinada recebe o salário normal, pago pela empresa. Autônomo, MEI e quem paga o INSS por conta própria pedem o <b>salário-paternidade</b> ao INSS, pelo <b>Meu INSS</b> ou pelo telefone <b>135</b>.",
+    "fonte": "Fonte: INSS (Decreto 13.213/2026), via Agência Gov (23/12/2026, atualizada em 01/01/2027)",
+    "link": "https://agenciagov.ebc.com.br/noticias/202612/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1685633224499-dd3759500e8f?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Homem carregando o bebê junto ao peito num canguru de pano"
+    },
+    "story_q": "Você conhece um pai autônomo que precisa saber disso?",
+    "enviar": "Pai autônomo ou MEI também passa a receber nos dias com o bebê, pelo INSS. Veja como pedir:"
+   },
+   "cruza": "É a mesma lei por dois caminhos: mais dias em casa e dinheiro garantido nesses dias. Antes, quem trabalhava por conta própria parava e ficava sem renda. Agora, quem paga o INSS recebe.",
+   "dia": "Se tem carteira assinada, avise a empresa com 30 dias de antecedência, quando der. Se é MEI ou autônomo, confira no Meu INSS se as contribuições estão em dia. Nos dois casos, guarde a certidão de nascimento: é ela que comprova o direito.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Quem tem direito?",
+     "texto": "Carteira assinada, doméstico, autônomo, MEI, trabalhador rural e quem paga o INSS por conta própria. Vale também para adoção e guarda para adoção. Não precisa de um número mínimo de contribuições, mas precisa estar coberto pelo INSS.",
+     "nota": "Fonte: INSS, via Agência Gov (23/12/2026, atualizada em 01/01/2027)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Quanto eu recebo nesses dias?",
+     "texto": "Com carteira assinada, o salário normal, pago pela empresa. Autônomo, MEI e quem paga por conta própria recebem um valor calculado pelas contribuições, pago pelo INSS. Trabalhador rural recebe um salário mínimo, proporcional aos dias.",
+     "nota": "Fonte: INSS, via Agência Gov (23/12/2026, atualizada em 01/01/2027)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "E se eu for demitido depois?",
+     "texto": "A lei proíbe demissão sem justa causa do começo da licença até <b>um mês depois do fim</b>. Se a mãe ou o bebê ficarem internados por complicação do parto, a licença estica pelo tempo da internação.",
+     "nota": "Fonte: Lei 15.371/2026, via CNN Brasil (01/01/2027) e Diário do Nordeste (29/12/2026)."
+    },
+    {
+     "tipo": "oportunidade",
+     "pergunta": "E tem alguma oportunidade nisso?",
+     "texto": "Tem: se a empresa participa do programa Empresa Cidadã, a licença pode chegar a <b>25 dias</b> já em 2027. Pergunte no RH se a sua faz parte.",
+     "nota": "Fonte: CNN Brasil (01/01/2027) e Migalhas (29/12/2026)."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "Quem teve bebê nos últimos dias de dezembro: as reportagens não dizem se fica com 5 ou com 10 dias. Nem qual é o prazo para pedir ao INSS depois do nascimento. Antes de contar com os dias a mais, pergunte no RH ou no 135.",
+     "nota": "Fonte: Agência Gov e CNN Brasil (01/01/2027), que não tratam desses casos."
+    }
+   ],
+   "perfis": [
+    "familia",
+    "salario",
+    "negocio"
+   ]
+  },
+  {
+   "id": "mei-2027",
+   "rotulo": "MEI de R$ 110 mil × Dívida do INSS perdoada",
+   "quem": "tailine",
+   "data": "2027-01-01",
+   "num": 42,
+   "pergunta": "Tai, sou MEI e tenho guia atrasada. O que muda pra mim em 2027?",
+   "enviar": "MEI pode faturar até R$ 110 mil e ter 2 funcionários desde 1º/01. E a dívida antiga da parte do INSS vai ser perdoada, mas com uma condição. Veja qual:",
+   "a": {
+    "tag": "MEI",
+    "big": "R$ 110 mil",
+    "sub": "por ano: o novo limite do MEI em 2027",
+    "h": "O MEI pode faturar até R$ 110 mil e ter dois funcionários",
+    "p": "Desde <b>1º de janeiro</b>, o limite por ano subiu de R$ 81 mil para <b>R$ 110 mil</b>, uns R$ 9.166 por mês. E o MEI pode contratar <b>até 2 funcionários</b>, que ganhem um salário mínimo ou o piso da categoria.",
+    "fonte": "Fonte: Lei Complementar 238/2026 e Resolução CGSN 198/2026, via Agência Sebrae (29/12/2026)",
+    "link": "https://agenciasebrae.com.br/economia-e-politica/mei-confira-o-que-muda-em-2027-e-conheca-os-principais-prazos/",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1687422808311-a776f467a468?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Mulher sentada atrás do balcão da sua pequena loja"
+    },
+    "story_q": "Se você é MEI: vai contratar alguém em 2027? Sim ou não?",
+    "enviar": "O limite do MEI subiu para R$ 110 mil por ano, com até 2 funcionários. Veja:"
+   },
+   "b": {
+    "tag": "Dívida do MEI",
+    "big": "6 guias",
+    "sub": "em dia, de janeiro a junho, para manter o perdão",
+    "h": "A dívida da parte do INSS do MEI vai ser perdoada, sem pedir",
+    "p": "O perdão vale para a parte do INSS da guia do MEI vencida até <b>13 de outubro de 2026</b>, com juros e multa, e é automático e de graça. Mas só continua valendo se você pagar em dia as guias de <b>janeiro a junho de 2027</b>, que vencem de 20/02 a 20/07.",
+    "fonte": "Fonte: PGFN, via Agência Gov (22/12/2026); Lei Complementar 238/2026",
+    "link": "https://agenciagov.ebc.com.br/noticias/202612/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico",
+    "foto": {
+     "src": "https://images.unsplash.com/photo-1762319021727-c73a939c4f3b?w=1200&h=675&q=70&auto=format&fit=crop",
+     "alt": "Calculadora e óculos sobre envelopes e papéis coloridos de contas"
+    },
+    "story_q": "Você conhece um MEI com guia atrasada?",
+    "enviar": "Dívida antiga da parte do INSS do MEI vai ser perdoada, mas com uma condição. Veja qual:"
+   },
+   "cruza": "As duas mudanças são um recomeço para quem é MEI: mais espaço para crescer e a dívida antiga do INSS zerada. Mas o perdão tem condição: seis guias seguidas em dia, de pouco menos de R$ 100 cada para o MEI comum.",
+   "dia": "Anote na agenda: a guia vence todo dia 20. A de dezembro vence em <b>20 de janeiro</b>, ainda com o valor antigo; a primeira que conta para o perdão vence em <b>20 de fevereiro</b>. Depois de <b>10 de janeiro</b>, confira se a dívida sumiu no Regularize ou no Portal de Serviços da Receita.",
+   "extras": [
+    {
+     "tipo": "duvida",
+     "pergunta": "Passei de R$ 81 mil em 2026. E agora?",
+     "texto": "Se faturou até R$ 97,2 mil, a Receita coloca você de volta no MEI sozinha, desde 1º de janeiro. Entre R$ 97,2 mil e R$ 110 mil, peça a volta no Portal do Simples Nacional de <b>4 a 29 de janeiro</b>. Nos dois casos, o que passou do limite em 2026 ainda precisa ser acertado.",
+     "nota": "Fonte: Receita Federal, Portal do Simples Nacional (18/12/2026); Resolução CGSN 198/2026, via Contábeis (27/11/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Preciso pedir o perdão?",
+     "texto": "Na maioria dos casos, não: a baixa é automática e de graça, inclusive de dívida parcelada. Quem discute a dívida na Justiça precisa desistir da ação. O que você já pagou não volta.",
+     "nota": "Fonte: PGFN, via Agência Gov (22/12/2026)."
+    },
+    {
+     "tipo": "duvida",
+     "pergunta": "Abri o MEI agora. Qual é o meu limite?",
+     "texto": "É proporcional: <b>R$ 9.166,67</b> por mês de funcionamento em 2027, e o mês da abertura conta como mês inteiro. Quem abre em julho, por exemplo, pode faturar até uns R$ 55 mil no ano.",
+     "nota": "Fonte: Resolução CGSN 198/2026, via Contábeis (27/11/2026). A conta de julho é da Conta Leve."
+    },
+    {
+     "tipo": "perigo",
+     "pergunta": "Tem algum perigo escondido aqui?",
+     "texto": "Tem dois. O perdão é só da parte do INSS: o imposto do estado (ICMS) e o da prefeitura (ISS) continuam devidos. E desconfie de quem cobrar para \"conseguir o perdão\" por mensagem: ele é automático e de graça.",
+     "nota": "Fonte: Agência Sebrae (29/12/2026); o alerta de golpe é dica nossa."
+    },
+    {
+     "tipo": "aberto",
+     "pergunta": "O que ainda não está claro?",
+     "texto": "A própria lei diz que o limite maior depende de a perda de imposto estar prevista no Orçamento de 2027 a 2029. Os R$ 140 mil já estão na lei para 2028, com a mesma condição. Por enquanto, a Receita já aplica os R$ 110 mil.",
+     "nota": "Fonte: Lei Complementar 238/2026, art. 3º; Agência Sebrae (29/12/2026); Receita Federal (18/12/2026)."
+    }
+   ],
+   "perfis": [
+    "negocio",
+    "dividas"
+   ]
+  },
   {
    "id": "credito-no-pix",
    "rotulo": "Empréstimo no Pix × Pix na conta-salário",
@@ -52,7 +285,7 @@
     "enviar": "A conta-salário vai poder ter Pix Automático a partir de julho de 2027, mas só com a sua autorização. Veja:"
    },
    "cruza": "As duas regras têm a mesma ideia: no Pix, crédito e pagamento automático só com o seu sim antes. O crédito na hora parece socorro, mas é empréstimo, com juros e parcela.",
-   "dia": "Hoje, na virada, se faltar saldo para um Pix, não aceite o crédito no impulso. Imagina pegar R$ 300 para fechar a ceia: a parcela pode cair em fevereiro, junto com IPVA e material escolar. Antes de aceitar, olhe o <b>custo total em reais</b>, não só a parcela.",
+   "dia": "Neste começo de ano, se faltar saldo para um Pix, não aceite o crédito no impulso. Imagina pegar R$ 300 para fechar as compras do mês: a parcela pode cair em fevereiro, junto com IPVA e material escolar. Antes de aceitar, olhe o <b>custo total em reais</b>, não só a parcela.",
    "extras": [
     {
      "tipo": "duvida",
@@ -603,11 +836,11 @@
   },
   {
    "id": "imposto-novo-marco",
-   "rotulo": "Imposto novo adiado × Preço na virada",
+   "rotulo": "Imposto novo adiado × Preço em janeiro",
    "quem": "tailine",
    "data": "2026-12-28",
    "num": 30,
-   "pergunta": "Tai, o imposto novo não começava agora em janeiro? Os preços vão mudar na virada?",
+   "pergunta": "Tai, o imposto novo não começava agora em janeiro? Os preços mudam agora?",
    "enviar": "O imposto novo da reforma não começa mais em 1º de janeiro: a cobrança ficou para 1º de março de 2027. Em janeiro e fevereiro, PIS e Cofins seguem como sempre. Entenda o que muda e o que não muda:",
    "a": {
     "tag": "Reforma tributária",
@@ -640,7 +873,7 @@
     "enviar": "CBS de 10,5% não quer dizer preço 10,5% mais caro: ela troca impostos antigos. Entenda:"
    },
    "cruza": "A data mudou, a lógica não. Em março, a CBS entra no lugar do PIS e da Cofins, e o preço final depende de cada loja. Por isso, a virada do ano não é motivo para subir preço \"por causa do imposto novo\".",
-   "dia": "Na virada, guarde a nota fiscal de três coisas que você paga todo mês: mercado, farmácia e um serviço, como salão ou academia. Em março, compare. Se alguém subir o preço em janeiro dizendo que é o imposto novo, pergunte qual: ele só começa em março.",
+   "dia": "Neste começo de ano, guarde a nota fiscal de três coisas que você paga todo mês: mercado, farmácia e um serviço, como salão ou academia. Em março, compare. Se alguém subir o preço em janeiro dizendo que é o imposto novo, pergunte qual: ele só começa em março.",
    "extras": [
     {
      "tipo": "duvida",
@@ -668,7 +901,7 @@
     },
     {
      "tipo": "duvida",
-     "pergunta": "Tenho um pequeno negócio. O que muda na virada?",
+     "pergunta": "Tenho um pequeno negócio. O que muda em janeiro?",
      "texto": "Até 28/02, o imposto novo aparece na nota só como teste, sem cobrança. Quem é do Simples Nacional e não escolheu pagar CBS e IBS por fora não precisa destacar até lá. Converse com o seu contador sobre as notas de março.",
      "nota": "Fonte: Receita Federal e CGIBS (comunicado de dez/2026); Ato Conjunto RFB/CGIBS nº 27/2026, via Jornal Contábil (24/12/2026)."
     },
@@ -836,22 +1069,22 @@
    "quem": "tailine",
    "data": "2026-12-27",
    "num": 29,
-   "pergunta": "Tai, a família tá fazendo um bolão da Mega da Virada pelo WhatsApp. Como eu sei que é de verdade?",
-   "enviar": "Mega da Virada com prêmio estimado em mais de R$ 1 bilhão: o sorteio é em 1º de janeiro, às 11h. As apostas vão até as 22h do dia 31. Antes de pagar o bolão da família, vê como saber se ele é de verdade:",
+   "pergunta": "Tai, a família fez um bolão da Mega da Virada pelo WhatsApp. Como eu sei se era de verdade?",
+   "enviar": "Mega da Virada: apostas encerradas, sorteio de 1º de janeiro às 11h. Antes de comemorar o bolão da família, vê como saber se ele era de verdade:",
    "a": {
     "tag": "Mega da Virada",
     "big": "R$ 1 bi",
-    "sub": "prêmio estimado; sorteio em 1º/01, às 11h",
-    "h": "Mega da Virada: aposta até as 22h do dia 31, sorteio no dia 1º",
-    "p": "A aposta simples custa <b>R$ 6</b> e vale até as <b>22h de quinta, 31/12</b>, na lotérica ou nos canais da Caixa. Neste ano, o sorteio ficou para <b>1º de janeiro, às 11h</b>.",
+    "sub": "prêmio estimado; sorteio de 1º/01, às 11h",
+    "h": "Mega da Virada: apostas encerradas e sorteio em 1º/01, às 11h",
+    "p": "A aposta simples custava <b>R$ 6</b> e valia até as <b>22h de quinta, 31/12</b>. Neste ano, o sorteio ficou para <b>1º de janeiro, às 11h</b>: confira o resultado só nos canais da Caixa.",
     "fonte": "Fonte: Caixa, via InfoMoney e Diário do Pará (21/12/2026)",
     "link": "https://infomoney.com.br/consumo/mega-da-virada-2026-12-perguntas-e-respostas-sobre-o-premio",
     "foto": {
      "src": "https://images.unsplash.com/photo-1518688248740-7c31f1a945c4?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Bolas numeradas girando dentro do globo de sorteio"
     },
-    "story_q": "Você vai jogar na Mega da Virada? Sim ou não?",
-    "enviar": "Mega da Virada: apostas até as 22h do dia 31 e sorteio em 1º de janeiro, às 11h. Veja:"
+    "story_q": "Você jogou na Mega da Virada? Sim ou não?",
+    "enviar": "Mega da Virada: sorteio de 1º de janeiro, às 11h. Veja:"
    },
    "b": {
     "tag": "Golpe",
@@ -869,7 +1102,7 @@
     "enviar": "Bolão da Mega da Virada pelo WhatsApp? A Caixa alerta para cotas falsas. Veja como conferir:"
    },
    "cruza": "Prêmio de R$ 1 bilhão deixa todo mundo com vontade de entrar num bolão, e é aí que o golpista aparece. O bolão de verdade sempre tem comprovante oficial, com código. Sem comprovante, a cota não existe.",
-   "dia": "No bolão da família, combine quem faz o jogo e peça a foto do comprovante de cada aposta antes das 22h do dia 31. Pague só na lotérica, no app ou no portal da Caixa, nunca por link que chegou no grupo. Depois do sorteio, guarde o original: o prazo para retirar o prêmio é de 90 dias.",
+   "dia": "No bolão da família, peça a foto do comprovante oficial de cada aposta, com código. Sem comprovante, a cota não existe. Depois do sorteio, guarde o original: o prazo para retirar o prêmio é de 90 dias.",
    "extras": [
     {
      "tipo": "duvida",
@@ -879,8 +1112,8 @@
     },
     {
      "tipo": "duvida",
-     "pergunta": "Até quando dá para entrar num bolão oficial?",
-     "texto": "As apostas simples vão até as <b>22h de 31/12</b>. As cotas de bolão oficial ainda podem ser compradas no portal ou no app Loterias Caixa até as <b>9h de 1º/01</b>. A lotérica que monta o bolão pode cobrar uma tarifa de até 35% sobre a cota.",
+     "pergunta": "Até quando dava para entrar num bolão oficial?",
+     "texto": "As apostas simples iam até as <b>22h de 31/12</b>, e as cotas de bolão oficial no portal ou no app Loterias Caixa, até as <b>9h de 1º/01</b>. A lotérica que monta o bolão pode cobrar uma tarifa de até 35% sobre a cota.",
      "nota": "Fonte: Caixa, via InfoMoney (21/12/2026)."
     },
     {
@@ -1328,7 +1561,7 @@
     "enviar": "Dá pra ver de graça todas as chaves Pix que estão no seu CPF. Veja como:"
    },
    "cruza": "Os dados expostos não mexem no dinheiro, mas ajudam o golpista a parecer o seu banco: ele pode ligar sabendo seu nome, seu CPF e sua agência. O relatório do Banco Central é o jeito de conferir se alguém criou chave no seu nome.",
-   "dia": "Nestes dias de festa: se ligarem ou mandarem mensagem falando desse vazamento, desligue. O aviso verdadeiro vem só pelo app ou internet banking. Ainda nesta semana, antes do Ano-Novo, tire o relatório de chaves no Meu BC e confira se você reconhece todas.",
+   "dia": "Se ligarem ou mandarem mensagem falando desse vazamento, desligue. O aviso verdadeiro vem só pelo app ou internet banking. Neste começo de ano, tire o relatório de chaves no Meu BC e confira se você reconhece todas.",
    "extras": [
     {
      "tipo": "duvida",
@@ -1407,7 +1640,7 @@
     "enviar": "O chuveiro na posição verão gasta até 30% menos. Faz a conta da sua casa:"
    },
    "cruza": "Com a bandeira verde, cada kWh custa o preço normal, sem adicional. Em janeiro, com calor e criança de férias em casa, o consumo sobe, e é aí que a conta cresce. O chuveiro tem um ajuste de um toque que já ajuda.",
-   "dia": "Hoje: vire a chave do chuveiro para verão. Se tem ar-condicionado, deixe entre 23 e 24 °C e limpe o filtro antes da virada do ano. E lembre: a conta que chega em janeiro ainda traz boa parte do consumo das festas de dezembro.",
+   "dia": "Vire a chave do chuveiro para verão. Se tem ar-condicionado, deixe entre 23 e 24 °C e mantenha o filtro limpo. E lembre: a conta que chega em janeiro ainda traz boa parte do consumo das festas de dezembro.",
    "extras": [
     {
      "tipo": "duvida",
@@ -1460,7 +1693,7 @@
      "src": "https://images.unsplash.com/photo-1601598851547-4302969d0614?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Carrinho de compras no corredor de um supermercado"
     },
-    "story_q": "No seu mercado, o que mais subiu este ano?",
+    "story_q": "No seu mercado, o que mais subiu em 2026?",
     "enviar": "A prévia da inflação de 2026 deu 5,08%, acima do teto. Veja o que isso faz com o seu dinheiro:"
    },
    "b": {
@@ -1479,7 +1712,7 @@
     "enviar": "Inflação de 5% e poupança rendendo uns 8%: dinheiro parado na conta perde valor. Entenda:"
    },
    "cruza": "Inflação é o preço das coisas subindo. Com 5% em um ano, os mesmos R$ 100 compram uns R$ 95 de mercadoria. Mas o mesmo juro alto que deixa o crédito caro faz o dinheiro guardado render mais que a inflação.",
-   "dia": "Tem dinheiro da reserva parado na conta corrente? Antes de janeiro chegar com IPVA e material escolar, leve para uma aplicação com resgate no mesmo dia que renda pelo menos 100% do CDI, a taxa de referência da renda fixa. Se tiver dívida no cartão ou no cheque especial, quite primeiro: eles cobram muito mais do que qualquer aplicação paga.",
+   "dia": "Tem dinheiro da reserva parado na conta corrente? Com janeiro trazendo IPVA e material escolar, leve para uma aplicação com resgate no mesmo dia que renda pelo menos 100% do CDI, a taxa de referência da renda fixa. Se tiver dívida no cartão ou no cheque especial, quite primeiro: eles cobram muito mais do que qualquer aplicação paga.",
    "extras": [
     {
      "tipo": "duvida",
@@ -1496,7 +1729,7 @@
     {
      "tipo": "oportunidade",
      "pergunta": "E tem alguma oportunidade nisso?",
-     "texto": "Tinha um prazo: LCI e LCA emitidas e pagas até <b>31 de dezembro</b> seguem sem imposto de renda até o vencimento (conexão nº 6). Como hoje não tem expediente bancário, o último dia útil para aplicar foi quarta, 30/12. Se aplicou nesta semana, confira no app a data de emissão.",
+     "texto": "Tinha um prazo: LCI e LCA emitidas e pagas até <b>31 de dezembro</b> seguem sem imposto de renda até o vencimento (conexão nº 6). Como 31/12 não teve expediente bancário, o último dia útil para aplicar foi quarta, 30/12. Se aplicou no fim do ano, confira no app a data de emissão.",
      "nota": "Conteúdo educativo, não é recomendação de investimento. Fonte: Lei 15.588/2026; Febraban."
     },
     {
@@ -1508,7 +1741,7 @@
     {
      "tipo": "aberto",
      "pergunta": "E quando os juros vão cair?",
-     "texto": "Ninguém sabe a data. Na pesquisa do Banco Central com o mercado, a previsão é a Selic em <b>12,75% no fim de 2027</b>, só um ponto abaixo de hoje, com inflação de 5,38% no ano que vem. É previsão, não promessa.",
+     "texto": "Ninguém sabe a data. Na pesquisa do Banco Central com o mercado, a previsão é a Selic em <b>12,75% no fim de 2027</b>, só um ponto abaixo de hoje, com inflação de 5,38% em 2027. É previsão, não promessa.",
      "nota": "Fonte: Boletim Focus do Banco Central (21/12/2026), via Central do Varejo."
     }
    ],
@@ -1603,14 +1836,14 @@
    "quem": "tailine",
    "data": "2026-12-22",
    "num": 19,
-   "pergunta": "Tai, preciso resolver uma coisa no banco antes do Ano Novo. Até quando dá?",
-   "enviar": "Hoje, 31, a agência está fechada e só volta em 4 de janeiro. Conta de luz que vence no feriado dá pra pagar depois sem multa, mas imposto não. Olha o calendário:",
+   "pergunta": "Tai, o banco fechou no fim do ano. Quando volta e como fica a conta que venceu no feriado?",
+   "enviar": "As agências ficaram fechadas em 31/12 e 1º/01 e voltam na segunda, 4 de janeiro. Conta de luz que venceu no feriado dá pra pagar depois sem multa, mas imposto não. Olha o calendário:",
    "a": {
     "tag": "Bancos no fim de ano",
     "big": "4/01",
     "sub": "quando as agências voltam",
-    "h": "Agência abriu só duas horinhas na véspera de Natal e está fechada hoje, 31",
-    "p": "Na quinta, 24/12, as agências abriram só das <b>9h às 11h</b>. O último dia normal foi <b>quarta, 30/12</b>: hoje, 31, não tem atendimento, e tudo volta na segunda, <b>4 de janeiro</b>.",
+    "h": "Agência abriu só duas horinhas na véspera de Natal e volta na segunda, 4/01",
+    "p": "Na quinta, 24/12, as agências abriram só das <b>9h às 11h</b>. O último dia normal de 2026 foi <b>quarta, 30/12</b>: em 31/12 e 1º/01 não teve atendimento, e tudo volta na segunda, <b>4 de janeiro</b>.",
     "fonte": "Fonte: Febraban (11/12/2026)",
     "link": "https://portal.febraban.org.br/noticia/4540/pt-br/",
     "foto": {
@@ -1618,7 +1851,7 @@
      "alt": "Mão digitando no teclado de um caixa eletrônico"
     },
     "story_q": "Você deixou alguma coisa do banco para janeiro?",
-    "enviar": "Hoje, 31, a agência está fechada e só volta em 4 de janeiro. Veja o calendário:"
+    "enviar": "As agências voltam na segunda, 4 de janeiro. Veja o calendário:"
    },
    "b": {
     "tag": "Contas de fim de ano",
@@ -1632,15 +1865,15 @@
      "src": "https://images.unsplash.com/photo-1595079676339-1534801ad6cf?w=1200&h=675&q=70&auto=format&fit=crop",
      "alt": "Celular mostrando um código para pagar uma conta"
     },
-    "story_q": "Tem alguma conta vencendo no feriado?",
+    "story_q": "Teve alguma conta vencendo no feriado?",
     "enviar": "Conta de luz que vence no feriado pode ser paga depois, sem multa. Imposto, não. Entenda:"
    },
    "cruza": "Agência fechada não muda só o dia de ir ao banco: muda o dia de pagar. A conta de casa pode esperar o dia útil seguinte, mas o imposto não espera. E o Pix e o app do banco seguem funcionando todos os dias.",
-   "dia": "Agência só na segunda, 4/01. Conta de luz, água ou telefone que vence hoje, 31/12, ou em 1º/01 pode ser paga no dia útil seguinte sem multa. Imposto não: o prazo era até ontem, 30/12; se ficou para trás, confira no site do órgão como pagar.",
+   "dia": "Agência só na segunda, 4/01. Conta de luz, água ou telefone que venceu em 31/12 ou em 1º/01 pode ser paga no dia útil seguinte, segunda, sem multa. Imposto não: o prazo era até 30/12; se ficou para trás, confira no site do órgão como pagar.",
    "extras": [
     {
      "tipo": "duvida",
-     "pergunta": "Minha conta de luz vence no dia 31. E agora?",
+     "pergunta": "Minha conta de luz venceu no dia 31 ou no dia 1º. E agora?",
      "texto": "Pode pagar na segunda, <b>4 de janeiro</b>, sem juros nem multa. Vale para contas de consumo, como luz, água e telefone, que vencem em dia sem expediente bancário.",
      "nota": "Fonte: Febraban, via O Tempo (12/12/2026)."
     },
@@ -1653,13 +1886,13 @@
     {
      "tipo": "duvida",
      "pergunta": "TED e transferência funcionam?",
-     "texto": "Nos dias 25/12, 31/12 e 1º/01 não tem compensação bancária, então a <b>TED não cai</b>. O Pix cai na hora, todos os dias, e o app do banco funciona normalmente.",
+     "texto": "Nos dias 25/12, 31/12 e 1º/01 não teve compensação bancária, então a <b>TED não caiu</b>. O Pix cai na hora, todos os dias, e o app do banco funciona normalmente.",
      "nota": "Fonte: Febraban (11/12/2026)."
     },
     {
      "tipo": "duvida",
-     "pergunta": "O limite do Pix à noite já vale no Réveillon?",
-     "texto": "Ainda não. O limite de R$ 7 mil para o que você recebe à noite, no fim de semana e no feriado só começa em <b>1º de março de 2027</b>. Neste fim de ano, valem os limites que já estão no seu app.",
+     "pergunta": "O limite do Pix à noite já vale?",
+     "texto": "Ainda não. O limite de R$ 7 mil para o que você recebe à noite, no fim de semana e no feriado só começa em <b>1º de março de 2027</b>. Até lá, valem os limites que já estão no seu app.",
      "nota": "Fonte: Banco Central (Resolução BCB 639), via Times Brasil. Veja a conexão nº 12."
     },
     {
@@ -1761,12 +1994,12 @@
    "quem": "tailine",
    "data": "2026-12-21",
    "num": 17,
-   "pergunta": "Tai, ainda vou fazer compras para o Ano-Novo. Como eu não caio em golpe?",
-   "enviar": "A Febraban listou os 5 golpes que mais aparecem no Natal. Tem um que chega como presente e cobra taxa na maquininha. Olha antes de cair num deles nas compras de fim de ano:",
+   "pergunta": "Tai, como eu não caio em golpe nas compras do começo do ano?",
+   "enviar": "A Febraban listou os 5 golpes que mais apareceram no Natal. Tem um que chega como presente e cobra taxa na maquininha. Olha antes de cair num deles:",
    "a": {
     "tag": "Golpes de Natal",
     "big": "5",
-    "sub": "golpes mais comuns nesta época",
+    "sub": "golpes mais comuns no fim de ano",
     "h": "Febraban lista os golpes que mais aparecem no Natal",
     "p": "Os mais comuns são a <b>loja falsa</b> com preço bom demais, o link falso por mensagem, a troca de cartão e a maquininha com visor quebrado. E tem o <b>falso presente</b>, que chega na sua porta cobrando uma \"taxa de entrega\" no cartão.",
     "fonte": "Fonte: Febraban, via Viva (17/12/2026)",
@@ -1793,7 +2026,7 @@
     "story_q": "Você confere o Pix no app ou só no comprovante?",
     "enviar": "Comprovante de Pix com link? A partir de março, nem pode mais. Entenda:"
    },
-   "cruza": "As duas notícias falam do mesmo truque: golpe que se disfarça de coisa normal. Um link no comprovante, uma taxa no presente, uma promoção boa demais. O Banco Central está fechando uma porta, mas nestas festas a atenção ainda é nossa.",
+   "cruza": "As duas notícias falam do mesmo truque: golpe que se disfarça de coisa normal. Um link no comprovante, uma taxa no presente, uma promoção boa demais. O Banco Central está fechando uma porta, mas até março a atenção ainda é nossa.",
    "dia": "Antes de mandar o Pix, confira o nome de quem vai receber. Na maquininha, olhe o valor na tela e não solte o cartão. Chegou um presente que você não pediu, cobrando taxa? Não pague.",
    "extras": [
     {
@@ -1834,13 +2067,13 @@
    "data": "2026-12-21",
    "num": 16,
    "pergunta": "Wesley, posso deixar o pisca-pisca ligado a noite toda?",
-   "enviar": "Pisca-pisca ligado a noite toda gasta mais que o dobro. E bandeira verde não garante conta menor. Olha a conta antes da virada:",
+   "enviar": "Pisca-pisca ligado a noite toda gasta mais que o dobro. E bandeira verde não garante conta menor. Olha a conta:",
    "cta": true,
    "a": {
     "tag": "Bandeira de dezembro",
     "big": "Verde",
     "sub": "sem cobrança extra por kWh",
-    "h": "Dezembro segue na bandeira verde",
+    "h": "Dezembro ficou na bandeira verde",
     "p": "A Aneel manteve a <b>bandeira verde</b> em dezembro, então não tem cobrança extra por kWh. Mas ela só tira o adicional: quem decide o tamanho da conta é <b>quanto a casa gasta</b>.",
     "fonte": "Fonte: Aneel, via Agência Gov (27/11/2026)",
     "link": "https://agenciagov.ebc.com.br/noticias/202611/dezembro-tera-bandeira-tarifaria-verde",
@@ -1867,7 +2100,7 @@
     "enviar": "Pisca-pisca ligado a noite toda gasta mais que o dobro. Olha a conta:"
    },
    "cruza": "Com a bandeira verde, cada kWh custa o preço normal, sem adicional. Então o que mexe na conta de dezembro é o que fica ligado. E o pisca-pisca é um dos poucos gastos que dá pra cortar sem perder a festa.",
-   "dia": "Ligue as luzes quando a família chegar e desligue na hora de dormir, ou use um timer de tomada. Na virada do ano, a noite especial, vale deixar aceso até a festa acabar. E confira se o enfeite tem selo do Inmetro.",
+   "dia": "Ligue as luzes quando a família chegar e desligue na hora de dormir, ou use um timer de tomada. Ainda com enfeite aceso até o Dia de Reis? A mesma conta vale. E confira se o enfeite tem selo do Inmetro.",
    "extras": [
     {
      "tipo": "duvida",
@@ -1945,7 +2178,7 @@
     "enviar": "Presente que não serviu: a loja é obrigada a trocar? Depende. Olha antes de ir:"
    },
    "cruza": "Natal é dia de abrir presente junto, e janeiro é mês de troca. Justo nessa época, o Procon da cidade segura as audiências até 20 de janeiro. Quanto mais a gente souber dos nossos direitos, menos vai precisar dele.",
-   "dia": "Ainda vai dar presente na virada? Peça a nota e o prazo de troca por escrito, e mande o cupom junto. Ganhou e não serviu? Guarde a embalagem e a nota, e procure a loja dentro do prazo que ela prometeu.",
+   "dia": "Ganhou e não serviu? Guarde a embalagem e a nota, e procure a loja dentro do prazo que ela prometeu. Se for dar presente no começo do ano, peça a nota e o prazo de troca por escrito.",
    "extras": [
     {
      "tipo": "duvida",
@@ -2263,7 +2496,7 @@
     {
      "tipo": "aberto",
      "pergunta": "Até quando vale a negociação?",
-     "texto": "A Coelba não divulgou uma data final. A ideia das distribuidoras é quitar antes da virada do ano, mas o prazo não está escrito. Se você tem conta antiga, não deixe pra janeiro.",
+     "texto": "A Coelba não divulgou uma data final. A ideia das distribuidoras era quitar antes da virada do ano, mas o prazo não está escrito. Se você tem conta antiga, consulte o quanto antes.",
      "nota": "Fonte: Correio e Bnews, 28/11/2026."
     },
     {
@@ -2427,14 +2660,14 @@
    "rotulo": "Ceia × IPTU",
    "quem": "tailine",
    "data": "2026-12-18",
-   "pergunta": "Tai, dá pra fazer a ceia do Ano-Novo com a família toda sem começar janeiro apertado?",
-   "enviar": "A ceia de Ano-Novo tá mais cara, mas tem troca que salva e deixa a mesa cheia. Olha isso:",
+   "pergunta": "Tai, a ceia de fim de ano pesou. Como eu começo janeiro sem aperto?",
+   "enviar": "A ceia de fim de ano ficou mais cara em 2026, mas tinha troca que salvava e deixava a mesa cheia. Olha as dicas e o que vem em janeiro:",
    "a": {
     "tag": "Ceia de fim de ano",
     "big": "R$ 591",
     "sub": "ceia para 8 pessoas",
     "h": "A ceia ficou mais cara, mas a mesa cheia continua possível",
-    "p": "Reunir 8 pessoas na ceia sai, em média, R$ 591 este ano, 3,3% a mais. O bacalhau foi o que mais subiu (19,4%). Pernil e frango seguem bem mais em conta.",
+    "p": "Reunir 8 pessoas na ceia sai, em média, R$ 591 em 2026, 3,3% a mais. O bacalhau foi o que mais subiu (19,4%). Pernil e frango seguem bem mais em conta.",
     "fonte": "Fonte: InfoPrice, via Viva",
     "link": "https://viva.com.br/dinheiro/cesta-de-natal-esta-33-mais-cara-em-2026-bacalhau-lidera-alta.html",
     "foto": {
@@ -2457,7 +2690,7 @@
     },
     "story_q": "Já pagou o seu IPTU?"
    },
-   "cruza": "Natal é pra estar junto, não pra começar janeiro apertado. E dezembro junta tudo na mesma semana: a ceia, o fim do desconto do IPTU (29/12) e, logo depois, o IPVA.",
+   "cruza": "Festa é pra estar junto, não pra começar janeiro apertado. E o fim de ano juntou tudo: a ceia, o fim do desconto do IPTU (29/12) e, logo depois, o IPVA.",
    "dia": "O que deixa a noite especial é quem está na mesa, não o prato mais caro. Um pernil ou um frango bem feito, cada um levando um prato, e a ceia fica farta e leve no bolso. Se o 13º deixou uma folga, guarde uma parte para o IPVA de janeiro, que tem 15% de desconto de 04/01 a 12/02.",
    "extras": [
     {
@@ -2589,8 +2822,8 @@
    "id": "natal-credito",
    "rotulo": "Natal × Crédito",
    "quem": "tailine",
-   "pergunta": "Tai, vale a pena parcelar os presentes?",
-   "enviar": "Quase metade das pessoas planejava parcelar o Natal, logo quando o atraso nas dívidas bateu recorde. Vê isso antes da fatura de janeiro chegar:",
+   "pergunta": "Tai, parcelei os presentes. Como eu organizo a fatura de janeiro?",
+   "enviar": "Quase metade das pessoas planejava parcelar o Natal, logo quando o atraso nas dívidas bateu recorde. Se você parcelou, vê isso antes da fatura de janeiro chegar:",
    "a": {
     "tag": "Natal",
     "big": "43%",
@@ -2618,12 +2851,12 @@
     }
    },
    "cruza": "Quase metade planejava dividir o Natal em parcelas justo quando o atraso nas dívidas está no maior nível da história e o crédito está caro. A parcela de dezembro chega junto com IPVA, material escolar e as contas de janeiro.",
-   "dia": "Antes de parcelar, some as parcelas que você já tem e veja quanto sobra em janeiro. Se der, prefira Pix ou à vista e escolha os presentes por faixa de valor. Parcelar sem juros pode ajudar, desde que caiba no mês seguinte.",
+   "dia": "Some as parcelas do Natal com as que você já tinha e veja quanto sobra em janeiro, antes do IPVA e do material escolar. Se não couber, fale com o banco antes de atrasar. Daqui pra frente, prefira Pix ou à vista e parcele só o que cabe no mês seguinte.",
    "extras": [
     {
      "tipo": "perigo",
      "pergunta": "Tem algum perigo escondido aqui?",
-     "texto": "Tem: segundo a própria pesquisa da CNDL e do SPC Brasil, <b>16,3 milhões de pessoas</b> podem ficar inadimplentes por causa dos presentes de Natal. O presente de hoje vira a dívida de março.",
+     "texto": "Tem: segundo a própria pesquisa da CNDL e do SPC Brasil, <b>16,3 milhões de pessoas</b> podem ficar inadimplentes por causa dos presentes de Natal. O presente do Natal pode virar a dívida de março.",
      "nota": "Fonte: CNDL e SPC Brasil, via InvesTalk BB."
     }
    ],
@@ -2655,7 +2888,7 @@
     "sub": "de desconto",
     "h": "IPVA 2027 com desconto para pagamento à vista",
     "p": "Na Bahia, pagando à vista entre <b>04/01 e 12/02/2027</b>, o desconto é de 15%.",
-    "fonte": "Fonte oficial: Sefaz-BA, Portaria 150/2026",
+    "fonte": "Fonte oficial: Sefaz-BA, Portaria 150/2026; início em 4/01 segundo o Metro1 (15/12/2026)",
     "link": "https://www.sefaz.ba.gov.br",
     "foto": {
      "src": "https://images.unsplash.com/photo-1653565217811-85b41bcd1edb?w=1200&h=675&q=70&auto=format&fit=crop",
@@ -2677,7 +2910,7 @@
     {
      "tipo": "oportunidade",
      "pergunta": "E tem alguma oportunidade?",
-     "texto": "Tem também: pelas novas regras do Imposto de Renda, o 13º de até <b>R$ 5 mil</b> fica sem imposto, e quem ganha até R$ 7.350 tem desconto parcial. Para muita gente, o 13º deste ano vem mais cheio.",
+     "texto": "Tem também: pelas novas regras do Imposto de Renda, o 13º de até <b>R$ 5 mil</b> fica sem imposto, e quem ganha até R$ 7.350 tem desconto parcial. Para muita gente, o 13º de 2026 veio mais cheio.",
      "nota": "Fonte: InvestNews."
     }
    ],
@@ -2692,7 +2925,7 @@
    "id": "pix-golpes",
    "rotulo": "Pix × Golpes",
    "quem": "tailine",
-   "pergunta": "Tai, como eu me protejo neste fim de ano?",
+   "pergunta": "Tai, como eu me protejo dos golpes de Pix?",
    "a": {
     "tag": "Pix",
     "big": "330,5 mi",
@@ -2709,7 +2942,7 @@
    "b": {
     "tag": "Golpes",
     "big": "Atenção",
-    "sub": "no fim de ano",
+    "sub": "nas datas de festa",
     "h": "Golpe da falsa central e do Pix errado",
     "p": "Golpistas ligam fingindo ser o banco, ou depositam um valor e pedem a devolução com urgência. <b>Nenhum banco pede senha ou Pix</b> para resolver problema.",
     "fonte": "Fonte: Febraban, via Jornal do Brasil",
@@ -2720,8 +2953,8 @@
     }
    },
    "cruza": "Quanto mais Pix circula, mais os golpistas aparecem. Dezembro junta 13º na conta, compras e pressa: o cenário perfeito para a falsa central e o Pix errado.",
-   "dia": "Recebeu ligação do “banco”? Desligue e ligue você, de outro telefone, para o número do seu cartão. Caiu um Pix que você não esperava? Devolva só pelo botão “Devolver” do app, nunca para uma chave que a pessoa passar. Se cair num golpe, avise o banco na hora e peça a devolução pelo aplicativo.",
-   "enviar": "Cuidado com ligação do “banco” neste fim de ano! Tem golpe de Pix rolando forte. Lê isso rapidinho, vale a pena:",
+   "dia": "Recebeu ligação do “banco”? Desligue e ligue você, de outro telefone, para o número do seu cartão. Caiu um Pix que você não esperava? Devolva só pelo botão “Devolver” do app, nunca para uma chave que a pessoa passar. Se cair num golpe, avise o banco na hora e peça a devolução pelo aplicativo. É tentativa: só volta se o banco confirmar o golpe e houver saldo na conta do golpista.",
+   "enviar": "Cuidado com ligação do “banco”! Tem golpe de Pix rolando forte. Lê isso rapidinho, vale a pena:",
    "extras": [
     {
      "tipo": "perigo",
@@ -2740,7 +2973,7 @@
    "id": "inflacao-ceia",
    "rotulo": "Inflação × Ceia",
    "quem": "tailine",
-   "pergunta": "Tai, como fazer a ceia sem estourar o orçamento?",
+   "pergunta": "Tai, a ceia de fim de ano ficou mais cara. E agora, como fica o orçamento?",
    "a": {
     "tag": "Inflação",
     "big": "0,36%",
@@ -2769,7 +3002,7 @@
    },
    "cruza": "A comida ficou mais cara justo no mês da ceia. Com os alimentos em alta, a mesma lista de compras pesa mais no bolso do que pesaria um mês atrás.",
    "dia": "Monte o cardápio antes de ir ao mercado, troque o que disparou de preço por outro ingrediente da estação e divida os pratos com a família. Dá para celebrar bem e ainda guardar fôlego para janeiro.",
-   "enviar": "Você reparou que o tomate subiu 43% em um mês? A ceia tá mais cara este ano. Achei umas dicas boas pra não estourar o orçamento:",
+   "enviar": "Você reparou que o tomate subiu 43% em um mês? A ceia ficou mais cara em 2026. Achei umas dicas boas pra não estourar o orçamento nas próximas festas:",
    "data": "2026-12-16",
    "num": 2,
    "perfis": [
@@ -2783,7 +3016,7 @@
     "big": "R$ 1.743",
     "sub": "em 2027",
     "h": "Salário mínimo vai a R$ 1.743 em janeiro",
-    "p": "São R$ 122 a mais que os R$ 1.621 de hoje. O governo confirmou o valor em 18/12, e o decreto que o torna oficial saiu em <b>23/12</b>.",
+    "p": "São R$ 122 a mais que os R$ 1.621 de 2026. O governo confirmou o valor em 18/12, e o decreto que o torna oficial saiu em <b>23/12</b>. Vale desde <b>1º de janeiro</b>.",
     "fonte": "Fonte: IBGE e Ministério do Planejamento, via Bahia Notícias; Decreto 13.219/2026",
     "foto": {
      "src": "https://images.unsplash.com/photo-1776161560681-5f87875e04dd?w=1200&h=675&q=70&auto=format&fit=crop",
@@ -2828,7 +3061,7 @@
   }
  ],
  "destaques": {
-  "noticia": "taxas-feira-2027",
+  "noticia": "ipva-2027-prazo",
   "guia": {
    "titulo": "Lancheira <em>Leve</em>",
    "sub": "O guia de férias: lanches rápidos, naturais e que cabem no bolso.",
